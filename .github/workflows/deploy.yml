@@ -51,7 +51,7 @@ jobs:
           fi
           git commit -m "sync: 更新发行版快照 $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           # 并发触发（push + schedule）时远端可能已经有新提交，先 rebase 再推
-          git pull --rebase --autostash origin master || true
+          git pull --rebase --autostash || true
           git push || echo "推送失败（并发冲突），本次改动留给下一次运行"
 
       - name: 组装 dist
