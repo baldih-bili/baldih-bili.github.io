@@ -33,6 +33,10 @@
       '  watch list | watch clear',
       '  page <1-4>             切换大屏页（总览 / 热图 / 自定义 / 曲线）',
       '  siren on|off|test      警报器',
+      '  start / shutdown       开机 / 停堆（scram 后可以重新升功率）',
+      '  diagnose [local]       本地逻辑树诊断（不联网、不需要密钥）',
+      '  ai status              API 绑定状态（官网模拟器永远离线）',
+      '  demo meltdown          演示熔毁：白光 → 恢复初始状态',
       '  where                  绑定状态',
       '  history                本次会话输入过的命令',
       '  clear                  清屏',
@@ -46,7 +50,8 @@
           (s.max > 900 ? '[HOT]' : s.max > 700 ? '[WARN]' : '[OK]'),
         '        flux ' + (s.flux * 100).toFixed(1) + '%  power ' + s.power.toFixed(0) + ' MW  rods ' + s.rods.toFixed(0) + '%',
         '        steam ' + s.steam.toFixed(1) + '%  water ' + s.water.toFixed(1) + '%  xenon ' + s.xenon.toFixed(1) + '%',
-        s.alarm ? '        ALARM · ' + s.alarm : '        no active alarm'
+        (s.alarm ? '        ALARM · ' + s.alarm : '        no active alarm') +
+          (s.rods >= 99 ? '  [SHUTDOWN]' : '')
       ].join('\n');
     },
     rodsSet: '控制棒插入深度 → {0}%（当前功率 {1} MW）',
@@ -77,7 +82,27 @@
     unbindOk: '已解绑数据源。',
     exportOk: '已生成 CSV：rbmk_export/RBMK-1_60s.csv（虚拟，不会真的落盘）',
     noBind: '没有绑定数据源，先 bind。',
-    gridTitle: 'RBMK-1 柱阵热图（14×14，颜色=离熔毁阈值的余量）'
+    gridTitle: 'RBMK-1 柱阵热图（14×14，颜色=离熔毁阈值的余量）',
+    startOk: '反应堆已开机：控制棒 {0}%，功率爬升中。',
+    startMelted: '堆芯已熔毁，先 reset。',
+    shutdownOk: '反应堆已停堆：控制棒全插，通量归零（可用 start 重新开机）。',
+    diagHead: '[LOCAL] 本地逻辑树诊断（官网模拟器，不联网）:',
+    diagMelt: '  严重：堆芯已进入熔毁状态，立即 SCRAM 并撤离。',
+    diagCrit: '  严重：最高柱温 {0}/{1} C（{2}%），非常接近堆芯上限。',
+    diagWarn: '  警告：最高柱温 {0}/{1} C（{2}%），请降温或加深控制棒。',
+    diagAvg: '  警告：平均柱温 {0} C 高于预警阈值 {1} C。',
+    diagRate: '  警告：温升速率 {0} C/s 偏高。',
+    diagFlux: '  警告：通量接近 0 但堆芯仍热，燃料或中子源可能耗尽。',
+    diagRods: '  提示：控制棒全插，堆芯处于停堆状态（start 可重新开机）。',
+    diagXenon: '  警告：氙毒化 {0}% 偏高，重新开机需要更长的时间。',
+    diagRisk: '  警告：熔毁风险系数 {0} 偏高。',
+    diagOk: '  状态正常：温度、通量与温升速率均在安全范围内。',
+    diagData: '  数据: 柱 {0}  平均 {1} C  最高 {2} C  通量 {3}%  控制棒 {4}%  功率 {5} MW',
+    diagFoot: '  模式 local：不发网络请求。官网模拟器没有密钥、也不会把读数发给任何 AI。',
+    aiStatus: 'ai: 模式 local（官网模拟器固定为本地逻辑树）\n  API Key: 未绑定，也不接受输入\n  网络请求: 从不发起',
+    aiKeyRefused: 'ai: 官网模拟器不接收 API 密钥。密钥绑定与 AI 诊断只在模组里可用，站点这边全程离线。',
+    demoHint: '演示模式：把堆芯推到临界（控制棒 0%、氙降低），十几秒后熔毁。',
+    meltdownHint: '白光将在 2 秒后消失，随后站点恢复初始状态。'
   } : {
     banner: [
       'RBMK-1 virtual core · 14×14 lattice · 3200 MW nominal',
@@ -95,6 +120,10 @@
       '  watch list | watch clear',
       '  page <1-4>             switch screen page',
       '  siren on|off|test      alarm siren',
+      '  start / shutdown       power up / shut down (restart after scram)',
+      '  diagnose [local]       local rule-tree diagnosis (offline, no key)',
+      '  ai status              API binding state (this simulator is always offline)',
+      '  demo meltdown          demo: white flash, then the site resets',
       '  where                  binding status',
       '  history                commands in this session',
       '  clear                  clear screen',
@@ -107,7 +136,8 @@
           (s.max > 900 ? '[HOT]' : s.max > 700 ? '[WARN]' : '[OK]'),
         '        flux ' + (s.flux * 100).toFixed(1) + '%  power ' + s.power.toFixed(0) + ' MW  rods ' + s.rods.toFixed(0) + '%',
         '        steam ' + s.steam.toFixed(1) + '%  water ' + s.water.toFixed(1) + '%  xenon ' + s.xenon.toFixed(1) + '%',
-        s.alarm ? '        ALARM · ' + s.alarm : '        no active alarm'
+        (s.alarm ? '        ALARM · ' + s.alarm : '        no active alarm') +
+          (s.rods >= 99 ? '  [SHUTDOWN]' : '')
       ].join('\n');
     },
     rodsSet: 'Rod insertion → {0}% (power {1} MW)',
@@ -138,7 +168,27 @@
     unbindOk: 'Data source unbound.',
     exportOk: 'CSV written: rbmk_export/RBMK-1_60s.csv (virtual, nothing hits disk)',
     noBind: 'No data source bound — run bind first.',
-    gridTitle: 'RBMK-1 lattice heat map (14×14, colour = margin to meltdown)'
+    gridTitle: 'RBMK-1 lattice heat map (14×14, colour = margin to meltdown)',
+    startOk: 'Reactor started: rods at {0}%, power ramping up.',
+    startMelted: 'Core has melted down — run reset first.',
+    shutdownOk: 'Reactor shut down: rods fully inserted, flux at zero (use start to restart).',
+    diagHead: '[LOCAL] Local rule-tree diagnosis (browser simulator, offline):',
+    diagMelt: '  CRITICAL: core is in meltdown state — SCRAM and evacuate.',
+    diagCrit: '  CRITICAL: peak heat {0}/{1} C ({2}%), very close to the core limit.',
+    diagWarn: '  WARNING: peak heat {0}/{1} C ({2}%), cool down or insert rods.',
+    diagAvg: '  WARNING: average heat {0} C above the warn threshold {1} C.',
+    diagRate: '  WARNING: heat-up rate {0} C/s is high.',
+    diagFlux: '  WARNING: flux near zero while the core is still hot — fuel or neutron source may be exhausted.',
+    diagRods: '  NOTE: rods fully inserted, core is shut down (use start).',
+    diagXenon: '  WARNING: xenon poisoning {0}% is high, restarting will take longer.',
+    diagRisk: '  WARNING: meltdown risk {0} is high.',
+    diagOk: '  Nominal: temperature, flux and heat-up rate are all within safe limits.',
+    diagData: '  data: cols {0}  avg {1} C  peak {2} C  flux {3}%  rods {4}%  power {5} MW',
+    diagFoot: '  mode local: no network request. This simulator has no key and never sends readings to any AI.',
+    aiStatus: 'ai: mode local (browser simulator is fixed to the local rule tree)\n  API key: not bound, input refused\n  network requests: never',
+    aiKeyRefused: 'ai: the browser simulator does not accept API keys. Key binding and AI diagnosis live in the mod only.',
+    demoHint: 'Demo: pushing the core critical (rods 0%, low xenon) — meltdown in about ten seconds.',
+    meltdownHint: 'The white flash clears in 2 seconds, then the site resets to its initial state.'
   };
 
   /* ---------------- 反应堆模型 ---------------- */
@@ -148,7 +198,7 @@
   var sim = {
     rods: 32, water: 88, steam: 41, xenon: 18,
     heat: 585, flux: 0.62, power: 1984, max: 714,
-    alarm: '', melted: false, bound: true
+    alarm: '', melted: false, bound: true, running: true
   };
   var rules = [];
   var history = [];
@@ -173,8 +223,12 @@
     sim.flux += (fluxTarget - sim.flux) * 0.18;
     sim.power = sim.flux * NOMINAL;
 
-    var cooling = (sim.water / 100) * (sim.heat - 35) * 0.030;
-    var heatGen = sim.power * 0.00042;
+    // 标定：1984 MW + 给水 88% 时，heatGen ≈ cooling ≈ 4.36/tick（585°C 热平衡）
+    // 干涸危机：高功率（控制棒几乎全抽）且温度 > 800°C 时，冷却效率骤降 —— 这是
+    // RBMK 真实的偏离核态沸腾（DNB），也是模拟器里唯一能把堆烧掉的路径。
+    var dryout = (sim.heat > 800 && sim.rods < 5) ? 0.32 : 1;
+    var cooling = (sim.water / 100) * (sim.heat - 35) * 0.0090 * dryout;
+    var heatGen = sim.power * 0.0022;
     sim.heat = clamp(sim.heat + (heatGen - cooling) * 1.0, 25, 2000);
 
     sim.steam = clamp(sim.steam + (sim.heat - 120) * 0.0016 - sim.steam * 0.012, 0, 100);
@@ -188,7 +242,10 @@
 
     if (sim.max >= MELT) {
       sim.melted = true;
+      sim.flux = 0; sim.power = 0;
       write(T.meltdown, 'err');
+      write(T.meltdownHint, 'dim');
+      triggerMeltdownFlash();
       return;
     }
     checkRules();
@@ -298,6 +355,36 @@
       case 'scram':
         doScram(args.length ? args.join(' ') : '');
         break;
+      case 'start': {
+        if (sim.melted) { write(T.startMelted, 'err'); break; }
+        sim.rods = 30;
+        sim.running = true;
+        write(fmt(T.startOk, sim.rods.toFixed(0)), 'ok');
+        break;
+      }
+      case 'shutdown':
+      case 'stop': {
+        sim.rods = 100;
+        sim.running = false;
+        write(T.shutdownOk, 'ok');
+        break;
+      }
+      case 'diagnose':
+      case 'diag':
+        writeDiagnose();
+        break;
+      case 'ai': {
+        if (args[0] === 'status') { write(T.aiStatus); break; }
+        write(T.aiKeyRefused, 'warn');
+        break;
+      }
+      case 'demo': {
+        if (args[0] !== 'meltdown' && args[0] !== 'melt') { write('demo meltdown', 'err'); break; }
+        sim.rods = 0; sim.xenon = 2; sim.water = 12; sim.heat = 1120; sim.running = true;
+        sim.flux = 0.98; sim.power = NOMINAL * 0.98;
+        write(T.demoHint, 'warn');
+        break;
+      }
       case 'watch': {
         if (args[0] === 'list') { write(T.watchList(rules)); break; }
         if (args[0] === 'clear') { rules = []; write(T.watchClear, 'ok'); break; }
@@ -348,6 +435,25 @@
     if (cmd !== 'clear') out.scrollTop = out.scrollHeight;
   }
 
+  function writeDiagnose() {
+    write(T.diagHead, 'dim');
+    if (sim.melted) { write(T.diagMelt, 'err'); return; }
+    var warn = false, crit = false;
+    var ratio = sim.max / MELT;
+    if (ratio >= 0.9) { write(fmt(T.diagCrit, sim.max.toFixed(0), MELT, (ratio * 100).toFixed(0)), 'err'); crit = true; }
+    else if (ratio >= 0.75) { write(fmt(T.diagWarn, sim.max.toFixed(0), MELT, (ratio * 100).toFixed(0)), 'warn'); warn = true; }
+    else if (sim.heat > 500) { write(fmt(T.diagAvg, sim.heat.toFixed(0), 500), 'warn'); warn = true; }
+    if (sim.flux <= 0.02 && sim.heat > 120) { write(T.diagFlux, 'warn'); warn = true; }
+    if (sim.rods >= 99) { write(T.diagRods, 'warn'); warn = true; }
+    if (sim.xenon > 55) { write(fmt(T.diagXenon, sim.xenon.toFixed(0)), 'warn'); warn = true; }
+    var risk = clamp((sim.max - 400) / 800, 0, 1);
+    if (risk > 0.6) { write(fmt(T.diagRisk, risk.toFixed(2)), 'warn'); warn = true; }
+    if (!crit && !warn) { write(T.diagOk, 'ok'); }
+    write(fmt(T.diagData, COLS, sim.heat.toFixed(0), sim.max.toFixed(0),
+      (sim.flux * 100).toFixed(0), sim.rods.toFixed(0), sim.power.toFixed(0)));
+    write(T.diagFoot, 'dim');
+  }
+
   function currentState() {
     return {
       heat: sim.heat, max: sim.max, flux: sim.flux, power: sim.power,
@@ -381,6 +487,32 @@
     sim.heat = 585; sim.flux = 0.62; sim.power = 1984; sim.max = 714;
     sim.alarm = ''; sim.melted = false;
     rules = []; page = 1;
+  }
+
+  /* ---------------- 熔毁白光 ---------------- */
+  function triggerMeltdownFlash(preview) {
+    var flash = document.getElementById('meltFlash');
+    if (!flash) {
+      flash = document.createElement('div');
+      flash.id = 'meltFlash';
+      flash.setAttribute('aria-hidden', 'true');
+      flash.innerHTML = '<div class="melt-flash-inner"><div class="melt-glyph">☢</div>' +
+        '<div class="melt-word">MELTDOWN</div></div>';
+      document.body.appendChild(flash);
+    }
+    // 0 → 2s：强白光；2s → 4s：慢慢淡出；4s：整页回到初始状态
+    requestAnimationFrame(function () {
+      flash.classList.add('on');
+    });
+    setTimeout(function () {
+      flash.classList.add('fading');
+    }, 2000);
+    if (!preview) {
+      setTimeout(function () {
+        // 去掉查询串再跳回首页，避免 ?demo=flash 之类的参数把白光重新触发一遍
+        try { location.replace(location.pathname); } catch (e) { flash.remove(); }
+      }, 4200);
+    }
   }
 
   /* ---------------- 启动 ---------------- */
@@ -434,6 +566,13 @@
 
   boot();
 
+  // ?demo=flash 直接预览熔毁白光（不跑物理，方便验证视觉效果）
+  try {
+    if (new URLSearchParams(location.search).get('demo') === 'flash') {
+      triggerMeltdownFlash(true);   // 预览模式：只放白光，不刷新页面
+    }
+  } catch (e) { write('demo block error: ' + e, 'err'); }
+
   // ?cmd=status;grid 可以自动跑几条指令（方便分享/截图，也方便自动化测试）
   try {
     var preset = new URLSearchParams(location.search).get('cmd');
@@ -446,5 +585,5 @@
 
   setInterval(tick, 1000);
 
-  window.RBMKTerminal = { run: run, sim: sim };
+  window.RBMKTerminal = { run: run, sim: sim, flash: triggerMeltdownFlash, diagnose: writeDiagnose, tick: tick };
 })();

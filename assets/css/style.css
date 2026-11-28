@@ -753,3 +753,43 @@ html[data-theme="light"] .term-input-row { background: rgba(0, 0, 0, .03); }
   caret-color: var(--amber);
 }
 .term-input-row input::placeholder { color: var(--muted); }
+
+/* ---------- 熔毁白光（2 秒强白 → 2 秒淡出 → 页面复位） ---------- */
+#meltFlash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  background: #fff;
+  opacity: 0;
+  display: grid;
+  place-items: center;
+  transition: opacity 2s ease-out;
+}
+#meltFlash.on {
+  opacity: 1;
+  transition: opacity .12s ease-in;
+}
+#meltFlash.fading {
+  opacity: 0;
+  transition: opacity 2s ease-out;
+}
+#meltFlash .melt-flash-inner {
+  text-align: center;
+  color: #1a1206;
+  font-family: var(--mono);
+  opacity: 0;
+  transition: opacity .2s ease-in;
+}
+#meltFlash.on .melt-flash-inner { opacity: .92; transition-delay: .15s; }
+#meltFlash .melt-glyph { font-size: clamp(54px, 12vw, 120px); line-height: 1; }
+#meltFlash .melt-word {
+  font-size: clamp(18px, 3.4vw, 34px);
+  letter-spacing: .42em;
+  margin-top: 10px;
+  font-weight: 700;
+}
+@media (prefers-reduced-motion: reduce) {
+  #meltFlash.on { transition: none; }
+  #meltFlash.fading { transition: opacity .3s linear; }
+}
