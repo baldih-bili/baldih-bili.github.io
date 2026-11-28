@@ -178,7 +178,13 @@
     "text": "原作者主页",
     "href": "https://space.bilibili.com/3494363348863838"
    }
-  ]
+  ],
+  "brand": "RBMK Display · Downloads",
+  "declTitle": "Rechtliches",
+  "bottomLeft": "RBMK Display · statische Seite",
+  "bottomHome": "Start",
+  "bottomDownload": "Downloads",
+  "bottomWiki": "Wiki"
  },
  "mods": [
   {
@@ -240,5 +246,57 @@
    "major": "Großes Update",
    "unstable": "Instabil"
   }
+ },
+ "credits": {
+  "eyebrow": "Credits",
+  "title": "Credits",
+  "lede": "Originalautor, Umfang der Bearbeitung, Lizenz und wie diese Seite mit Versions-Tags und Dateien umgeht.",
+  "originTitle": "Originalautor und Bearbeitung",
+  "originCallout": "Dieser Mod ist eine Bearbeitung von JiezhiMod und nicht das Werk des Originalautors. Beim Weitergeben oder Einbinden in Modpacks die Credits unten behalten.",
+  "rowAuthor": "Originalautor",
+  "rowAuthorPage": "Autorenseite",
+  "rowProject": "Originalprojekt",
+  "rowWorks": "Dieses Projekt",
+  "rowLicense": "Lizenz",
+  "valWorks": "RBMK Display · Originallinie <code>jiezhirbmkmod</code> / Neue Edition <code>rbmkdisplay</code>",
+  "valLicense": "MPL-2.0 · keine kommerzielle Nutzung · Credits beim Weitergeben behalten",
+  "splitTitle": "Was vom Original stammt, was neu ist",
+  "splitInheritHtml": "<b>Übernommen</b>: Multiblock-Bildschirme, Fernbedienung, Startanimation, Spulen und Jetpack-Darstellung.",
+  "splitNewHtml": "<b>Neu in dieser Bearbeitung</b>: RBMK/HBM-Datenerfassung, Audit und Alarme, Rundgang- und Aggregat-Konsolen, echte Version mit Stromversorgung, Verlaufs-Blackbox, Clip-Export, Passwort- und Badge-Rechte.",
+  "splitResetHtml": "<b>Neue Edition</b>: Rendering komplett neu über den Original-Assets geschrieben (kein TESR).",
+  "reposTitle": "Seite und Repositories",
+  "reposSite": "Quelltext der Seite: ",
+  "reposOriginal": "Originallinie: ",
+  "reposReset": "Neue Edition: ",
+  "labelsTitle": "Tags und Labels",
+  "labelsLede": "Versionen werden nicht von Hand einsortiert: Labels folgen automatisch dem Tag und dem Release-Flag. Tag richtig setzen, Labels stimmen.",
+  "thCond": "Bedingung",
+  "thShow": "Anzeige",
+  "thNote": "Hinweis",
+  "tagBeta": "Tag enthält <code>-beta</code>",
+  "tagPreview": "Tag enthält <code>-preview</code>",
+  "tagRest": "Alles andere",
+  "tagPre": "Release als <code>prerelease</code> markiert",
+  "tagHotfix": "Tag / Titel enthält <code>hotfix</code>",
+  "tagMajor": "Tag / Titel enthält <code>major</code>",
+  "tagUnstable": "Tag / Titel enthält <code>unstable</code>, <code>experimental</code>",
+  "noteChannel": "einer von drei Kanälen",
+  "noteDefault": "Standardkanal",
+  "noteAtLeastBeta": "mindestens Beta",
+  "notePre": "unabhängig vom Tag",
+  "noteStack": "mit anderen Labels kombinierbar",
+  "noteAny": "auf jedem Kanal",
+  "contactTitle": "Kontakt",
+  "contactText": "Zuerst die FAQ im Wiki prüfen. Eintrag korrigieren, Version zurückziehen oder toten Link melden: am schnellsten über ein Issue im Repository.",
+  "filesTitle": "Dateipolitik",
+  "filesText": "Dateien werden nicht gespiegelt. Die Seite ist nur ein Index: Die Buttons zeigen auf GitHub- / Gitee-Release-Assets; gelöschte Versionen führen zurück zur Release-Seite. Ausnahme ist <code>public/downloads/</code> für manuell hochgeladene Pakete (Vorrang vor Upstream-Daten)."
+ },
+ "nf404": {
+  "title": "Dieser Kreis ist unterbrochen",
+  "msg": "Die Seite existiert nicht oder der Link wurde zusammengeführt.<br>Adresse prüfen oder unten zurückgehen.",
+  "home": "Zur Startseite",
+  "downloads": "Zu den Downloads",
+  "wiki": "Wiki öffnen",
+  "hint": "ERR_PAGE_NOT_FOUND · das alte mods.html leitet automatisch zu Downloads um."
  }
 }

@@ -178,7 +178,13 @@
     "text": "原作者主页",
     "href": "https://space.bilibili.com/3494363348863838"
    }
-  ]
+  ],
+  "brand": "RBMK ディスプレイ · ダウンロード",
+  "declTitle": "表記",
+  "bottomLeft": "RBMK ディスプレイ · 静的サイト",
+  "bottomHome": "ホーム",
+  "bottomDownload": "ダウンロード",
+  "bottomWiki": "ウィキ"
  },
  "mods": [
   {
@@ -240,5 +246,57 @@
    "major": "メジャー更新",
    "unstable": "不安定"
   }
+ },
+ "credits": {
+  "eyebrow": "Credits",
+  "title": "クレジット",
+  "lede": "原作者、二次創作の範囲、ライセンス、そして版タグとファイルに対する当サイトの姿勢。",
+  "originTitle": "原作者と二次創作",
+  "originCallout": "本作品は節枝特效工具 JiezhiMod を基にした二次創作であり、原作者の作品ではありません。再配布や配布パックへの収録時は以下のクレジットを残してください。",
+  "rowAuthor": "原作者",
+  "rowAuthorPage": "原作者ページ",
+  "rowProject": "原作プロジェクト",
+  "rowWorks": "本作品",
+  "rowLicense": "ライセンス",
+  "valWorks": "RBMK ディスプレイ · オリジナル <code>jiezhirbmkmod</code> / リセット版 <code>rbmkdisplay</code>",
+  "valLicense": "MPL-2.0 · 商用利用禁止 · 再配布時はクレジットを保持",
+  "splitTitle": "原作由来の部分と二次創作の部分",
+  "splitInheritHtml": "<b>原作由来</b>：マルチブロック画面、リモコン、起動アニメーション、コイルとジェットパックの表現層。",
+  "splitNewHtml": "<b>二次創作で追加</b>：RBMK / HBM のデータ収集、監査とアラーム、巡回・集約コンソール、実体版の給電、履歴ブラックボックス、クリップ書き出し、パスワードとバッジ権限。",
+  "splitResetHtml": "<b>リセット版</b>：原作素材と遊びの上に、描画層を一から書き直したもの（TESR なし）。",
+  "reposTitle": "サイトとリポジトリ",
+  "reposSite": "サイトのソース：",
+  "reposOriginal": "オリジナル：",
+  "reposReset": "リセット版：",
+  "labelsTitle": "タグとラベルの対応",
+  "labelsLede": "版の分類は手作業ではなく、タグとリリースの印から自動で決まります。タグを正しく付ければラベルも正しくなります。",
+  "thCond": "条件",
+  "thShow": "表示",
+  "thNote": "説明",
+  "tagBeta": "タグに <code>-beta</code> を含む",
+  "tagPreview": "タグに <code>-preview</code> を含む",
+  "tagRest": "それ以外",
+  "tagPre": "リリースが <code>prerelease</code>",
+  "tagHotfix": "タグ / タイトルに <code>hotfix</code>",
+  "tagMajor": "タグ / タイトルに <code>major</code>",
+  "tagUnstable": "タグ / タイトルに <code>unstable</code>、<code>experimental</code>",
+  "noteChannel": "3 つのチャネルのいずれか",
+  "noteDefault": "既定のチャネル",
+  "noteAtLeastBeta": "少なくともベータ",
+  "notePre": "タグとは独立",
+  "noteStack": "他のラベルと併用可",
+  "noteAny": "どのチャネルでも可",
+  "contactTitle": "連絡先",
+  "contactText": "まずウィキの FAQ を確認してください。掲載情報の修正、版の取り下げ、リンク切れの報告はリポジトリの Issue が最速です。",
+  "filesTitle": "ファイルの方針",
+  "filesText": "ファイルは転載しません。当サイトは索引のみで、ダウンロードは GitHub / Gitee のリリース添付へ直接つながります。作者が版を削除すればリリースページに戻ります。例外は <code>public/downloads/</code> のみで、作者が手動で上げたパッケージを置く場所です（上流データより優先）。"
+ },
+ "nf404": {
+  "title": "この回路は切れている",
+  "msg": "ページが存在しないか、リンクが別の場所に統合されました。<br>URL を確認するか、下から戻ってください。",
+  "home": "ホームへ",
+  "downloads": "ダウンロードへ",
+  "wiki": "ウィキを見る",
+  "hint": "ERR_PAGE_NOT_FOUND · 旧 mods.html は自動でダウンロードへ転送されます。"
  }
 }

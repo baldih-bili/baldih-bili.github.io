@@ -180,6 +180,8 @@
         window.__RBMK_CONFIG__ = merge(baseConfig, pack);
         var meta = pack.meta || {};
         if (meta.htmlLang) document.documentElement.setAttribute('lang', meta.htmlLang);
+        // 页面标题也跟着语言走（原来标题写死在 <title> 里）
+        if (pack.site && pack.site.title) document.title = pack.site.title;
       }
     });
   }

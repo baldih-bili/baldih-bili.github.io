@@ -178,7 +178,13 @@
     "text": "原作者主页",
     "href": "https://space.bilibili.com/3494363348863838"
    }
-  ]
+  ],
+  "brand": "RBMK 디스플레이 · 다운로드",
+  "declTitle": "고지",
+  "bottomLeft": "RBMK 디스플레이 · 정적 사이트",
+  "bottomHome": "홈",
+  "bottomDownload": "다운로드",
+  "bottomWiki": "위키"
  },
  "mods": [
   {
@@ -240,5 +246,57 @@
    "major": "주요 업데이트",
    "unstable": "불안정"
   }
+ },
+ "credits": {
+  "eyebrow": "Credits",
+  "title": "크레딧",
+  "lede": "원작자, 2차 창작 범위, 라이선스, 그리고 버전 태그와 파일에 대한 이 사이트의 원칙.",
+  "originTitle": "원작자와 2차 창작",
+  "originCallout": "이 작품은 JiezhiMod를 기반으로 한 2차 창작이며 원작자의 작품이 아닙니다. 재배포나 모드팩 수록 시 아래 크레딧을 유지해 주세요.",
+  "rowAuthor": "원작자",
+  "rowAuthorPage": "원작자 페이지",
+  "rowProject": "원작 프로젝트",
+  "rowWorks": "이 작품",
+  "rowLicense": "라이선스",
+  "valWorks": "RBMK 디스플레이 · 오리지널 <code>jiezhirbmkmod</code> / 리셋판 <code>rbmkdisplay</code>",
+  "valLicense": "MPL-2.0 · 상업적 사용 금지 · 재배포 시 크레딧 유지",
+  "splitTitle": "원작에서 온 것과 새로 만든 것",
+  "splitInheritHtml": "<b>원작 계승</b>: 멀티블록 스크린, 리모컨, 부팅 애니메이션, 코일과 제트팩 표현 계층.",
+  "splitNewHtml": "<b>2차 창작 신규</b>: RBMK / HBM 데이터 수집, 감사와 경보, 순시·집계 콘솔, 실물판 전원, 히스토리 블랙박스, 클립 내보내기, 비밀번호와 배지 권한.",
+  "splitResetHtml": "<b>리셋판</b>: 원작 소재와 플레이 위에 렌더 계층을 처음부터 다시 작성(TESR 없음).",
+  "reposTitle": "사이트와 저장소",
+  "reposSite": "사이트 소스: ",
+  "reposOriginal": "오리지널: ",
+  "reposReset": "리셋판: ",
+  "labelsTitle": "태그와 라벨 대응",
+  "labelsLede": "버전 분류는 수동이 아니라 태그와 릴리스 표시로 자동 판정됩니다. 태그를 올바르게 달면 라벨도 맞게 붙습니다.",
+  "thCond": "조건",
+  "thShow": "표시",
+  "thNote": "설명",
+  "tagBeta": "태그에 <code>-beta</code> 포함",
+  "tagPreview": "태그에 <code>-preview</code> 포함",
+  "tagRest": "그 외",
+  "tagPre": "릴리스가 <code>prerelease</code>",
+  "tagHotfix": "태그 / 제목에 <code>hotfix</code>",
+  "tagMajor": "태그 / 제목에 <code>major</code>",
+  "tagUnstable": "태그 / 제목에 <code>unstable</code>, <code>experimental</code>",
+  "noteChannel": "세 채널 중 하나",
+  "noteDefault": "기본 채널",
+  "noteAtLeastBeta": "최소 베타",
+  "notePre": "태그와 무관",
+  "noteStack": "다른 라벨과 중첩 가능",
+  "noteAny": "모든 채널 가능",
+  "contactTitle": "연락처",
+  "contactText": "먼저 위키 FAQ를 확인하세요. 수록 정보 수정, 버전 철회, 깨진 링크 신고는 저장소 Issue가 가장 빠릅니다.",
+  "filesTitle": "파일 정책",
+  "filesText": "파일을 재호스팅하지 않습니다. 이 사이트는 색인일 뿐이며 다운로드는 GitHub / Gitee 릴리스 첨부로 직접 연결됩니다. 저자가 버전을 지우면 릴리스 페이지로 돌아갑니다. 예외는 <code>public/downloads/</code> 하나로, 저자가 직접 올린 패키지를 두는 곳입니다(상위 데이터보다 우선)."
+ },
+ "nf404": {
+  "title": "이 회로는 끊겨 있습니다",
+  "msg": "페이지가 없거나 링크가 다른 곳으로 합쳐졌습니다.<br>주소를 확인하거나 아래에서 돌아가세요.",
+  "home": "홈으로",
+  "downloads": "다운로드로",
+  "wiki": "위키 보기",
+  "hint": "ERR_PAGE_NOT_FOUND · 예전 mods.html은 자동으로 다운로드로 이동합니다."
  }
 }

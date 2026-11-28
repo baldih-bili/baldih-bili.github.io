@@ -178,7 +178,13 @@
         "text": "原作者主页",
         "href": "https://space.bilibili.com/3494363348863838"
       }
-    ]
+    ],
+    "brand": "RBMK 显示屏 · 下载站",
+    "declTitle": "声明",
+    "bottomLeft": "RBMK 显示屏 · 纯静态站点",
+    "bottomHome": "首页",
+    "bottomDownload": "下载",
+    "bottomWiki": "百科"
   },
   "links": {
     "repo": "https://github.com/appap1122/appap1122.github.io",
@@ -290,5 +296,57 @@
       "major": "重大更新",
       "unstable": "不稳定"
     }
+  },
+  "credits": {
+    "eyebrow": "Credits",
+    "title": "署名",
+    "lede": "原作者、二次创作范围、授权方式，以及这个站对版本标签和文件的态度。",
+    "originTitle": "原作者与二次创作",
+    "originCallout": "本作品基于节枝特效工具 JiezhiMod 二次创作，不是原作者的作品。转载、二创、整合包收录时请保留下面的署名与原作者主页。",
+    "rowAuthor": "原作者",
+    "rowAuthorPage": "原作者主页",
+    "rowProject": "原作项目",
+    "rowWorks": "本作品",
+    "rowLicense": "授权",
+    "valWorks": "RBMK 显示屏 · 原版线 jiezhirbmkmod / 重置版 rbmkdisplay",
+    "valLicense": "MPL-2.0 · 禁止商业使用 · 转载与二创请保留署名",
+    "splitTitle": "哪些是原作，哪些是二次创作",
+    "reposTitle": "站点与仓库",
+    "reposSite": "本站源码：",
+    "reposOriginal": "原版线：",
+    "reposReset": "重置版：",
+    "labelsTitle": "Tag 与标签的对应关系",
+    "labelsLede": "站点不对版本做人工归类，只按 Tag 和发行版标记自动判定。你把 Tag 起对，页面上的标签就对了。",
+    "thCond": "判定条件",
+    "thShow": "页面显示",
+    "thNote": "说明",
+    "tagBeta": "Tag 含 <code>-beta</code>",
+    "tagPreview": "Tag 含 <code>-preview</code>",
+    "tagRest": "其余",
+    "tagPre": "发行版标记为 <code>prerelease</code>",
+    "tagHotfix": "Tag / 标题含 <code>hotfix</code>、紧急修复",
+    "tagMajor": "Tag / 标题含 <code>major</code>、重大更新",
+    "tagUnstable": "Tag / 标题含 <code>unstable</code>、<code>experimental</code>、不稳定",
+    "noteChannel": "三条通道之一",
+    "noteDefault": "默认通道",
+    "notePre": "与 Tag 不冲突",
+    "noteStack": "可与其他标签叠加",
+    "noteAny": "任何通道都能挂",
+    "contactTitle": "联系方式",
+    "contactText": "有问题先看百科页的 FAQ。要改收录信息、撤下某个版本，或者报下载死链，在仓库提 Issue 最快。",
+    "filesTitle": "文件策略",
+    "filesText": "文件不转存。本站只是索引：下载按钮直连 GitHub / Gitee 的发行版附件，作者删了某个版本，按钮会跳回发布页。这里仅提供 public/downloads/ 一个口子，给作者手动补传上游缺失的包（由本地上传，优先级高于上游数据）。",
+    "noteAtLeastBeta": "至少算测试版",
+    "splitInheritHtml": "<b>继承自原作</b>：多方块吊装屏、遥控器、开机动画、线圈与喷气背包等表现层元素。",
+    "splitNewHtml": "<b>二次创作新增</b>：RBMK / HBM 数据采集层、审计与报警体系、巡屏与聚合中控、真实版供电、历史黑匣子、剪辑式导出、密码与工牌权限体系。",
+    "splitResetHtml": "<b>重置版</b>：在原作素材与玩法之上，把渲染层彻底重写（零 TESR）。"
+  },
+  "nf404": {
+    "title": "这条回路是断的",
+    "msg": "页面不存在，或者链接已经被并进了别处。<br>检查一下地址，或者从下面回去。",
+    "home": "回到首页",
+    "downloads": "去下载中心",
+    "wiki": "查百科",
+    "hint": "ERR_PAGE_NOT_FOUND · 旧链接 mods.html 会自动转到下载中心。"
   }
 }

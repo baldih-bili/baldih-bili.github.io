@@ -178,7 +178,13 @@
     "text": "原作者主页",
     "href": "https://space.bilibili.com/3494363348863838"
    }
-  ]
+  ],
+  "brand": "Écran RBMK · Téléchargements",
+  "declTitle": "Mentions",
+  "bottomLeft": "Écran RBMK · site statique",
+  "bottomHome": "Accueil",
+  "bottomDownload": "Téléchargements",
+  "bottomWiki": "Wiki"
  },
  "mods": [
   {
@@ -240,5 +246,57 @@
    "major": "Mise à jour majeure",
    "unstable": "Instable"
   }
+ },
+ "credits": {
+  "eyebrow": "Credits",
+  "title": "Crédits",
+  "lede": "Auteur original, portée de cette création dérivée, licence, et la position du site sur les tags de version et les fichiers.",
+  "originTitle": "Auteur original et création dérivée",
+  "originCallout": "Ce mod est une création dérivée de JiezhiMod et non l'œuvre de l'auteur original. Conservez les crédits ci-dessous en cas de redistribution ou d'inclusion dans un modpack.",
+  "rowAuthor": "Auteur original",
+  "rowAuthorPage": "Page de l'auteur",
+  "rowProject": "Projet original",
+  "rowWorks": "Ce projet",
+  "rowLicense": "Licence",
+  "valWorks": "Écran RBMK · ligne originale <code>jiezhirbmkmod</code> / réédition <code>rbmkdisplay</code>",
+  "valLicense": "MPL-2.0 · usage commercial interdit · conservez les crédits",
+  "splitTitle": "Ce qui vient de l'original, ce qui est nouveau",
+  "splitInheritHtml": "<b>Hérité</b> : écrans multi-blocs, télécommande, animation de démarrage, bobines et jetpack.",
+  "splitNewHtml": "<b>Nouveau dans cette création</b> : collecte de données RBMK/HBM, audit et alarmes, consoles de ronde et d'agrégation, version réelle alimentée, boîte noire d'historique, export de clips, mots de passe et droits par badge.",
+  "splitResetHtml": "<b>Réédition</b> : couche de rendu entièrement réécrite par-dessus les ressources d'origine (sans TESR).",
+  "reposTitle": "Site et dépôts",
+  "reposSite": "Source du site : ",
+  "reposOriginal": "Ligne originale : ",
+  "reposReset": "Réédition : ",
+  "labelsTitle": "Tags et étiquettes",
+  "labelsLede": "Les versions ne sont pas classées à la main : les étiquettes suivent le tag et le marqueur de release. Nommez correctement le tag, les étiquettes suivront.",
+  "thCond": "Condition",
+  "thShow": "Étiquette",
+  "thNote": "Remarque",
+  "tagBeta": "Le tag contient <code>-beta</code>",
+  "tagPreview": "Le tag contient <code>-preview</code>",
+  "tagRest": "Tout le reste",
+  "tagPre": "Release marquée <code>prerelease</code>",
+  "tagHotfix": "Tag / titre contient <code>hotfix</code>",
+  "tagMajor": "Tag / titre contient <code>major</code>",
+  "tagUnstable": "Tag / titre contient <code>unstable</code>, <code>experimental</code>",
+  "noteChannel": "un des trois canaux",
+  "noteDefault": "canal par défaut",
+  "noteAtLeastBeta": "au moins bêta",
+  "notePre": "indépendant du tag",
+  "noteStack": "cumulable avec d'autres",
+  "noteAny": "sur tous les canaux",
+  "contactTitle": "Contact",
+  "contactText": "Consultez d'abord la FAQ du wiki. Pour corriger une fiche, retirer une version ou signaler un lien mort, ouvrez une issue dans le dépôt.",
+  "filesTitle": "Politique de fichiers",
+  "filesText": "Les fichiers ne sont jamais réhébergés. Le site n'est qu'un index : les boutons pointent vers les assets de release GitHub / Gitee et une version supprimée renvoie vers la page de release. Seule exception : <code>public/downloads/</code>, pour les paquets déposés à la main par l'auteur (prioritaires sur les données amont)."
+ },
+ "nf404": {
+  "title": "Ce circuit est coupé",
+  "msg": "La page n'existe pas, ou le lien a été fusionné ailleurs.<br>Vérifiez l'adresse ou revenez via les liens ci-dessous.",
+  "home": "Retour à l'accueil",
+  "downloads": "Aller aux téléchargements",
+  "wiki": "Ouvrir le wiki",
+  "hint": "ERR_PAGE_NOT_FOUND · l'ancien mods.html redirige automatiquement vers les téléchargements."
  }
 }

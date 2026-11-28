@@ -178,7 +178,13 @@
     "text": "原作者主页",
     "href": "https://space.bilibili.com/3494363348863838"
    }
-  ]
+  ],
+  "brand": "RBMK Display · Downloads",
+  "declTitle": "Legal",
+  "bottomLeft": "RBMK Display · static site",
+  "bottomHome": "Home",
+  "bottomDownload": "Downloads",
+  "bottomWiki": "Wiki"
  },
  "mods": [
   {
@@ -240,5 +246,57 @@
    "major": "Major",
    "unstable": "Unstable"
   }
+ },
+ "credits": {
+  "eyebrow": "Credits",
+  "title": "Credits",
+  "lede": "Original author, the scope of this derivative work, licensing, and how this site treats version tags and files.",
+  "originTitle": "Original author and derivative work",
+  "originCallout": "This mod is a derivative of JiezhiMod and not the original author's work. Keep the credits below when redistributing or including it in a modpack.",
+  "rowAuthor": "Original author",
+  "rowAuthorPage": "Author page",
+  "rowProject": "Original project",
+  "rowWorks": "This project",
+  "rowLicense": "License",
+  "valWorks": "RBMK Display · original line <code>jiezhirbmkmod</code> / reset <code>rbmkdisplay</code>",
+  "valLicense": "MPL-2.0 · no commercial use · keep the credits when redistributing",
+  "splitTitle": "What comes from the original, what is new",
+  "splitInheritHtml": "<b>Inherited</b>: multi-block screens, remote, boot animation, coils and jetpack presentation layers.",
+  "splitNewHtml": "<b>New in this derivative</b>: RBMK/HBM data collection, audit and alarm system, patrol and aggregate consoles, real-version power, history black box, clip export, password and badge permissions.",
+  "splitResetHtml": "<b>Reset edition</b>: rendering layer rewritten from scratch on top of the original assets (zero TESR).",
+  "reposTitle": "Site and repositories",
+  "reposSite": "Site source: ",
+  "reposOriginal": "Original line: ",
+  "reposReset": "Reset edition: ",
+  "labelsTitle": "Tags and labels",
+  "labelsLede": "Versions are not classified by hand. Labels follow the tag and the release flag automatically — name the tag correctly and the labels follow.",
+  "thCond": "Condition",
+  "thShow": "Label shown",
+  "thNote": "Notes",
+  "tagBeta": "Tag contains <code>-beta</code>",
+  "tagPreview": "Tag contains <code>-preview</code>",
+  "tagRest": "Everything else",
+  "tagPre": "Release marked <code>prerelease</code>",
+  "tagHotfix": "Tag / title contains <code>hotfix</code>",
+  "tagMajor": "Tag / title contains <code>major</code>",
+  "tagUnstable": "Tag / title contains <code>unstable</code>, <code>experimental</code>",
+  "noteChannel": "one of three channels",
+  "noteDefault": "default channel",
+  "noteAtLeastBeta": "at least beta",
+  "notePre": "independent of the tag",
+  "noteStack": "stacks with other labels",
+  "noteAny": "works on any channel",
+  "contactTitle": "Contact",
+  "contactText": "Check the FAQ on the wiki first. To fix an entry, retire a version or report a dead link, open an issue in the repository.",
+  "filesTitle": "File policy",
+  "filesText": "Files are never re-hosted. This site is an index only: download buttons point at GitHub / Gitee release assets, and a deleted version simply bounces back to the release page. The single exception is <code>public/downloads/</code>, for packages the author uploads manually — those take priority over upstream data."
+ },
+ "nf404": {
+  "title": "This circuit is broken",
+  "msg": "The page does not exist, or the link has been merged elsewhere.<br>Check the address, or head back from below.",
+  "home": "Back to home",
+  "downloads": "Go to downloads",
+  "wiki": "Open the wiki",
+  "hint": "ERR_PAGE_NOT_FOUND · the old mods.html link redirects to downloads automatically."
  }
 }
