@@ -9,7 +9,7 @@
   "tickerLabel": "dernière version stable de la ligne originale",
   "tickerNote": "synchronisé avec les releases GitHub / Gitee",
   "tickerLinkText": "Aller aux téléchargements →",
-  "repoUrl": "https://github.com/appap1122/appap1122.github.io"
+  "repoUrl": "https://github.com/baldih-bili/baldih-bili.github.io"
  },
  "nav": [
   {
@@ -160,7 +160,7 @@
   "links": [
    {
     "text": "RBMK 显示屏 · GitHub",
-    "href": "https://github.com/appap1122/jiezhi-and-baldih-rbmk-monitor"
+    "href": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor"
    },
    {
     "text": "RBMK 显示屏 · Gitee",
@@ -168,7 +168,7 @@
    },
    {
     "text": "重置版 · GitHub",
-    "href": "https://github.com/appap1122/jiezhi-and-baldih-rbmk-monitor-reset"
+    "href": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor-reset"
    },
    {
     "text": "重置版 · Gitee",
@@ -206,7 +206,7 @@
     },
     {
      "platform": "github",
-     "repo": "appap1122/jiezhi-and-baldih-rbmk-monitor"
+     "repo": "baldih-bili/jiezhi-and-baldih-rbmk-monitor"
     }
    ]
   },
@@ -227,7 +227,7 @@
     },
     {
      "platform": "github",
-     "repo": "appap1122/jiezhi-and-baldih-rbmk-monitor-reset"
+     "repo": "baldih-bili/jiezhi-and-baldih-rbmk-monitor-reset"
     }
    ]
   }

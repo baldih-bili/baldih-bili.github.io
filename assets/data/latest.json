@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:02:18.078Z",
+  "updated_at": "2026-11-28T10:58:28.518Z",
   "mods": [
     {
       "id": "rbmk",
@@ -10,7 +10,7 @@
       "date": "2026-11-28T06:30:17Z",
       "file": {
         "name": "RBMK-Monitor-18.3.jar",
-        "url": "https://github.com/appap1122/jiezhi-and-baldih-rbmk-monitor/releases/download/18.3/RBMK-Monitor-18.3.jar",
+        "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.3/RBMK-Monitor-18.3.jar",
         "size": 1711582
       },
       "downloads": 1
@@ -24,7 +24,7 @@
       "date": "2026-11-25T05:09:57Z",
       "file": {
         "name": "RBMK-Display-Reset-18.1-reset.jar",
-        "url": "https://github.com/appap1122/jiezhi-and-baldih-rbmk-monitor-reset/releases/download/v18.1-reset/RBMK-Display-Reset-18.1-reset.jar",
+        "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor-reset/releases/download/v18.1-reset/RBMK-Display-Reset-18.1-reset.jar",
         "size": 1613191
       },
       "downloads": 2
