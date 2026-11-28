@@ -698,3 +698,58 @@ html[data-theme="light"] code { background: rgba(179, 114, 0, .1); color: #8a580
   .lang-select { max-width: 104px; font-size: 11.5px; }
   .nav-toggle { margin-left: 6px; }
 }
+
+/* ---------- 首页交互终端 ---------- */
+.terminal { display: flex; flex-direction: column; }
+.term-body {
+  padding: 14px 16px 10px;
+  min-height: 258px;
+  max-height: 330px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font: 12.5px/1.7 var(--mono);
+  color: var(--text-2);
+  scrollbar-width: thin;
+}
+.term-body::-webkit-scrollbar { width: 8px; }
+.term-body::-webkit-scrollbar-thumb { background: var(--line-2); border-radius: 8px; }
+.term-line { white-space: pre-wrap; word-break: break-word; }
+.term-line.echo { color: var(--text); }
+.term-line.dim { color: var(--muted); }
+.term-line.ok { color: var(--green); }
+.term-line.warn { color: var(--amber); }
+.term-line.err { color: var(--red); }
+.term-line .term-prompt { color: var(--amber); }
+
+.term-grid { line-height: 1.05; letter-spacing: .5px; font-size: 13px; margin: 4px 0 6px; }
+.term-grid .hg { text-shadow: 0 0 6px currentColor; }
+.term-grid .h1 { color: #2f8f5b; }
+.term-grid .h2 { color: #b79126; }
+.term-grid .h3 { color: #d97b26; }
+.term-grid .h4 { color: #e0454d; }
+html[data-theme="light"] .term-grid .h1 { color: #1d7a45; }
+html[data-theme="light"] .term-grid .h2 { color: #8a6a00; }
+html[data-theme="light"] .term-grid .h3 { color: #b35c00; }
+html[data-theme="light"] .term-grid .h4 { color: #c22f38; }
+
+.term-input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px 12px;
+  border-top: 1px solid var(--line);
+  background: rgba(0, 0, 0, .18);
+}
+html[data-theme="light"] .term-input-row { background: rgba(0, 0, 0, .03); }
+.term-input-row .term-prompt { color: var(--amber); font: 12.5px/1 var(--mono); flex: none; }
+.term-input-row input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: 0;
+  outline: none;
+  color: var(--text);
+  font: 12.5px/1.5 var(--mono);
+  caret-color: var(--amber);
+}
+.term-input-row input::placeholder { color: var(--muted); }

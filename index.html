@@ -59,20 +59,14 @@
         </div>
       </div>
 
-      <div class="console" aria-hidden="true">
-        <div class="console-bar"><i></i><i></i><i></i><span>rbmk-terminal — zsh</span></div>
-        <div class="console-body">
-          <div><span class="dim">rbmk@factory:~$</span> status</div>
-          <div><span class="blue">RBMK-1</span>&nbsp; heat 612.4&nbsp; flux 8.42k&nbsp; <span class="warn">[WARN]</span></div>
-          <div><span class="blue">RBMK-4</span>&nbsp; heat 931.0&nbsp; flux 6.10k&nbsp; <span class="err">[HOT]</span></div>
-          <div style="height:8px"></div>
-          <div><span class="dim">rbmk@factory:~$</span> watch heat &gt; 800 do scram</div>
-          <div><span class="ok">rule armed</span> · persists to rbmk_watch.json</div>
-          <div style="height:8px"></div>
-          <div><span class="dim">rbmk@factory:~$</span> export clip 12:04~12:31 mp4</div>
-          <div>encoding ▸▸▸ <span class="ok">done</span> · 27s @ 10fps</div>
-          <div><span class="dim">rbmk@factory:~$</span> <span class="cursor"></span></div>
-        </div>
+      <div class="console terminal" id="rbmkTerminal">
+        <div class="console-bar"><i></i><i></i><i></i><span>rbmk-terminal — RBMK-1 · 14×14 virtual core</span></div>
+        <div class="console-body term-body" id="termOutput" role="log" aria-live="polite"></div>
+        <form class="term-input-row" id="termForm" autocomplete="off">
+          <span class="term-prompt" aria-hidden="true">rbmk@factory:~$</span>
+          <input id="termInput" name="cmd" type="text" autocomplete="off" autocapitalize="off"
+                 spellcheck="false" aria-label="终端输入：输入 help 查看指令">
+        </form>
       </div>
     </div>
   </section>
@@ -163,6 +157,7 @@
 <script src="assets/data/latest.js" defer></script>
 <script src="assets/js/mods.js" defer></script>
 <script src="assets/js/site.js" defer></script>
+<script src="assets/js/terminal.js" defer></script>
 <script src="assets/js/content.js" defer></script>
 </body>
 </html>
