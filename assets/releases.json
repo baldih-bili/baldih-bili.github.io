@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:01:35.575Z",
+  "updated_at": "2026-11-28T12:14:28.529Z",
   "sources": [
     {
       "platform": "gitee",
@@ -24,6 +24,30 @@
   ],
   "repos": {
     "gitee:baldih/jiezhi-and-baldih-rbmk-monitor": [
+      {
+        "tag": "18.4",
+        "name": "v18.4",
+        "notes": "RBMK 显示屏 v18.4 —— 终端新增 void 指令\n\n正空泡系数（RBMK 的命门）\n\nRBMK 的冷却剂兼作慢化剂的一部分：水在堆芯里沸腾成蒸汽后，空泡密度骤降，\n慢化变少，但中子被吸收减少得更多 —— 净效果是反应性上升。这就是著名的\n正空泡系数，也是 1986 年那次事故的直接推手。\n\n终端新增指令：\n\n    void\n\n输出：\n\n    Void fraction    : 41.3%\n    Void coefficient : +34.6%   (base 42.0% x rod factor 82.4%)\n    Void reactivity  : +14.3%\n\n- 空泡率 = 蒸汽 / (蒸汽 + 锅炉水)\n- 系数 = 42% × (0.45 + 0.55 × 抽棒率)：全插 0.45 倍，全抽 1.00 倍\n- 反应性贡献 = 空泡率 × 系数；超过 18% 标 [POSITIVE - self-accelerating]\n\n数据来自 RbmkSnapshot，与 status 同源，只读最近一次扫描，不发包。\n这是估算值，不是 HBM 内部物理量直读。\n\n其它\n- 版本号 18.3 → 18.4（Tags.VERSION 与 project.version 同步）\n- JDK 8u302 + Gradle 7.5.1 编译通过，产物 RBMK-Monitor-18.4.jar\n",
+        "prerelease": false,
+        "date": "2026-11-28T20:13:26+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.4.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.4/RBMK-Monitor-18.4.jar"
+          },
+          {
+            "name": "18.4.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.4.zip"
+          },
+          {
+            "name": "18.4.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.4.tar.gz"
+          }
+        ]
+      },
       {
         "tag": "18.3",
         "name": "v18.3",
@@ -1292,6 +1316,24 @@
       }
     ],
     "github:baldih-bili/jiezhi-and-baldih-rbmk-monitor": [
+      {
+        "tag": "18.4",
+        "name": "v18.4",
+        "notes": "RBMK 显示屏 v18.4 —— 终端新增 `void` 指令\n\n## 正空泡系数\n\nRBMK 的冷却剂兼作慢化剂的一部分：水在堆芯里沸腾成蒸汽后，空泡里的密度骤降，\n慢化变少，但中子被吸收减少得更多 —— 净效果是**反应性上升**。这就是著名的\n正空泡系数，也是 1986 年那次事故的直接推手。\n\n终端里新增：\n\n```\nvoid\n```\n\n输出三行：\n\n```\nVoid fraction    : 41.3%\nVoid coefficient : +34.6%   (base 42.0% x rod factor 82.4%)\nVoid reactivity  : +14.3%\n```\n\n- **空泡率** = 蒸汽 / (蒸汽 + 锅炉水)\n- **系数** = 42% × (0.45 + 0.55 × 抽棒率)：全插 0.45 倍，全抽 1.00 倍\n- **反应性贡献** = 空泡率 × 系数；超过 18% 会标 `[POSITIVE - self-accelerating]`\n\n数据来自 `RbmkSnapshot`，与 `status` 同源，只需要最近一次扫描，不发包。\n这是估算值，不是 HBM 内部物理量的直读。\n\n## 其它\n\n- 版本号 18.3 → 18.4（`Tags.VERSION` 与 `project.version` 同步，`verifyModMetadata` 通过）\n- 编译：JDK 8u302 + Gradle 7.5.1，`build` 通过；产物 `RBMK-Monitor-18.4.jar`\n",
+        "prerelease": false,
+        "date": "2026-11-28T12:12:38Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.4",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.4.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.4/RBMK-Monitor-18.4.jar",
+            "size": 1712507,
+            "downloads": 0
+          }
+        ]
+      },
       {
         "tag": "18.3",
         "name": "v18.3",

@@ -1,19 +1,17 @@
 {
-  "updated_at": "2026-11-28T10:58:28.518Z",
+  "updated_at": "2026-11-28T12:14:28.529Z",
   "mods": [
     {
       "id": "rbmk",
       "name": "RBMK 显示屏",
       "shortName": "原版线",
       "modid": "jiezhirbmkmod",
-      "tag": "18.3",
-      "date": "2026-11-28T06:30:17Z",
+      "tag": "18.4",
+      "date": "2026-11-28T20:13:26+08:00",
       "file": {
-        "name": "RBMK-Monitor-18.3.jar",
-        "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.3/RBMK-Monitor-18.3.jar",
-        "size": 1711582
-      },
-      "downloads": 1
+        "name": "RBMK-Monitor-18.4.jar",
+        "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.4/RBMK-Monitor-18.4.jar"
+      }
     },
     {
       "id": "reset",
@@ -27,7 +25,7 @@
         "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor-reset/releases/download/v18.1-reset/RBMK-Display-Reset-18.1-reset.jar",
         "size": 1613191
       },
-      "downloads": 2
+      "downloads": 3
     }
   ]
 }
