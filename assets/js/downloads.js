@@ -35,7 +35,7 @@
     return currentRows().filter(function (r) {
       if (state.channel !== 'all' && r.channel !== state.channel) return false;
       if (state.flag !== 'all' && (r.flags || []).indexOf(state.flag) < 0) return false;
-      if (state.source !== 'auto' && r.platform !== state.source) return false;
+      if (state.source !== 'auto' && (r.platforms || []).indexOf(state.source) < 0) return false;
       if (q) {
         var hay = (r.tag + ' ' + r.name + ' ' + (r.notes || '') + ' ' +
           (r.assets || []).map(function (a) { return a.name; }).join(' ')).toLowerCase();
@@ -72,7 +72,7 @@
       host.appendChild(empty);
       return;
     }
-    rows.forEach(function (r) { host.appendChild(RBMK.UI.renderRelease(cfg, r)); });
+    rows.forEach(function (r) { host.appendChild(RBMK.UI.renderRelease(cfg, r, state.source)); });
   }
 
   function renderSidebar() {

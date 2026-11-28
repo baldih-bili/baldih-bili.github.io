@@ -50,61 +50,88 @@
   /* ---------- 数据 ---------- */
   function sourceKey(s) { return s.platform + ':' + s.repo; }
 
-  /* 把上游（GitHub/Gitee 同步数据）与本地手工发布合并成 [{mod, rows}] */
+  /* 把上游（GitHub/Gitee 同步数据）与本地手工发布合并成 [{mod, rows}]
+     同一个 Tag 在多个源里出现时合并成一张卡片：卡片记得自己在哪些源里有，
+     下载附件按当前选中的线路取（Gitee / GitHub / 本站）。 */
   function buildIndex(cfg) {
     var upstream = window.__RBMK_DATA__ || { repos: {} };
     var local = window.__RBMK_LOCAL__ || { mods: {} };
+
+    function latestDate(sources) {
+      var best = '';
+      Object.keys(sources).forEach(function (k) {
+        var d = sources[k].date || '';
+        if (Date.parse(d || 0) > Date.parse(best || 0)) best = d;
+      });
+      return best;
+    }
+
     return (cfg.mods || []).map(function (mod) {
-      var rows = [];
+      var byTag = {};
+      var order = [];
+
+      function upsert(tag, platform) {
+        var key = String(tag);
+        if (!byTag[key]) {
+          byTag[key] = { mod: mod.id, tag: tag, platforms: [], sources: {}, local: false };
+          order.push(key);
+        }
+        if (platform && byTag[key].platforms.indexOf(platform) < 0) {
+          byTag[key].platforms.push(platform);
+        }
+        return byTag[key];
+      }
+
       (mod.sources || []).forEach(function (src) {
         var arr = (upstream.repos || {})[sourceKey(src)] || [];
         arr.forEach(function (r) {
-          rows.push({
-            mod: mod.id,
-            tag: r.tag,
+          var row = upsert(r.tag, src.platform);
+          row.sources[src.platform] = {
             name: r.name || r.tag,
             notes: r.notes || '',
-            prerelease: !!r.prerelease,
             date: r.date || '',
             htmlUrl: r.htmlUrl || '',
-            platform: src.platform,
-            repo: src.repo,
-            assets: r.assets || [],
-            channel: r.channel || classify(r.tag, r.name, r.prerelease).channel,
-            flags: r.flags || classify(r.tag, r.name, r.prerelease).flags,
-            local: false
-          });
+            prerelease: !!r.prerelease,
+            assets: r.assets || []
+          };
         });
       });
+
       ((local.mods || {})[mod.id] || []).forEach(function (r) {
-        var c = classify(r.tag, r.name, false);
-        rows.push({
-          mod: mod.id,
-          tag: r.tag,
+        var row = upsert(r.tag, 'local');
+        row.local = true;
+        row.sources.local = {
           name: r.name || r.tag,
           notes: r.notes || '',
-          prerelease: false,
           date: r.date || '',
           htmlUrl: r.htmlUrl || '',
-          platform: 'local',
-          repo: '',
-          assets: r.files || [],
+          prerelease: false,
+          assets: r.files || []
+        };
+      });
+
+      var rows = order.map(function (key) {
+        var row = byTag[key];
+        var preferred = row.platforms[0];
+        var main = row.sources[preferred] || {};
+        var c = classify(row.tag, main.name, main.prerelease);
+        return {
+          mod: row.mod,
+          tag: row.tag,
+          local: row.local,
+          platforms: row.platforms,
+          platform: preferred,
+          sources: row.sources,
+          name: main.name || row.tag,
+          notes: main.notes || '',
+          date: latestDate(row.sources),
+          htmlUrl: main.htmlUrl || '',
+          prerelease: !!main.prerelease,
           channel: c.channel,
-          flags: c.flags,
-          local: true
-        });
+          flags: c.flags
+        };
       });
-      // 同 tag 去重，本地优先
-      var seen = {};
-      rows.sort(function (a, b) {
-        if (a.tag === b.tag) return (b.local ? 1 : 0) - (a.local ? 1 : 0);
-        return 0;
-      });
-      rows = rows.filter(function (r) {
-        if (seen[r.tag]) return false;
-        seen[r.tag] = true;
-        return true;
-      });
+
       rows.sort(function (a, b) { return Date.parse(b.date || 0) - Date.parse(a.date || 0); });
       return { mod: mod, rows: rows };
     });
@@ -133,8 +160,8 @@
     return 'FILE';
   }
 
-  function renderAssets(row) {
-    var assets = (row.assets || []).slice();
+  function renderAssets(assets) {
+    assets = (assets || []).slice();
     // jar 优先，其余（自动源码包）排在后面
     assets.sort(function (a, b) {
       var pa = /\.jar$/i.test(a.name) ? 0 : 1;
@@ -142,7 +169,7 @@
       return pa - pb;
     });
     if (!assets.length) {
-      return '<p class="muted" style="margin:10px 0 0">这个版本没有可下载的文件，去发布页看看。</p>';
+      return '<p class="muted" style="margin:10px 0 0">这个版本在该线路没有附件，换个线路或去发布页看看。</p>';
     }
     return '<div class="asset-list">' + assets.map(function (a) {
       var size = a.size ? '<span class="asset-size">' + humanSize(a.size) + '</span>' : '';
@@ -155,12 +182,22 @@
     }).join('') + '</div>';
   }
 
-  function renderRelease(cfg, row) {
+  function renderRelease(cfg, row, source) {
     var labels = labelBadge(cfg, 'channel', row.channel) +
       (row.flags || []).map(function (f) { return labelBadge(cfg, 'flag', f); }).join('');
-    var srcBadge = row.platform === 'local'
-      ? '<span class="badge outline">本站</span>'
-      : '<span class="badge outline">' + (row.platform === 'gitee' ? 'Gitee' : 'GitHub') + '</span>';
+
+    // 这个 Tag 在哪些源里有：全部列出来，当前选中的高亮
+    var active = (source && source !== 'auto' && row.sources[source]) ? source : row.platform;
+    var NAMES = { gitee: 'Gitee', github: 'GitHub', local: '本站' };
+    var srcBadges = (row.platforms || []).map(function (p) {
+      var on = p === active;
+      return '<span class="badge ' + (on ? 'green' : 'outline') + '">' + esc(NAMES[p] || p) + '</span>';
+    }).join('');
+
+    var src = row.sources[active] || {};
+    var assets = src.assets || [];
+    var notes = src.notes || '';
+    var htmlUrl = src.htmlUrl || '';
 
     var el = document.createElement('article');
     el.className = 'release';
@@ -171,14 +208,14 @@
           '<div class="release-name">' + esc(row.name) + '</div>' +
         '</div>' +
         '<div class="release-meta">' +
-          '<div class="release-labels">' + srcBadge + labels + '</div>' +
+          '<div class="release-labels">' + srcBadges + labels + '</div>' +
           '<div class="release-date">' + esc(fmtDate(row.date)) + '</div>' +
         '</div>' +
       '</div>' +
       '<div class="release-body">' +
-        (row.notes ? '<div class="notes">' + esc(row.notes) + '</div>' : '<p class="muted">这个版本没有写发布说明。</p>') +
-        renderAssets(row) +
-        (row.htmlUrl ? '<div style="margin-top:14px"><a class="btn btn-sm btn-ghost" href="' + esc(row.htmlUrl) +
+        (notes ? '<div class="notes">' + esc(notes) + '</div>' : '<p class="muted">这个版本没有写发布说明。</p>') +
+        renderAssets(assets) +
+        (htmlUrl ? '<div style="margin-top:14px"><a class="btn btn-sm btn-ghost" href="' + esc(htmlUrl) +
           '" target="_blank" rel="noopener">在发布页查看原文 ↗</a></div>' : '') +
       '</div>';
 
@@ -186,12 +223,20 @@
     function toggle() {
       var open = el.classList.toggle('open');
       head.setAttribute('aria-expanded', open ? 'true' : 'false');
-      if (open) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     }
     head.addEventListener('click', toggle);
     head.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
     });
+
+    // 支持直接深链到某个版本：#18.3 会展开那一张卡片
+    try {
+      if (location.hash && decodeURIComponent(location.hash.slice(1)) === String(row.tag)) {
+        el.classList.add('open');
+        head.setAttribute('aria-expanded', 'true');
+      }
+    } catch (err) { /* 忽略非法 hash */ }
+
     return el;
   }
 
