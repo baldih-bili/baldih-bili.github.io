@@ -160,7 +160,18 @@ Variables: CLOUDFLARE_PROJECT_NAME（可选）
 
 ## 许可与署名
 
-- 站点代码：随仓库，自用为主
-- 模组本体：MPL-2.0 · 基于 JiezhiMod 二次创作 · 禁止商业使用
+**授权范围（分两层，别混着理解）**
+
+- **代码**（`src/**` 与站点脚本）：**MPL-2.0** —— 允许商用、修改、再分发；
+  修改过的源文件需继续以 MPL-2.0 公开，未修改的文件可以与闭源代码组合。
+- **名称、logo、贴图、文档**：**不在 MPL 覆盖范围内，保留所有权利** ——
+  转载与二创请保留原作者署名，禁止把本项目的美术资源用于商业用途。
+
+原文见站点「署名」页的授权行与下方说明。
+
+**署名**
+
 - 原作者：树上的节枝（jiezhi）· <https://space.bilibili.com/3494363348863838>
-- 原作项目：节枝特效工具 JiezhiMod（DFC-Map-Creation-Tool）· <https://gitee.com/yi-sichen-jiezhi/DFC-Map-Creation-Tool>
+- 原作项目：节枝特效工具 JiezhiMod（DFC-Map-Creation-Tool）·
+  <https://gitee.com/yi-sichen-jiezhi/DFC-Map-Creation-Tool>
+- 本作品基于 JiezhiMod 二次创作，与原作者无隶属关系

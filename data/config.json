@@ -309,7 +309,7 @@
     "rowWorks": "本作品",
     "rowLicense": "授权",
     "valWorks": "RBMK 显示屏 · 原版线 jiezhirbmkmod / 重置版 rbmkdisplay",
-    "valLicense": "MPL-2.0 · 禁止商业使用 · 转载与二创请保留署名",
+    "valLicense": "MPL-2.0（代码，可商用）· 名称 / logo / 贴图 / 文档保留所有权利",
     "splitTitle": "哪些是原作，哪些是二次创作",
     "reposTitle": "站点与仓库",
     "reposSite": "本站源码：",
@@ -339,7 +339,8 @@
     "noteAtLeastBeta": "至少算测试版",
     "splitInheritHtml": "<b>继承自原作</b>：多方块吊装屏、遥控器、开机动画、线圈与喷气背包等表现层元素。",
     "splitNewHtml": "<b>二次创作新增</b>：RBMK / HBM 数据采集层、审计与报警体系、巡屏与聚合中控、真实版供电、历史黑匣子、剪辑式导出、密码与工牌权限体系。",
-    "splitResetHtml": "<b>重置版</b>：在原作素材与玩法之上，把渲染层彻底重写（零 TESR）。"
+    "splitResetHtml": "<b>重置版</b>：在原作素材与玩法之上，把渲染层彻底重写（零 TESR）。",
+    "licenseNote": "代码（src/**）以 MPL-2.0 授权：可商用、可修改、可再分发；修改过的源文件需继续以 MPL-2.0 公开。名称「RBMK 显示屏」、logo、贴图与文档不在 MPL 覆盖范围内，保留所有权利 —— 转载与二创请保留原作者署名，禁止将本项目的美术资源用于商业用途。"
   },
   "nf404": {
     "title": "这条回路是断的",

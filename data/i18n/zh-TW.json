@@ -259,7 +259,7 @@
   "rowWorks": "本作品",
   "rowLicense": "授權",
   "valWorks": "RBMK 顯示屏 · 原版線 <code>jiezhirbmkmod</code> / 重置版 <code>rbmkdisplay</code>",
-  "valLicense": "MPL-2.0 · 禁止商業使用 · 轉載與二創請保留署名",
+  "valLicense": "MPL-2.0（程式碼，可商用）· 名稱 / logo / 貼圖 / 文件保留所有權利",
   "splitTitle": "哪些是原作，哪些是二次創作",
   "splitInheritHtml": "<b>繼承自原作</b>：多方塊吊裝螢幕、遙控器、開機動畫、線圈與噴射背包等表現層元素。",
   "splitNewHtml": "<b>二次創作新增</b>：RBMK / HBM 資料擷取層、稽核與警報體系、巡屏與聚合中控、真實版供電、歷史黑盒子、剪輯式匯出、密碼與工牌權限體系。",
@@ -289,7 +289,8 @@
   "contactTitle": "聯絡方式",
   "contactText": "有問題先看百科頁的 FAQ。要修改收錄資訊、撤下某個版本，或回報下載死鏈，在倉庫提 Issue 最快。",
   "filesTitle": "檔案策略",
-  "filesText": "檔案不轉存。本站只是索引：下載按鈕直連 GitHub / Gitee 的發行版附件，作者刪了某個版本，按鈕會跳回發佈頁。這裡僅提供 <code>public/downloads/</code> 一個口子，給作者手動補傳上游缺失的套件（由本地上傳，優先權高於上游資料）。"
+  "filesText": "檔案不轉存。本站只是索引：下載按鈕直連 GitHub / Gitee 的發行版附件，作者刪了某個版本，按鈕會跳回發佈頁。這裡僅提供 <code>public/downloads/</code> 一個口子，給作者手動補傳上游缺失的套件（由本地上傳，優先權高於上游資料）。",
+  "licenseNote": "程式碼（src/**）以 MPL-2.0 授權：可商用、可修改、可再散布；修改過的原始檔需繼續以 MPL-2.0 公開。名稱「RBMK 顯示屏」、logo、貼圖與文件不在 MPL 涵蓋範圍內，保留所有權利 —— 轉載與二創請保留原作者署名，禁止將本專案的美術資源用於商業用途。"
  },
  "nf404": {
   "title": "這條迴路是斷的",

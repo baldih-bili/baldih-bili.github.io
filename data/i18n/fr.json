@@ -259,7 +259,7 @@
   "rowWorks": "Ce projet",
   "rowLicense": "Licence",
   "valWorks": "Écran RBMK · ligne originale <code>jiezhirbmkmod</code> / réédition <code>rbmkdisplay</code>",
-  "valLicense": "MPL-2.0 · usage commercial interdit · conservez les crédits",
+  "valLicense": "Code sous MPL-2.0 (usage commercial autorisé) · nom, logo, textures et documentation : tous droits réservés",
   "splitTitle": "Ce qui vient de l'original, ce qui est nouveau",
   "splitInheritHtml": "<b>Hérité</b> : écrans multi-blocs, télécommande, animation de démarrage, bobines et jetpack.",
   "splitNewHtml": "<b>Nouveau dans cette création</b> : collecte de données RBMK/HBM, audit et alarmes, consoles de ronde et d'agrégation, version réelle alimentée, boîte noire d'historique, export de clips, mots de passe et droits par badge.",
@@ -289,7 +289,8 @@
   "contactTitle": "Contact",
   "contactText": "Consultez d'abord la FAQ du wiki. Pour corriger une fiche, retirer une version ou signaler un lien mort, ouvrez une issue dans le dépôt.",
   "filesTitle": "Politique de fichiers",
-  "filesText": "Les fichiers ne sont jamais réhébergés. Le site n'est qu'un index : les boutons pointent vers les assets de release GitHub / Gitee et une version supprimée renvoie vers la page de release. Seule exception : <code>public/downloads/</code>, pour les paquets déposés à la main par l'auteur (prioritaires sur les données amont)."
+  "filesText": "Les fichiers ne sont jamais réhébergés. Le site n'est qu'un index : les boutons pointent vers les assets de release GitHub / Gitee et une version supprimée renvoie vers la page de release. Seule exception : <code>public/downloads/</code>, pour les paquets déposés à la main par l'auteur (prioritaires sur les données amont).",
+  "licenseNote": "Le code (src/**) est sous MPL-2.0 : usage commercial, modification et redistribution autorisés ; les fichiers sources modifiés doivent rester sous MPL-2.0. Le nom, le logo, les textures et la documentation ne sont pas couverts par MPL-2.0 et restent tous droits réservés — conservez les crédits et n'utilisez pas les ressources graphiques commercialement."
  },
  "nf404": {
   "title": "Ce circuit est coupé",

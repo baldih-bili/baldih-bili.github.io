@@ -259,7 +259,7 @@
   "rowWorks": "This project",
   "rowLicense": "License",
   "valWorks": "RBMK Display · original line <code>jiezhirbmkmod</code> / reset <code>rbmkdisplay</code>",
-  "valLicense": "MPL-2.0 · no commercial use · keep the credits when redistributing",
+  "valLicense": "MPL-2.0 for code (commercial use allowed) · name, logo, textures and docs all rights reserved",
   "splitTitle": "What comes from the original, what is new",
   "splitInheritHtml": "<b>Inherited</b>: multi-block screens, remote, boot animation, coils and jetpack presentation layers.",
   "splitNewHtml": "<b>New in this derivative</b>: RBMK/HBM data collection, audit and alarm system, patrol and aggregate consoles, real-version power, history black box, clip export, password and badge permissions.",
@@ -289,7 +289,8 @@
   "contactTitle": "Contact",
   "contactText": "Check the FAQ on the wiki first. To fix an entry, retire a version or report a dead link, open an issue in the repository.",
   "filesTitle": "File policy",
-  "filesText": "Files are never re-hosted. This site is an index only: download buttons point at GitHub / Gitee release assets, and a deleted version simply bounces back to the release page. The single exception is <code>public/downloads/</code>, for packages the author uploads manually — those take priority over upstream data."
+  "filesText": "Files are never re-hosted. This site is an index only: download buttons point at GitHub / Gitee release assets, and a deleted version simply bounces back to the release page. The single exception is <code>public/downloads/</code>, for packages the author uploads manually — those take priority over upstream data.",
+  "licenseNote": "Code (src/**) is licensed under MPL-2.0: commercial use, modification and redistribution are allowed; modified source files must stay under MPL-2.0. The name, logo, textures and documentation are not covered by MPL-2.0 and remain all rights reserved — keep the original credits when redistributing, and do not use the art assets commercially."
  },
  "nf404": {
   "title": "This circuit is broken",

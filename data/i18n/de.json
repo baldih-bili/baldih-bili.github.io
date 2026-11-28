@@ -259,7 +259,7 @@
   "rowWorks": "Dieses Projekt",
   "rowLicense": "Lizenz",
   "valWorks": "RBMK Display · Originallinie <code>jiezhirbmkmod</code> / Neue Edition <code>rbmkdisplay</code>",
-  "valLicense": "MPL-2.0 · keine kommerzielle Nutzung · Credits beim Weitergeben behalten",
+  "valLicense": "Code unter MPL-2.0 (kommerzielle Nutzung erlaubt) · Name, Logo, Texturen und Doku: alle Rechte vorbehalten",
   "splitTitle": "Was vom Original stammt, was neu ist",
   "splitInheritHtml": "<b>Übernommen</b>: Multiblock-Bildschirme, Fernbedienung, Startanimation, Spulen und Jetpack-Darstellung.",
   "splitNewHtml": "<b>Neu in dieser Bearbeitung</b>: RBMK/HBM-Datenerfassung, Audit und Alarme, Rundgang- und Aggregat-Konsolen, echte Version mit Stromversorgung, Verlaufs-Blackbox, Clip-Export, Passwort- und Badge-Rechte.",
@@ -289,7 +289,8 @@
   "contactTitle": "Kontakt",
   "contactText": "Zuerst die FAQ im Wiki prüfen. Eintrag korrigieren, Version zurückziehen oder toten Link melden: am schnellsten über ein Issue im Repository.",
   "filesTitle": "Dateipolitik",
-  "filesText": "Dateien werden nicht gespiegelt. Die Seite ist nur ein Index: Die Buttons zeigen auf GitHub- / Gitee-Release-Assets; gelöschte Versionen führen zurück zur Release-Seite. Ausnahme ist <code>public/downloads/</code> für manuell hochgeladene Pakete (Vorrang vor Upstream-Daten)."
+  "filesText": "Dateien werden nicht gespiegelt. Die Seite ist nur ein Index: Die Buttons zeigen auf GitHub- / Gitee-Release-Assets; gelöschte Versionen führen zurück zur Release-Seite. Ausnahme ist <code>public/downloads/</code> für manuell hochgeladene Pakete (Vorrang vor Upstream-Daten).",
+  "licenseNote": "Der Code (src/**) steht unter MPL-2.0: kommerzielle Nutzung, Änderung und Weitergabe erlaubt; geänderte Quelldateien müssen unter MPL-2.0 bleiben. Name, Logo, Texturen und Doku fallen nicht unter MPL-2.0 und bleiben vorbehalten — beim Weitergeben die Credits behalten, Art-Assets nicht kommerziell nutzen."
  },
  "nf404": {
   "title": "Dieser Kreis ist unterbrochen",

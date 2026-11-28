@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:41:17.606Z",
+  "updated_at": "2026-11-28T12:14:28.529Z",
   "sources": [
     {
       "platform": "gitee",
@@ -1330,7 +1330,7 @@
             "name": "RBMK-Monitor-18.4.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.4/RBMK-Monitor-18.4.jar",
             "size": 1712507,
-            "downloads": 2
+            "downloads": 0
           }
         ]
       },
@@ -1348,7 +1348,7 @@
             "name": "RBMK-Monitor-18.3.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.3/RBMK-Monitor-18.3.jar",
             "size": 1711582,
-            "downloads": 4
+            "downloads": 3
           }
         ]
       },
@@ -1366,7 +1366,7 @@
             "name": "RBMK-Monitor-18.2.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.2/RBMK-Monitor-18.2.jar",
             "size": 1690976,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1384,13 +1384,13 @@
             "name": "15.3ForgeGradle-example-master.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.3/15.3ForgeGradle-example-master.zip",
             "size": 4091604,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-15.3.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.3/RBMK-Monitor-15.3.jar",
             "size": 617779,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1408,19 +1408,19 @@
             "name": "15.2-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.2-beta/15.2-ForgeGradle-example-master.rar",
             "size": 3765161,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Media-Deps-Windows.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.2-beta/RBMK-Media-Deps-Windows.zip",
             "size": 18160265,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-15.2-beta.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.2-beta/RBMK-Monitor-15.2-beta.jar",
             "size": 616055,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1438,13 +1438,13 @@
             "name": "15.1ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.1/15.1ForgeGradle-example-master.rar",
             "size": 3750073,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-15.1.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.1/RBMK-Monitor-15.1.jar",
             "size": 590234,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1462,13 +1462,13 @@
             "name": "15.0-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.0-beta/15.0-ForgeGradle-example-master.rar",
             "size": 3910714,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-15.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.0-beta/RBMK-Monitor-15.0.jar",
             "size": 586075,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1488,13 +1488,13 @@
             "name": "14.1ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/14.1-hotfix-beta/14.1ForgeGradle-example-master.rar",
             "size": 1106802,
-            "downloads": 3
+            "downloads": 2
           },
           {
             "name": "RBMK-Monitor-14.1.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/14.1-hotfix-beta/RBMK-Monitor-14.1.jar",
             "size": 575247,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1512,7 +1512,7 @@
             "name": "RBMK-Monitor-14.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/14.0-beta/RBMK-Monitor-14.0.jar",
             "size": 573282,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1530,13 +1530,13 @@
             "name": "13.1-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/13.1-beta/13.1-ForgeGradle-example-master.rar",
             "size": 3395726,
-            "downloads": 3
+            "downloads": 2
           },
           {
             "name": "RBMK-Monitor-13.1-beta.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/13.1-beta/RBMK-Monitor-13.1-beta.jar",
             "size": 572414,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1554,13 +1554,13 @@
             "name": "13.0-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/13.0/13.0-ForgeGradle-example-master.rar",
             "size": 3353925,
-            "downloads": 3
+            "downloads": 2
           },
           {
             "name": "RBMK-Monitor-13.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/13.0/RBMK-Monitor-13.0.jar",
             "size": 570956,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1578,13 +1578,13 @@
             "name": "12.0-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/12.0-beta/12.0-ForgeGradle-example-master.rar",
             "size": 3349116,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-12.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/12.0-beta/RBMK-Monitor-12.0.jar",
             "size": 557149,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1602,13 +1602,13 @@
             "name": "11.9-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.9-beta/11.9-ForgeGradle-example-master.rar",
             "size": 3333474,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.9.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.9-beta/RBMK-Monitor-11.9.jar",
             "size": 553313,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1626,13 +1626,13 @@
             "name": "11.8-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.8-beta/11.8-ForgeGradle-example-master.rar",
             "size": 3332945,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.8.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.8-beta/RBMK-Monitor-11.8.jar",
             "size": 552380,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1650,13 +1650,13 @@
             "name": "11.7-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.7-beta/11.7-ForgeGradle-example-master.rar",
             "size": 3337491,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.7.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.7-beta/RBMK-Monitor-11.7.jar",
             "size": 547790,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1674,13 +1674,13 @@
             "name": "11.6-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.6-beta/11.6-ForgeGradle-example-master.rar",
             "size": 3324934,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.6.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.6-beta/RBMK-Monitor-11.6.jar",
             "size": 544212,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1698,13 +1698,13 @@
             "name": "11.5-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.5-beta/11.5-ForgeGradle-example-master.rar",
             "size": 3320185,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.5.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.5-beta/RBMK-Monitor-11.5.jar",
             "size": 543009,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1722,13 +1722,13 @@
             "name": "11.4-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.4-beta/11.4-ForgeGradle-example-master.rar",
             "size": 3304073,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.4.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.4-beta/RBMK-Monitor-11.4.jar",
             "size": 538729,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1748,13 +1748,13 @@
             "name": "ForgeGradle-example-master-11.3.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/v11.3-hotfix-beta/ForgeGradle-example-master-11.3.rar",
             "size": 3282457,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.3.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/v11.3-hotfix-beta/RBMK-Monitor-11.3.jar",
             "size": 531827,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1772,13 +1772,13 @@
             "name": "ForgeGradle-example-v11.2.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.2/ForgeGradle-example-v11.2.zip",
             "size": 661110,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.2.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.2/RBMK-Monitor-11.2.jar",
             "size": 527478,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1796,13 +1796,13 @@
             "name": "ForgeGradle-example-master.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.0/ForgeGradle-example-master.zip",
             "size": 3126924,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.0/RBMK-Monitor-11.0.jar",
             "size": 515743,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1820,13 +1820,13 @@
             "name": "RBMK-Monitor-7.2-src_3b726a77.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/9.0/RBMK-Monitor-7.2-src_3b726a77.zip",
             "size": 646823,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-9.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/9.0/RBMK-Monitor-9.0.jar",
             "size": 486378,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1844,13 +1844,13 @@
             "name": "RBMK-Monitor-7.1-src_9b4df2b9.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/8.0/RBMK-Monitor-7.1-src_9b4df2b9.zip",
             "size": 605665,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-8.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/8.0/RBMK-Monitor-8.0.jar",
             "size": 405182,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1868,13 +1868,13 @@
             "name": "RBMK-Monitor-7.0-src.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/7.0/RBMK-Monitor-7.0-src.zip",
             "size": 2740058,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-7.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/7.0/RBMK-Monitor-7.0.jar",
             "size": 354218,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1892,13 +1892,13 @@
             "name": "ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/6.1/ForgeGradle-example-master.rar",
             "size": 3015011,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-6.1.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/6.1/RBMK-Monitor-6.1.jar",
             "size": 347636,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1916,13 +1916,13 @@
             "name": "ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/5.2/ForgeGradle-example-master.rar",
             "size": 2299218,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-5.2.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/5.2/RBMK-Monitor-5.2.jar",
             "size": 208127,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1940,13 +1940,13 @@
             "name": "RBMK-Monitor-5.1-.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/5.1/RBMK-Monitor-5.1-.zip",
             "size": 143099,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-5.1.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/5.1/RBMK-Monitor-5.1.jar",
             "size": 208111,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1964,7 +1964,7 @@
             "name": "jiezhi-rbmk-monitor-1.12.2-5.0.0-rbmk.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/5.0.0/jiezhi-rbmk-monitor-1.12.2-5.0.0-rbmk.jar",
             "size": 207001,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1984,7 +1984,7 @@
             "name": "jiezhi-rbmk-monitor-1.12.2-1.0.0-rbmk.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/4.1/jiezhi-rbmk-monitor-1.12.2-1.0.0-rbmk.jar",
             "size": 117827,
-            "downloads": 1
+            "downloads": 0
           }
         ]
       },
@@ -2002,7 +2002,7 @@
             "name": "jiezhimod-merged-4.0.rbmk.1.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/4.0/jiezhimod-merged-4.0.rbmk.1.jar",
             "size": 736507,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
