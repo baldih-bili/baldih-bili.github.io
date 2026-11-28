@@ -36,6 +36,8 @@
       '  start / shutdown       开机 / 停堆（scram 后可以重新升功率）',
       '  diagnose [local]       本地逻辑树诊断（不联网、不需要密钥）',
       '  ai status              API 绑定状态（官网模拟器永远离线）',
+      '  void                   正空泡系数：当前空泡率与反应性贡献',
+      '  demo void              演示正空泡反馈（抽棒 + 高蒸汽，会自己爬升）',
       '  demo meltdown          演示熔毁：白光 → 恢复初始状态',
       '  where                  绑定状态',
       '  history                本次会话输入过的命令',
@@ -50,6 +52,8 @@
           (s.max > 900 ? '[HOT]' : s.max > 700 ? '[WARN]' : '[OK]'),
         '        flux ' + (s.flux * 100).toFixed(1) + '%  power ' + s.power.toFixed(0) + ' MW  rods ' + s.rods.toFixed(0) + '%',
         '        steam ' + s.steam.toFixed(1) + '%  water ' + s.water.toFixed(1) + '%  xenon ' + s.xenon.toFixed(1) + '%',
+        '        void ' + (s.voidFrac * 100).toFixed(1) + '%  void-reactivity +' + (s.voidReact * 100).toFixed(1) + '%' +
+          (s.voidReact > 0.18 ? '  [POSITIVE]' : ''),
         (s.alarm ? '        ALARM · ' + s.alarm : '        no active alarm') +
           (s.rods >= 99 ? '  [SHUTDOWN]' : '')
       ].join('\n');
@@ -94,6 +98,7 @@
     diagRate: '  警告：温升速率 {0} C/s 偏高。',
     diagFlux: '  警告：通量接近 0 但堆芯仍热，燃料或中子源可能耗尽。',
     diagRods: '  提示：控制棒全插，堆芯处于停堆状态（start 可重新开机）。',
+    diagVoid: '  警告：空泡率 {0}%，正空泡反应性 +{1}%，正在自我加速。',
     diagXenon: '  警告：氙毒化 {0}% 偏高，重新开机需要更长的时间。',
     diagRisk: '  警告：熔毁风险系数 {0} 偏高。',
     diagOk: '  状态正常：温度、通量与温升速率均在安全范围内。',
@@ -101,6 +106,10 @@
     diagFoot: '  模式 local：不发网络请求。官网模拟器没有密钥、也不会把读数发给任何 AI。',
     aiStatus: 'ai: 模式 local（官网模拟器固定为本地逻辑树）\n  API Key: 未绑定，也不接受输入\n  网络请求: 从不发起',
     aiKeyRefused: 'ai: 官网模拟器不接收 API 密钥。密钥绑定与 AI 诊断只在模组里可用，站点这边全程离线。',
+    voidInfo: '空泡率 {0}%  ·  当前空泡系数 +{1}%  ·  反应性贡献 +{2}%',
+    voidCoef: '基准系数 +{0}%　抽棒修正后 {1}%（抽得越干净，正反馈越强）',
+    voidWarn: '正空泡反馈正在加速：温度↑ → 蒸汽↑ → 反应性↑ → 温度↑',
+    demoVoid: '演示：控制棒 18%、给水 62%、蒸汽 58%。正空泡反馈会把功率自己推上去。',
     demoHint: '演示模式：把堆芯推到临界（控制棒 0%、氙降低），十几秒后熔毁。',
     meltdownHint: '白光将在 2 秒后消失，随后站点恢复初始状态。'
   } : {
@@ -123,6 +132,8 @@
       '  start / shutdown       power up / shut down (restart after scram)',
       '  diagnose [local]       local rule-tree diagnosis (offline, no key)',
       '  ai status              API binding state (this simulator is always offline)',
+      '  void                   positive void coefficient: current void and reactivity',
+      '  demo void              demo: void feedback (rods out + high steam, self-ramping)',
       '  demo meltdown          demo: white flash, then the site resets',
       '  where                  binding status',
       '  history                commands in this session',
@@ -136,6 +147,8 @@
           (s.max > 900 ? '[HOT]' : s.max > 700 ? '[WARN]' : '[OK]'),
         '        flux ' + (s.flux * 100).toFixed(1) + '%  power ' + s.power.toFixed(0) + ' MW  rods ' + s.rods.toFixed(0) + '%',
         '        steam ' + s.steam.toFixed(1) + '%  water ' + s.water.toFixed(1) + '%  xenon ' + s.xenon.toFixed(1) + '%',
+        '        void ' + (s.voidFrac * 100).toFixed(1) + '%  void-reactivity +' + (s.voidReact * 100).toFixed(1) + '%' +
+          (s.voidReact > 0.18 ? '  [POSITIVE]' : ''),
         (s.alarm ? '        ALARM · ' + s.alarm : '        no active alarm') +
           (s.rods >= 99 ? '  [SHUTDOWN]' : '')
       ].join('\n');
@@ -180,6 +193,7 @@
     diagRate: '  WARNING: heat-up rate {0} C/s is high.',
     diagFlux: '  WARNING: flux near zero while the core is still hot — fuel or neutron source may be exhausted.',
     diagRods: '  NOTE: rods fully inserted, core is shut down (use start).',
+    diagVoid: '  WARNING: void {0}%, positive void reactivity +{1}% — self-accelerating.',
     diagXenon: '  WARNING: xenon poisoning {0}% is high, restarting will take longer.',
     diagRisk: '  WARNING: meltdown risk {0} is high.',
     diagOk: '  Nominal: temperature, flux and heat-up rate are all within safe limits.',
@@ -187,6 +201,10 @@
     diagFoot: '  mode local: no network request. This simulator has no key and never sends readings to any AI.',
     aiStatus: 'ai: mode local (browser simulator is fixed to the local rule tree)\n  API key: not bound, input refused\n  network requests: never',
     aiKeyRefused: 'ai: the browser simulator does not accept API keys. Key binding and AI diagnosis live in the mod only.',
+    voidInfo: 'void {0}%  ·  void coefficient +{1}%  ·  reactivity contribution +{2}%',
+    voidCoef: 'base +{0}%   after rod factor: {1}% (further out = stronger positive feedback)',
+    voidWarn: 'positive void feedback accelerating: heat↑ → steam↑ → reactivity↑ → heat↑',
+    demoVoid: 'Demo: rods 18%, feedwater 62%, steam 58%. Positive void feedback drives power up on its own.',
     demoHint: 'Demo: pushing the core critical (rods 0%, low xenon) — meltdown in about ten seconds.',
     meltdownHint: 'The white flash clears in 2 seconds, then the site resets to its initial state.'
   };
@@ -198,7 +216,8 @@
   var sim = {
     rods: 32, water: 88, steam: 41, xenon: 18,
     heat: 585, flux: 0.62, power: 1984, max: 714,
-    alarm: '', melted: false, bound: true, running: true
+    alarm: '', melted: false, bound: true, running: true,
+    voidFrac: 0, voidK: 0.34, voidReact: 0
   };
   var rules = [];
   var history = [];
@@ -218,7 +237,13 @@
 
   function tick() {
     if (sim.melted) return;
-    var react = (1 - sim.rods / 100) * 1.30 - (sim.xenon / 100) * 0.55;
+    // 正空泡系数（RBMK 的命门）：冷却剂汽化产生空泡 → 中子慢化变少但吸收更少
+    // → 反应性反而上升。抽棒越多，这个系数越"正"。
+    sim.voidFrac = sim.steam / (sim.steam + sim.water + 1);
+    sim.voidK = 0.42 * (1 - sim.rods / 100 * 0.55);
+    sim.voidReact = sim.voidFrac * sim.voidK;
+
+    var react = (1 - sim.rods / 100) * 0.92 - (sim.xenon / 100) * 0.55 + sim.voidReact;
     var fluxTarget = clamp(react, 0, 1.15);
     sim.flux += (fluxTarget - sim.flux) * 0.18;
     sim.power = sim.flux * NOMINAL;
@@ -227,7 +252,9 @@
     // 干涸危机：高功率（控制棒几乎全抽）且温度 > 800°C 时，冷却效率骤降 —— 这是
     // RBMK 真实的偏离核态沸腾（DNB），也是模拟器里唯一能把堆烧掉的路径。
     var dryout = (sim.heat > 800 && sim.rods < 5) ? 0.32 : 1;
-    var cooling = (sim.water / 100) * (sim.heat - 35) * 0.0090 * dryout;
+    // 空泡把换热效率打下去：空泡率 >45% 以后，汽膜覆盖燃料棒，传热系数断崖式下降
+    var voidLoss = clamp((sim.voidFrac - 0.45) / 0.25, 0, 1) * 0.55;
+    var cooling = (sim.water / 100) * (sim.heat - 35) * 0.0090 * dryout * (1 - voidLoss);
     var heatGen = sim.power * 0.0022;
     sim.heat = clamp(sim.heat + (heatGen - cooling) * 1.0, 25, 2000);
 
@@ -378,8 +405,19 @@
         write(T.aiKeyRefused, 'warn');
         break;
       }
+      case 'void': {
+        write(fmt(T.voidInfo, (sim.voidFrac * 100).toFixed(1), (sim.voidK * 100).toFixed(1), (sim.voidReact * 100).toFixed(1)), 'dim');
+        write(fmt(T.voidCoef, (0.42 * 100).toFixed(0), ((1 - sim.rods / 100 * 0.55) * 100).toFixed(0)), 'dim');
+        break;
+      }
       case 'demo': {
-        if (args[0] !== 'meltdown' && args[0] !== 'melt') { write('demo meltdown', 'err'); break; }
+        if (args[0] === 'void') {
+          sim.rods = 8; sim.water = 42; sim.steam = 70; sim.heat = 880; sim.running = true;
+          sim.flux = 0.9; sim.power = NOMINAL * 0.9; sim.melted = false; sim.max = sim.heat * 1.22;
+          write(T.demoVoid, 'warn');
+          break;
+        }
+        if (args[0] !== 'meltdown' && args[0] !== 'melt') { write('demo meltdown | demo void', 'err'); break; }
         sim.rods = 0; sim.xenon = 2; sim.water = 12; sim.heat = 1120; sim.running = true;
         sim.flux = 0.98; sim.power = NOMINAL * 0.98;
         write(T.demoHint, 'warn');
@@ -445,6 +483,7 @@
     else if (sim.heat > 500) { write(fmt(T.diagAvg, sim.heat.toFixed(0), 500), 'warn'); warn = true; }
     if (sim.flux <= 0.02 && sim.heat > 120) { write(T.diagFlux, 'warn'); warn = true; }
     if (sim.rods >= 99) { write(T.diagRods, 'warn'); warn = true; }
+    if (sim.voidReact > 0.18) { write(fmt(T.diagVoid, (sim.voidFrac * 100).toFixed(0), (sim.voidReact * 100).toFixed(1)), 'warn'); warn = true; }
     if (sim.xenon > 55) { write(fmt(T.diagXenon, sim.xenon.toFixed(0)), 'warn'); warn = true; }
     var risk = clamp((sim.max - 400) / 800, 0, 1);
     if (risk > 0.6) { write(fmt(T.diagRisk, risk.toFixed(2)), 'warn'); warn = true; }
@@ -458,6 +497,7 @@
     return {
       heat: sim.heat, max: sim.max, flux: sim.flux, power: sim.power,
       steam: sim.steam, water: sim.water, xenon: sim.xenon,
+      voidFrac: sim.voidFrac || 0, voidK: sim.voidK || 0, voidReact: sim.voidReact || 0,
       rods: sim.rods, alarm: sim.alarm
     };
   }
@@ -486,6 +526,7 @@
     sim.rods = 32; sim.water = 88; sim.steam = 41; sim.xenon = 18;
     sim.heat = 585; sim.flux = 0.62; sim.power = 1984; sim.max = 714;
     sim.alarm = ''; sim.melted = false;
+    sim.voidFrac = 0; sim.voidK = 0.34; sim.voidReact = 0;
     rules = []; page = 1;
   }
 
