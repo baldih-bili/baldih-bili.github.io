@@ -1,0 +1,244 @@
+{
+ "site": {
+  "title": "Écran RBMK · Téléchargements",
+  "description": "Écran RBMK (Minecraft 1.12.2 Forge) et son édition réécrite : téléchargements, wiki et crédits.",
+  "brandName": "Écran RBMK",
+  "brandSub": "Téléchargements",
+  "lang": "zh-CN",
+  "tickerBadge": "SYNC",
+  "tickerLabel": "dernière version stable de la ligne originale",
+  "tickerNote": "synchronisé avec les releases GitHub / Gitee",
+  "tickerLinkText": "Aller aux téléchargements →",
+  "repoUrl": "https://github.com/appap1122/appap1122.github.io"
+ },
+ "nav": [
+  {
+   "text": "Accueil",
+   "href": "index.html"
+  },
+  {
+   "text": "Wiki",
+   "href": "wiki.html"
+  },
+  {
+   "text": "Téléchargements",
+   "href": "downloads.html"
+  },
+  {
+   "text": "Crédits",
+   "href": "credits.html"
+  }
+ ],
+ "hero": {
+  "tag": "Minecraft 1.12.2 · Forge · HBM Nuclear Tech",
+  "title": "La salle de contrôle dans Minecraft",
+  "titleAccent": "Écran RBMK",
+  "lede": "Une suite de supervision complète pour les réacteurs RBMK de HBM : quatre pages d'écran, version réelle alimentée en HE/FE, SCRAM à distance, commandes du terminal avec pipes, boîte noire d'historique et export type clip.",
+  "primaryText": "Téléchargements",
+  "primaryHref": "downloads.html",
+  "secondaryText": "Lire le wiki",
+  "secondaryHref": "wiki.html"
+ },
+ "editions": {
+  "eyebrow": "Two Editions",
+  "title": "Un mod, deux lignes de produits",
+  "sub": "Fonctionnalités identiques, moteur de rendu et espace de noms différents — n'en installez qu'un.",
+  "items": [
+   {
+    "id": "rbmk",
+    "pill": "Originale",
+    "name": "Écran RBMK",
+    "modid": "jiezhirbmkmod",
+    "tagline": "v18.3 · rendu TESR · montage incliné",
+    "points": [
+     "Les écrans utilisent le rendu TESR",
+     "Montage incliné continu pris en charge",
+     "Même lignée que les sauvegardes 17.x",
+     "Tout : quatre pages / version réelle / terminal / diaporama / audit / export"
+    ],
+    "wiki": "wiki.html",
+    "download": "downloads.html?mod=rbmk"
+   },
+   {
+    "id": "reset",
+    "pill": "Édition refaite",
+    "name": "Écran RBMK (réédition)",
+    "modid": "rbmkdisplay",
+    "tagline": "18.1-reset · sans TESR · montage à plat",
+    "points": [
+     "Zéro TESR : modèles de blocs + couche de rendu du monde",
+     "Intégré au maillage statique des chunks — occlusion correcte",
+     "Montage à plat uniquement (pas encore d'inclinaison)",
+     "Espace de noms rbmkdisplay: — sauvegardes non compatibles"
+    ],
+    "wiki": "wiki-rbmk1.html",
+    "download": "downloads.html?mod=reset"
+   }
+  ]
+ },
+ "collect": {
+  "eyebrow": "Collection",
+  "title": "Ce qui est référencé",
+  "sub": "Dernière version stable par mod et le compteur de téléchargements du dépôt (Gitee n'en fournit pas).",
+  "empty": "Données pas encore synchronisées."
+ },
+ "downloads": {
+  "title": "Téléchargements",
+  "lede": "Les deux lignes sur cette page. Choisissez un nom en haut, les fichiers par version s'affichent en dessous.",
+  "boardLatest": "Dernière stable",
+  "boardSync": "Synchronisation",
+  "boardSyncNote": "Une tâche planifiée récupère les releases GitHub et Gitee.",
+  "localTitle": "Dépôts locaux",
+  "localNote": "Paquets ajoutés à la main via l'admin local ; ils ont priorité sur l'amont.",
+  "filters": {
+   "channelAll": "全部",
+   "severityAll": "不限性质",
+   "sourceAuto": "自动线路",
+   "sources": [
+    "Gitee",
+    "GitHub"
+   ]
+  },
+  "paramsTitle": "Spécifications",
+  "paramsNote": "Communes aux deux lignes ; les différences sont par colonne.",
+  "searchPlaceholder": "Rechercher une version / un fichier…",
+  "empty": "Aucune version correspondante.",
+  "installTitle": "Installation",
+  "installSub": "Même chemin pour les deux : Forge, puis le jar dans mods.",
+  "installSteps": [
+   {
+    "title": "Installer Forge 1.12.2",
+    "text": "Utilisez Forge 14.23.5.2860 (tout 14.23.x convient) et lancez une fois pour créer .minecraft/mods."
+   },
+   {
+    "title": "Placer le jar dans mods",
+    "text": "Copiez le .jar dans .minecraft/mods/ sans le décompresser. N'installez jamais les deux lignes ensemble."
+   },
+   {
+    "title": "Installer HBM Nuclear Tech",
+    "text": "Ce mod étend HBM ; sans lui, les écrans signalent l'absence de source de données."
+   },
+   {
+    "title": "Vérifier les spécifications",
+    "text": "Si « HBM requis » vaut oui, HBM est obligatoire. Vérifiez le modid pour éviter les collisions."
+   },
+   {
+    "title": "Multijoueur",
+    "text": "Paquets et commandes côté serveur, rendu côté client ; les deux doivent avoir la même version. Depuis 18.3, un pair sans le mod est accepté, mais un écart de version est refusé."
+   },
+   {
+    "title": "Rien ne se passe",
+    "text": "Cherchez jiezhirbmkmod ... is loading. ou rbmkdisplay ... is loading. dans le journal."
+   }
+  ],
+  "footerNote": "Les fichiers ne sont pas réhébergés : les boutons pointent vers les dépôts de l'auteur. Gitee ne fournit pas de compteur."
+ },
+ "footer": {
+  "note": "Site personnel tenu par baldih. Les fichiers restent sur GitHub Releases et les releases Gitee ; le site est du HTML statique.",
+  "copyright": "Création dérivée de JiezhiMod (auteur : jiezhi). Conservez les crédits en cas de redistribution ; usage commercial interdit.",
+  "navTitle": "Navigation",
+  "linksTitle": "Ressources",
+  "repoTitle": "仓库",
+  "nav": [
+   {
+    "text": "Accueil",
+    "href": "index.html"
+   },
+   {
+    "text": "Wiki",
+    "href": "wiki.html"
+   },
+   {
+    "text": "Téléchargements",
+    "href": "downloads.html"
+   },
+   {
+    "text": "Crédits",
+    "href": "credits.html"
+   }
+  ],
+  "links": [
+   {
+    "text": "RBMK 显示屏 · GitHub",
+    "href": "https://github.com/appap1122/jiezhi-and-baldih-rbmk-monitor"
+   },
+   {
+    "text": "RBMK 显示屏 · Gitee",
+    "href": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor"
+   },
+   {
+    "text": "重置版 · GitHub",
+    "href": "https://github.com/appap1122/jiezhi-and-baldih-rbmk-monitor-reset"
+   },
+   {
+    "text": "重置版 · Gitee",
+    "href": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor-reset"
+   },
+   {
+    "text": "原作者主页",
+    "href": "https://space.bilibili.com/3494363348863838"
+   }
+  ]
+ },
+ "mods": [
+  {
+   "id": "rbmk",
+   "name": "Écran RBMK",
+   "shortName": "Originale",
+   "modid": "jiezhirbmkmod",
+   "version": "18.3",
+   "description": "Quatre pages, version réelle HE/FE, commandes terminal, boîte noire, export.",
+   "requiresHbm": "是",
+   "wiki": "wiki.html",
+   "wikiExtras": [
+    "wiki-rbmk.html"
+   ],
+   "sources": [
+    {
+     "platform": "gitee",
+     "repo": "baldih/jiezhi-and-baldih-rbmk-monitor"
+    },
+    {
+     "platform": "github",
+     "repo": "appap1122/jiezhi-and-baldih-rbmk-monitor"
+    }
+   ]
+  },
+  {
+   "id": "reset",
+   "name": "Écran RBMK (réédition)",
+   "shortName": "Édition refaite",
+   "modid": "rbmkdisplay",
+   "version": "18.1-reset",
+   "description": "Sans TESR ; rendu en modèles de blocs + couche de rendu du monde.",
+   "requiresHbm": "是",
+   "wiki": "wiki-rbmk1.html",
+   "wikiExtras": [],
+   "sources": [
+    {
+     "platform": "gitee",
+     "repo": "baldih/jiezhi-and-baldih-rbmk-monitor-reset"
+    },
+    {
+     "platform": "github",
+     "repo": "appap1122/jiezhi-and-baldih-rbmk-monitor-reset"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "htmlLang": "fr"
+ },
+ "labels": {
+  "channel": {
+   "stable": "Stable",
+   "beta": "Bêta",
+   "preview": "Aperçu"
+  },
+  "flag": {
+   "hotfix": "Correctif urgent",
+   "major": "Mise à jour majeure",
+   "unstable": "Instable"
+  }
+ }
+}

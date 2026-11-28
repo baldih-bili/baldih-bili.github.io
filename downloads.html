@@ -6,6 +6,7 @@
 <title>下载中心 · RBMK 显示屏</title>
 <meta name="description" content="RBMK 显示屏原版线与重置版的全部版本下载，按 Tag 自动归类为正式版 / 测试版 / 预览版。">
 <meta name="theme-color" content="#0a0d10">
+<script>/* 主题预置：在 CSS 之前套上，避免刷新闪白 */try{var t=localStorage.getItem('rbmk-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="shortcut icon" href="assets/favicon.ico">
@@ -139,28 +140,7 @@
         <h2 data-cfg="downloads.installTitle">怎么装</h2>
         <p class="lede" data-cfg="downloads.installSub"></p>
       </div>
-      <div class="steps">
-        <div class="step" data-reveal>
-          <h4>装 Forge 1.12.2</h4>
-          <p>用 Forge <code>14.23.5.2860</code>（1.12.2 的任意 14.23.x 都行），启动一次游戏生成 <code>.minecraft/mods</code>。</p>
-        </div>
-        <div class="step" data-reveal>
-          <h4>放 jar 进 mods</h4>
-          <p>把下载到的 <code>.jar</code> 直接丢进 <code>.minecraft/mods/</code>，不用解压。两个版本线<b>不要同时装</b>。</p>
-        </div>
-        <div class="step" data-reveal>
-          <h4>装 HBM 核技术</h4>
-          <p>本模组是 HBM 的扩展：HBM 核技术本体必须装，否则屏幕会提示数据源未绑定。</p>
-        </div>
-        <div class="step" data-reveal>
-          <h4>联机</h4>
-          <p>模组在服务端注册包与命令、客户端负责渲染，<b>两边要同一个版本</b>。18.3 起对端没装本模组会放行，但装了不同版本仍会被握手拒绝。</p>
-        </div>
-        <div class="step" data-reveal>
-          <h4>装完没反应</h4>
-          <p>先看启动日志里有没有 <code>jiezhirbmkmod ... is loading.</code> 或 <code>rbmkdisplay ... is loading.</code>。没有就是没加载，多半是 Forge 版本或 jar 放错目录。</p>
-        </div>
-      </div>
+      <div class="steps" id="installSteps"></div>
     </div>
   </section>
 </main>
@@ -187,6 +167,7 @@
 </footer>
 
 <script src="data/config.js"></script>
+<script src="assets/js/i18n.js" defer></script>
 <script src="assets/data/releases.js"></script>
 <script src="data/releases.js"></script>
 <script src="assets/js/mods.js"></script>

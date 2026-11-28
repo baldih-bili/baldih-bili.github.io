@@ -97,6 +97,14 @@ await writeFile(
 );
 console.log('  ✓ data/（config.js / releases.js / mods.js 已生成）');
 
+// 7. 语言包（data/i18n/*.json）
+const i18nDir = join(ROOT, 'data', 'i18n');
+if (existsSync(i18nDir)) {
+  await copyDir(i18nDir, join(DIST, 'data', 'i18n'));
+  const langs = (await readdir(i18nDir)).filter((f) => f.endsWith('.json'));
+  console.log(`  ✓ data/i18n/ — ${langs.length} 个语言包`);
+}
+
 // 4. 手工上传的下载包
 const dlCount = await copyDir(join(ROOT, 'public', 'downloads'), join(DIST, 'downloads'));
 console.log(`  ✓ downloads/ — ${dlCount} 个文件`);

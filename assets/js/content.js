@@ -107,7 +107,11 @@
   };
 
   function start() {
-    RBMK.loadConfig(boot);
+    // 语言包先到，再绑文案；没有 i18n 时直接走
+    var gate = (window.RBMK_I18N_READY && typeof window.RBMK_I18N_READY.then === 'function')
+      ? window.RBMK_I18N_READY
+      : Promise.resolve();
+    gate.then(function () { RBMK.loadConfig(boot); }, function () { RBMK.loadConfig(boot); });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);

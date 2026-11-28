@@ -6,6 +6,7 @@
 <title>RBMK 显示屏 · 下载站</title>
 <meta name="description" data-cfg-content="site.description" content="RBMK 显示屏（Minecraft 1.12.2 Forge）与重置版的下载中心、百科与署名说明。">
 <meta name="theme-color" content="#0a0d10">
+<script>/* 主题预置：在 CSS 之前套上，避免刷新闪白 */try{var t=localStorage.getItem('rbmk-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="shortcut icon" href="assets/favicon.ico">
@@ -84,39 +85,7 @@
         <h2 data-cfg="editions.title">一个模组，两条产品线</h2>
         <p class="lede" data-cfg="editions.sub"></p>
       </div>
-      <div class="grid grid-2">
-        <article class="edition" data-reveal>
-          <span class="badge amber" data-cfg="editions.items.0.pill">原版线</span>
-          <h3 style="margin-top:12px" data-cfg="editions.items.0.name">RBMK 显示屏</h3>
-          <div class="ver-line"><span data-cfg="editions.items.0.tagline"></span></div>
-          <ul>
-            <li>监控屏采用 <b>TESR 渲染</b>（继承自原作设计的体系）</li>
-            <li>支持屏体<b>连续倾斜吊装</b>（原作同款吊装手感）</li>
-            <li>与 17.x 系列老存档同源，长期服役存档首选</li>
-            <li>全功能：四页屏 / 真实版 / 终端 / 轮播 / 审计 / 剪辑导出</li>
-          </ul>
-          <div class="ed-actions">
-            <a class="btn btn-sm btn-primary" href="downloads.html?mod=rbmk">下载原版线</a>
-            <a class="btn btn-sm btn-ghost" href="wiki.html">看百科</a>
-          </div>
-        </article>
-
-        <article class="edition alt" data-reveal>
-          <span class="badge blue" data-cfg="editions.items.1.pill">重置版</span>
-          <h3 style="margin-top:12px" data-cfg="editions.items.1.name">RBMK 显示屏（重置版）</h3>
-          <div class="ver-line"><span data-cfg="editions.items.1.tagline"></span></div>
-          <ul>
-            <li><b>零 TESR</b>：渲染彻底重写为自研方块模型 + 世界渲染事件层</li>
-            <li>画面进区块静态网格体系，遮挡天然正确、性能更好</li>
-            <li>屏体改为<b>平贴安装</b>（暂不支持连续倾斜）</li>
-            <li>注册前缀 <code>rbmkdisplay:</code>，与 18.1 同款同名但存档不互通</li>
-          </ul>
-          <div class="ed-actions">
-            <a class="btn btn-sm btn-primary" href="downloads.html?mod=reset">下载重置版</a>
-            <a class="btn btn-sm btn-ghost" href="wiki-rbmk1.html">看百科</a>
-          </div>
-        </article>
-      </div>
+      <div class="grid grid-2" id="editionsGrid"></div>
     </div>
   </section>
 
@@ -190,6 +159,7 @@
 </footer>
 
 <script src="data/config.js" defer></script>
+<script src="assets/js/i18n.js" defer></script>
 <script src="assets/data/latest.js" defer></script>
 <script src="assets/js/mods.js" defer></script>
 <script src="assets/js/site.js" defer></script>

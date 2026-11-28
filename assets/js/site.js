@@ -78,13 +78,51 @@
     });
   }
 
+  /* ---------- 双版本卡片 / 安装步骤：从配置渲染，语言包可整体替换 ---------- */
+  function esc(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
+  function renderEditions(cfg) {
+    var host = document.getElementById('editionsGrid');
+    if (!host) return;
+    var items = (cfg.editions && cfg.editions.items) || [];
+    host.innerHTML = items.map(function (it, i) {
+      var points = (it.points || []).map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('');
+      return '<article class="edition' + (i % 2 ? ' alt' : '') + '">' +
+        '<span class="badge ' + (i % 2 ? 'blue' : 'amber') + '">' + esc(it.pill) + '</span>' +
+        '<h3 style="margin-top:12px">' + esc(it.name) + '</h3>' +
+        '<div class="ver-line">' + esc(it.tagline) + '</div>' +
+        '<ul>' + points + '</ul>' +
+        '<div class="ed-actions">' +
+          '<a class="btn btn-sm btn-primary" href="' + esc(it.download) + '">' +
+            (i === 0 ? 'Download' : 'Download') + '</a>' +
+          '<a class="btn btn-sm btn-ghost" href="' + esc(it.wiki) + '">' +
+            (document.documentElement.lang && document.documentElement.lang.indexOf('zh') === 0 ? '看百科' : 'Wiki') +
+          '</a>' +
+        '</div>' +
+      '</article>';
+    }).join('');
+  }
+
+  function renderInstall(cfg) {
+    var host = document.getElementById('installSteps');
+    if (!host) return;
+    var steps = (cfg.downloads && cfg.downloads.installSteps) || [];
+    host.innerHTML = steps.map(function (s) {
+      return '<div class="step"><h4>' + esc(s.title) + '</h4><p>' + esc(s.text) + '</p></div>';
+    }).join('');
+  }
+
   window.RBMKSite = {
-    boot: function () {
+    boot: function (cfg) {
       navToggle();
       reveal();
       videoFacade();
       year();
       latestVersion();
+      if (cfg) { renderEditions(cfg); renderInstall(cfg); }
     }
   };
 })();

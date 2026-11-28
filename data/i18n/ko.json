@@ -1,0 +1,244 @@
+{
+ "site": {
+  "title": "RBMK 디스플레이 · 다운로드",
+  "description": "RBMK 디스플레이(Minecraft 1.12.2 Forge)와 리셋 에디션의 다운로드, 위키, 크레딧.",
+  "brandName": "RBMK 디스플레이",
+  "brandSub": "다운로드",
+  "lang": "zh-CN",
+  "tickerBadge": "SYNC",
+  "tickerLabel": "오리지널 라인 최신 정식판",
+  "tickerNote": "GitHub / Gitee 릴리스와 주기적 동기화",
+  "tickerLinkText": "다운로드로 →",
+  "repoUrl": "https://github.com/appap1122/appap1122.github.io"
+ },
+ "nav": [
+  {
+   "text": "홈",
+   "href": "index.html"
+  },
+  {
+   "text": "위키",
+   "href": "wiki.html"
+  },
+  {
+   "text": "다운로드",
+   "href": "downloads.html"
+  },
+  {
+   "text": "크레딧",
+   "href": "credits.html"
+  }
+ ],
+ "hero": {
+  "tag": "Minecraft 1.12.2 · Forge · HBM 원자력 기술",
+  "title": "관제실을 Minecraft로",
+  "titleAccent": "RBMK 디스플레이",
+  "lede": "HBM의 RBMK 원자로를 위한 통합 모니터링: 4개 화면, 실물판 HE·FE 이중 전원, 원격 SCRAM, 터미널 파이프 명령, 히스토리 블랙박스, 클립 내보내기. 화면 한 장에서 관제실까지.",
+  "primaryText": "다운로드",
+  "primaryHref": "downloads.html",
+  "secondaryText": "위키 보기",
+  "secondaryHref": "wiki.html"
+ },
+ "editions": {
+  "eyebrow": "Two Editions",
+  "title": "하나의 모드, 두 개의 제품 라인",
+  "sub": "기능은 동일하고 렌더러와 네임스페이스만 다릅니다. 하나만 설치하세요.",
+  "items": [
+   {
+    "id": "rbmk",
+    "pill": "오리지널",
+    "name": "RBMK 디스플레이",
+    "modid": "jiezhirbmkmod",
+    "tagline": "v18.3 · TESR 렌더 · 연속 경사 설치",
+    "points": [
+     "화면은 TESR 렌더러 사용(원작 설계 계승)",
+     "연속 경사 설치 지원",
+     "17.x 세이브와 같은 계보",
+     "전 기능: 4화면 / 실물판 / 터미널 / 슬라이드 / 감사 / 내보내기"
+    ],
+    "wiki": "wiki.html",
+    "download": "downloads.html?mod=rbmk"
+   },
+   {
+    "id": "reset",
+    "pill": "리셋판",
+    "name": "RBMK 디스플레이(리셋판)",
+    "modid": "rbmkdisplay",
+    "tagline": "18.1-reset · TESR 없음 · 평면 설치",
+    "points": [
+     "TESR 전면 제거, 블록 모델 + 월드 렌더 레이어로 재작성",
+     "청크 정적 메시에 포함되어 가림이 정확",
+     "평면 설치만 지원(경사 미지원)",
+     "네임스페이스 rbmkdisplay: 로 세이브 호환 없음"
+    ],
+    "wiki": "wiki-rbmk1.html",
+    "download": "downloads.html?mod=reset"
+   }
+  ]
+ },
+ "collect": {
+  "eyebrow": "Collection",
+  "title": "수록 목록",
+  "sub": "모드별 최신 정식판과 저장소가 제공하는 다운로드 수(Gitee는 미제공).",
+  "empty": "아직 동기화되지 않았습니다."
+ },
+ "downloads": {
+  "title": "다운로드",
+  "lede": "두 라인 모두 이 페이지에 있습니다. 위에서 이름을 고르면 아래에 버전별 파일이 나옵니다.",
+  "boardLatest": "최신 정식판",
+  "boardSync": "데이터 동기화",
+  "boardSyncNote": "예약 작업이 GitHub와 Gitee 릴리스를 가져옵니다.",
+  "localTitle": "로컬 배포",
+  "localNote": "관리 화면에서 직접 올린 패키지. 상위 릴리스보다 우선합니다.",
+  "filters": {
+   "channelAll": "全部",
+   "severityAll": "不限性质",
+   "sourceAuto": "自动线路",
+   "sources": [
+    "Gitee",
+    "GitHub"
+   ]
+  },
+  "paramsTitle": "사양",
+  "paramsNote": "두 라인 공통 항목. 차이는 각 열에 표기.",
+  "searchPlaceholder": "버전 / 파일명 검색…",
+  "empty": "해당 버전이 없습니다.",
+  "installTitle": "설치 방법",
+  "installSub": "둘 다 같은 절차: Forge 설치 후 jar를 mods에 넣기.",
+  "installSteps": [
+   {
+    "title": "Forge 1.12.2 설치",
+    "text": "Forge 14.23.5.2860(14.23.x 아무거나)을 설치하고 한 번 실행해 .minecraft/mods를 만듭니다."
+   },
+   {
+    "title": "jar를 mods에",
+    "text": "받은 .jar를 .minecraft/mods/에 넣기만 하면 됩니다. 압축 해제 금지. 두 라인 동시 설치 금지."
+   },
+   {
+    "title": "HBM 원자력 기술 설치",
+    "text": "이 모드는 HBM 확장입니다. HBM 본체가 없으면 화면에 데이터 소스 미연결이 표시됩니다."
+   },
+   {
+    "title": "사양표 확인",
+    "text": "HBM 필수 항목이 '예'이면 HBM이 필요합니다. modid도 확인해 충돌을 피하세요."
+   },
+   {
+    "title": "멀티플레이",
+    "text": "패킷과 명령은 서버, 렌더링은 클라이언트. 양쪽 버전이 같아야 합니다. 18.3부터 미설치 상대는 허용하지만 버전 불일치는 거부됩니다."
+   },
+   {
+    "title": "반응이 없을 때",
+    "text": "로그에서 jiezhirbmkmod ... is loading. 또는 rbmkdisplay ... is loading. 를 확인하세요."
+   }
+  ],
+  "footerNote": "파일을 재호스팅하지 않습니다. 다운로드는 작성자 저장소로 직접 연결됩니다. Gitee는 다운로드 수를 제공하지 않습니다."
+ },
+ "footer": {
+  "note": "baldih가 운영하는 개인 사이트. 파일은 GitHub Release와 Gitee 릴리스에 있으며 사이트는 순수 정적 HTML입니다.",
+  "copyright": "jiezhi의 JiezhiMod를 기반으로 한 2차 창작. 재배포 시 원작자 크레딧을 유지하고 상업적 사용은 금지됩니다.",
+  "navTitle": "내비게이션",
+  "linksTitle": "리소스",
+  "repoTitle": "仓库",
+  "nav": [
+   {
+    "text": "홈",
+    "href": "index.html"
+   },
+   {
+    "text": "위키",
+    "href": "wiki.html"
+   },
+   {
+    "text": "다운로드",
+    "href": "downloads.html"
+   },
+   {
+    "text": "크레딧",
+    "href": "credits.html"
+   }
+  ],
+  "links": [
+   {
+    "text": "RBMK 显示屏 · GitHub",
+    "href": "https://github.com/appap1122/jiezhi-and-baldih-rbmk-monitor"
+   },
+   {
+    "text": "RBMK 显示屏 · Gitee",
+    "href": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor"
+   },
+   {
+    "text": "重置版 · GitHub",
+    "href": "https://github.com/appap1122/jiezhi-and-baldih-rbmk-monitor-reset"
+   },
+   {
+    "text": "重置版 · Gitee",
+    "href": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor-reset"
+   },
+   {
+    "text": "原作者主页",
+    "href": "https://space.bilibili.com/3494363348863838"
+   }
+  ]
+ },
+ "mods": [
+  {
+   "id": "rbmk",
+   "name": "RBMK 디스플레이",
+   "shortName": "오리지널",
+   "modid": "jiezhirbmkmod",
+   "version": "18.3",
+   "description": "4화면, 실물판 HE·FE 전원, 터미널 명령, 히스토리 블랙박스, 내보내기.",
+   "requiresHbm": "是",
+   "wiki": "wiki.html",
+   "wikiExtras": [
+    "wiki-rbmk.html"
+   ],
+   "sources": [
+    {
+     "platform": "gitee",
+     "repo": "baldih/jiezhi-and-baldih-rbmk-monitor"
+    },
+    {
+     "platform": "github",
+     "repo": "appap1122/jiezhi-and-baldih-rbmk-monitor"
+    }
+   ]
+  },
+  {
+   "id": "reset",
+   "name": "RBMK 디스플레이(리셋판)",
+   "shortName": "리셋판",
+   "modid": "rbmkdisplay",
+   "version": "18.1-reset",
+   "description": "TESR 없이 블록 모델 + 월드 렌더 레이어로 재작성.",
+   "requiresHbm": "是",
+   "wiki": "wiki-rbmk1.html",
+   "wikiExtras": [],
+   "sources": [
+    {
+     "platform": "gitee",
+     "repo": "baldih/jiezhi-and-baldih-rbmk-monitor-reset"
+    },
+    {
+     "platform": "github",
+     "repo": "appap1122/jiezhi-and-baldih-rbmk-monitor-reset"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "htmlLang": "ko"
+ },
+ "labels": {
+  "channel": {
+   "stable": "정식판",
+   "beta": "베타",
+   "preview": "프리뷰"
+  },
+  "flag": {
+   "hotfix": "긴급 수정",
+   "major": "주요 업데이트",
+   "unstable": "불안정"
+  }
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "site": {
+  "title": "RBMK Дисплей · Загрузки",
+  "description": "RBMK Дисплей (Minecraft 1.12.2 Forge) и его переиздание: загрузки, вики и авторы.",
+  "brandName": "RBMK Дисплей",
+  "brandSub": "Загрузки",
+  "lang": "zh-CN",
+  "tickerBadge": "SYNC",
+  "tickerLabel": "последняя стабильная версия основной линии",
+  "tickerNote": "синхронизация с релизами GitHub / Gitee",
+  "tickerLinkText": "К загрузкам →",
+  "repoUrl": "https://github.com/appap1122/appap1122.github.io"
+ },
+ "nav": [
+  {
+   "text": "Главная",
+   "href": "index.html"
+  },
+  {
+   "text": "Вики",
+   "href": "wiki.html"
+  },
+  {
+   "text": "Загрузки",
+   "href": "downloads.html"
+  },
+  {
+   "text": "Авторы",
+   "href": "credits.html"
+  }
+ ],
+ "hero": {
+  "tag": "Minecraft 1.12.2 · Forge · HBM Nuclear Tech",
+  "title": "Пункт управления в Minecraft",
+  "titleAccent": "RBMK Дисплей",
+  "lede": "Полный комплекс мониторинга для реакторов RBMK из HBM: четыре экрана, реальная версия с питанием HE/FE, удалённый SCRAM, команды терминала с конвейером, чёрный ящик истории и экспорт клипов.",
+  "primaryText": "Загрузки",
+  "primaryHref": "downloads.html",
+  "secondaryText": "Открыть вики",
+  "secondaryHref": "wiki.html"
+ },
+ "editions": {
+  "eyebrow": "Two Editions",
+  "title": "Один мод, две линейки",
+  "sub": "Функции идентичны, отличаются рендерер и пространство имён. Ставьте только одну.",
+  "items": [
+   {
+    "id": "rbmk",
+    "pill": "Основная",
+    "name": "RBMK Дисплей",
+    "modid": "jiezhirbmkmod",
+    "tagline": "v18.3 · рендерер TESR · наклонная установка",
+    "points": [
+     "Экраны рисуются через TESR (наследие оригинала)",
+     "Поддержка непрерывной наклонной установки",
+     "Та же линия, что и сохранения 17.x",
+     "Всё: четыре страницы / реальная версия / терминал / слайдшоу / аудит / экспорт"
+    ],
+    "wiki": "wiki.html",
+    "download": "downloads.html?mod=rbmk"
+   },
+   {
+    "id": "reset",
+    "pill": "Переиздание",
+    "name": "RBMK Дисплей (переиздание)",
+    "modid": "rbmkdisplay",
+    "tagline": "18.1-reset · без TESR · плоская установка",
+    "points": [
+     "Без TESR: блок-модели плюс слой отрисовки мира",
+     "Попадает в статические меши чанков — корректные перекрытия",
+     "Только плоская установка (наклон пока нет)",
+     "Пространство имён rbmkdisplay: — сохранения несовместимы"
+    ],
+    "wiki": "wiki-rbmk1.html",
+    "download": "downloads.html?mod=reset"
+   }
+  ]
+ },
+ "collect": {
+  "eyebrow": "Collection",
+  "title": "Что в каталоге",
+  "sub": "Последняя стабильная версия каждого мода и счётчик загрузок от репозитория (Gitee его не отдаёт).",
+  "empty": "Данные ещё не синхронизированы."
+ },
+ "downloads": {
+  "title": "Загрузки",
+  "lede": "Обе линейки на одной странице. Выберите название сверху — ниже список файлов по версиям.",
+  "boardLatest": "Последняя стабильная",
+  "boardSync": "Синхронизация",
+  "boardSyncNote": "Плановое задание забирает релизы с GitHub и Gitee.",
+  "localTitle": "Локальные сборки",
+  "localNote": "Пакеты, загруженные вручную через админку; приоритетнее релизов.",
+  "filters": {
+   "channelAll": "全部",
+   "severityAll": "不限性质",
+   "sourceAuto": "自动线路",
+   "sources": [
+    "Gitee",
+    "GitHub"
+   ]
+  },
+  "paramsTitle": "Параметры",
+  "paramsNote": "Общие для обеих линеек; различия указаны в колонках.",
+  "searchPlaceholder": "Поиск по версии / имени файла…",
+  "empty": "Нет подходящих версий.",
+  "installTitle": "Как установить",
+  "installSub": "Путь один: поставьте Forge и положите jar в mods.",
+  "installSteps": [
+   {
+    "title": "Поставьте Forge 1.12.2",
+    "text": "Forge 14.23.5.2860 (подойдёт любой 14.23.x), запустите игру один раз, чтобы появилась .minecraft/mods."
+   },
+   {
+    "title": "Положите jar в mods",
+    "text": "Скачанный .jar кладётся в .minecraft/mods/ без распаковки. Обе линейки сразу ставить нельзя."
+   },
+   {
+    "title": "Поставьте HBM Nuclear Tech",
+    "text": "Мод расширяет HBM: без него экраны сообщат об отсутствии источника данных."
+   },
+   {
+    "title": "Сверьтесь с таблицей",
+    "text": "Если «нужен HBM» — да, HBM обязателен. Проверьте modid, чтобы избежать конфликтов."
+   },
+   {
+    "title": "Мультиплеер",
+    "text": "Пакеты и команды регистрируются на сервере, рендер на клиенте; версии должны совпадать. С 18.3 клиент без мода допускается, но расхождение версий отклоняется."
+   },
+   {
+    "title": "Ничего не происходит",
+    "text": "Ищите в логе jiezhirbmkmod ... is loading. или rbmkdisplay ... is loading."
+   }
+  ],
+  "footerNote": "Файлы не перезаливаются: кнопки ведут прямо в репозитории автора. Gitee не отдаёт счётчик загрузок."
+ },
+ "footer": {
+  "note": "Личный сайт, ведёт baldih. Файлы лежат в GitHub Releases и релизах Gitee; сайт — статический HTML.",
+  "copyright": "Создано на основе JiezhiMod (автор jiezhi). При распространении сохраняйте подпись автора; коммерческое использование запрещено.",
+  "navTitle": "Навигация",
+  "linksTitle": "Ссылки",
+  "repoTitle": "仓库",
+  "nav": [
+   {
+    "text": "Главная",
+    "href": "index.html"
+   },
+   {
+    "text": "Вики",
+    "href": "wiki.html"
+   },
+   {
+    "text": "Загрузки",
+    "href": "downloads.html"
+   },
+   {
+    "text": "Авторы",
+    "href": "credits.html"
+   }
+  ],
+  "links": [
+   {
+    "text": "RBMK 显示屏 · GitHub",
+    "href": "https://github.com/appap1122/jiezhi-and-baldih-rbmk-monitor"
+   },
+   {
+    "text": "RBMK 显示屏 · Gitee",
+    "href": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor"
+   },
+   {
+    "text": "重置版 · GitHub",
+    "href": "https://github.com/appap1122/jiezhi-and-baldih-rbmk-monitor-reset"
+   },
+   {
+    "text": "重置版 · Gitee",
+    "href": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor-reset"
+   },
+   {
+    "text": "原作者主页",
+    "href": "https://space.bilibili.com/3494363348863838"
+   }
+  ]
+ },
+ "mods": [
+  {
+   "id": "rbmk",
+   "name": "RBMK Дисплей",
+   "shortName": "Основная",
+   "modid": "jiezhirbmkmod",
+   "version": "18.3",
+   "description": "Четыре экрана, реальная версия с HE/FE, команды терминала, чёрный ящик, экспорт.",
+   "requiresHbm": "是",
+   "wiki": "wiki.html",
+   "wikiExtras": [
+    "wiki-rbmk.html"
+   ],
+   "sources": [
+    {
+     "platform": "gitee",
+     "repo": "baldih/jiezhi-and-baldih-rbmk-monitor"
+    },
+    {
+     "platform": "github",
+     "repo": "appap1122/jiezhi-and-baldih-rbmk-monitor"
+    }
+   ]
+  },
+  {
+   "id": "reset",
+   "name": "RBMK Дисплей (переиздание)",
+   "shortName": "Переиздание",
+   "modid": "rbmkdisplay",
+   "version": "18.1-reset",
+   "description": "Без TESR: блок-модели плюс слой отрисовки мира.",
+   "requiresHbm": "是",
+   "wiki": "wiki-rbmk1.html",
+   "wikiExtras": [],
+   "sources": [
+    {
+     "platform": "gitee",
+     "repo": "baldih/jiezhi-and-baldih-rbmk-monitor-reset"
+    },
+    {
+     "platform": "github",
+     "repo": "appap1122/jiezhi-and-baldih-rbmk-monitor-reset"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "htmlLang": "ru"
+ },
+ "labels": {
+  "channel": {
+   "stable": "Стабильная",
+   "beta": "Бета",
+   "preview": "Превью"
+  },
+  "flag": {
+   "hotfix": "Срочное исправление",
+   "major": "Крупное обновление",
+   "unstable": "Нестабильная"
+  }
+ }
+}

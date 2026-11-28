@@ -84,7 +84,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 34px 0; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: #0a0d10;               /* 原来是半透明 + backdrop-filter，滚动时每帧模糊整屏 */
+  background: var(--nav-bg, #0a0d10); /* 半透明 + backdrop-filter 已去掉：滚动时每帧模糊整屏 */
   border-bottom: 1px solid var(--line);
 }
 .nav-inner {
@@ -606,4 +606,94 @@ footer.site-footer {
   .hero { padding: 52px 0 44px; }
   .params td:first-child { width: 38%; }
   .step { padding-left: 50px; }
+}
+
+
+/* ============================================================================
+   亮色主题（html[data-theme="light"]）
+   变量整体换一套，组件层基本不用改；少数硬编码颜色单独覆盖。
+   ========================================================================== */
+html[data-theme="light"] {
+  --bg: #f4f6f8;
+  --bg-2: #ffffff;
+  --panel: #ffffff;
+  --panel-2: #f7f9fb;
+  --panel-3: #eef2f6;
+  --line: #dde3ea;
+  --line-2: #c9d2dc;
+  --text: #131a21;
+  --text-2: #3b4a58;
+  --muted: #68798a;
+  --amber: #b37200;
+  --amber-dim: #8a5800;
+  --green: #17794a;
+  --red: #c22f38;
+  --blue: #0a63c4;
+  --violet: #6247cf;
+  --nav-bg: #ffffff;
+  --shadow: 0 14px 34px -22px rgba(20, 30, 40, .45);
+}
+html[data-theme="light"] body {
+  background: var(--bg);
+  background-image:
+    linear-gradient(rgba(20, 30, 40, .035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 30, 40, .035) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+html[data-theme="light"] .nav { background: var(--nav-bg); }
+html[data-theme="light"] .badge { background: var(--panel-2); }
+html[data-theme="light"] .console-body { color: var(--text-2); }
+html[data-theme="light"] .console-bar { background: rgba(0, 0, 0, .04); }
+html[data-theme="light"] .ticker { background: linear-gradient(90deg, rgba(179, 114, 0, .1), transparent 55%); }
+html[data-theme="light"] .hero h1 .accent {
+  background: linear-gradient(96deg, #b37200, #d18a00 45%, #c25a12);
+  -webkit-background-clip: text; background-clip: text;
+}
+html[data-theme="light"] .btn-primary {
+  background: linear-gradient(180deg, #f0b64a, #d99700 60%, #c28600);
+  border-color: #d99700;
+  color: #1a1206;
+}
+html[data-theme="light"] .btn-primary:hover { color: #1a1206; }
+html[data-theme="light"] .brand-mark { color: #fff; }
+html[data-theme="light"] .err-code {
+  background: linear-gradient(180deg, #d18a00, #b37200 60%, #7a4c00);
+  -webkit-background-clip: text; background-clip: text;
+  filter: none;
+}
+html[data-theme="light"] .notes { background: var(--bg-2); }
+html[data-theme="light"] code { background: rgba(179, 114, 0, .1); color: #8a5800; }
+
+/* ---------- 导航右侧控件：主题 + 语言 ---------- */
+.nav-tools { display: flex; align-items: center; gap: 8px; margin-left: 10px; }
+.icon-btn {
+  width: 34px; height: 32px;
+  display: grid; place-items: center;
+  border-radius: 8px;
+  border: 1px solid var(--line-2);
+  background: var(--panel-2);
+  color: var(--text-2);
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+}
+.icon-btn:hover { color: var(--amber); border-color: var(--amber-dim); }
+.lang-select {
+  height: 32px;
+  max-width: 148px;
+  border-radius: 8px;
+  border: 1px solid var(--line-2);
+  background: var(--panel-2);
+  color: var(--text-2);
+  font: 12.5px/1 var(--sans);
+  padding: 0 8px;
+  cursor: pointer;
+  outline: none;
+}
+.lang-select:hover, .lang-select:focus { border-color: var(--amber-dim); color: var(--text); }
+
+@media (max-width: 720px) {
+  .nav-tools { margin-left: auto; }
+  .lang-select { max-width: 104px; font-size: 11.5px; }
+  .nav-toggle { margin-left: 6px; }
 }
