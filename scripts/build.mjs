@@ -107,6 +107,9 @@ if (existsSync(i18nDir)) {
 
 // 4. 手工上传的下载包
 const dlCount = await copyDir(join(ROOT, 'public', 'downloads'), join(DIST, 'downloads'));
+// 仓库根 downloads/：随包发布的公开文件（多媒体依赖 zip 等）
+const pubDl = await copyDir(join(ROOT, 'downloads'), join(DIST, 'downloads'));
+console.log(`  ✓ downloads/ — ${pubDl} 个文件（含 public/downloads）`);
 console.log(`  ✓ downloads/ — ${dlCount} 个文件`);
 
 /* ---------- assets/data/latest.json：首页专用瘦身摘要 ----------
