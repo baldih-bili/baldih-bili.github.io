@@ -358,32 +358,32 @@
   "mediaDeps": {
     "title": "多媒体依赖（可选）",
     "lede": "媒体屏要播视频，需要 JavaCV + FFmpeg 的本地库。按你的系统下载对应的一个，解压后把里面的 jar 全部丢进 mods/。",
-    "note": "可选依赖：不装也能进游戏，只是媒体屏播不了视频（会提示解码器未就绪）。服务端不用装，播放纯客户端。版本 JavaCV 1.5.8 / FFmpeg 5.1.2。文件托管在独立仓库 baldih-bili/media-deps。",
+    "note": "可选依赖：不装也能进游戏，只是媒体屏播不了视频（会提示解码器未就绪）。服务端不用装，播放纯客户端。版本 JavaCV 1.5.8 / FFmpeg 5.1.2。文件托管在 baldih-bili/media-deps（GitHub Pages）。",
     "tag": "media-deps-1.5.8",
     "items": [
       {
         "label": "Windows (x86_64)",
         "file": "RBMK-Media-Deps-Windows.zip",
         "size": 18866032,
-        "url": "https://github.com/baldih-bili/media-deps/releases/download/1.5.8/RBMK-Media-Deps-Windows.zip"
+        "url": "https://baldih-bili.github.io/media-deps/RBMK-Media-Deps-Windows.zip"
       },
       {
         "label": "macOS Apple Silicon (M1/M2/M3)",
         "file": "RBMK-Media-Deps-Mac-ARM.zip",
         "size": 14916399,
-        "url": "https://github.com/baldih-bili/media-deps/releases/download/1.5.8/RBMK-Media-Deps-Mac-ARM.zip"
+        "url": "https://baldih-bili.github.io/media-deps/RBMK-Media-Deps-Mac-ARM.zip"
       },
       {
         "label": "macOS Intel (x86_64)",
         "file": "RBMK-Media-Deps-Mac-Intel.zip",
         "size": 16786636,
-        "url": "https://github.com/baldih-bili/media-deps/releases/download/1.5.8/RBMK-Media-Deps-Mac-Intel.zip"
+        "url": "https://baldih-bili.github.io/media-deps/RBMK-Media-Deps-Mac-Intel.zip"
       },
       {
         "label": "Linux (x86_64)",
         "file": "RBMK-Media-Deps-Linux.zip",
         "size": 17156119,
-        "url": "https://github.com/baldih-bili/media-deps/releases/download/1.5.8/RBMK-Media-Deps-Linux.zip"
+        "url": "https://baldih-bili.github.io/media-deps/RBMK-Media-Deps-Linux.zip"
       }
     ],
     "hint": "媒体屏要播放视频，需要额外的解码器依赖包（可选，按系统下载）→",

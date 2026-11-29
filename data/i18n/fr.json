@@ -308,7 +308,7 @@
  "mediaDeps": {
   "title": "Dépendances multimédia (optionnel)",
   "lede": "Lire une vidéo sur un écran média nécessite les bibliothèques natives JavaCV + FFmpeg. Téléchargez celle de votre système et placez tous les jar dans mods/.",
-  "note": "Optionnel : sans elles le jeu démarre, l'écran média ne peut simplement pas décoder la vidéo. Inutile côté serveur, la lecture est côté client. JavaCV 1.5.8 / FFmpeg 5.1.2. Les fichiers sont dans le dépôt séparé baldih-bili/media-deps.",
+  "note": "Optionnel : sans elles le jeu démarre, l'écran média ne peut simplement pas décoder la vidéo. Inutile côté serveur, la lecture est côté client. JavaCV 1.5.8 / FFmpeg 5.1.2. Les fichiers sont hébergés sur baldih-bili/media-deps (GitHub Pages).",
   "hint": "Lire une vidéo sur un écran média nécessite un paquet décodeur supplémentaire (optionnel, selon l'OS) →",
   "repo": "https://github.com/baldih-bili/media-deps"
  }
