@@ -131,7 +131,12 @@
     "text": "Im Log nach jiezhirbmkmod ... is loading. oder rbmkdisplay ... is loading. suchen."
    }
   ],
-  "footerNote": "Dateien werden nicht gespiegelt: Die Buttons zeigen direkt auf die Repositories. Gitee liefert keinen Downloadzähler."
+  "footerNote": "Dateien werden nicht gespiegelt: Die Buttons zeigen direkt auf die Repositories. Gitee liefert keinen Downloadzähler.",
+  "jumpVersions": "Versionen",
+  "jumpMedia": "Medien-Abhängigkeiten",
+  "jumpMediaBadge": "optional",
+  "jumpParams": "Technische Daten",
+  "jumpInstall": "Installation"
  },
  "footer": {
   "note": "Persönliche Seite von baldih. Dateien liegen in GitHub Releases und Gitee-Releases; die Seite selbst ist statisches HTML.",

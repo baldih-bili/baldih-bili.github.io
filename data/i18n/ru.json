@@ -131,7 +131,12 @@
     "text": "Ищите в логе jiezhirbmkmod ... is loading. или rbmkdisplay ... is loading."
    }
   ],
-  "footerNote": "Файлы не перезаливаются: кнопки ведут прямо в репозитории автора. Gitee не отдаёт счётчик загрузок."
+  "footerNote": "Файлы не перезаливаются: кнопки ведут прямо в репозитории автора. Gitee не отдаёт счётчик загрузок.",
+  "jumpVersions": "Версии",
+  "jumpMedia": "Медиа-зависимости",
+  "jumpMediaBadge": "опц.",
+  "jumpParams": "Параметры",
+  "jumpInstall": "Установка"
  },
  "footer": {
   "note": "Личный сайт, ведёт baldih. Файлы лежат в GitHub Releases и релизах Gitee; сайт — статический HTML.",

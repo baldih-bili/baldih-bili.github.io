@@ -131,7 +131,12 @@
     "text": "ログに jiezhirbmkmod ... is loading. または rbmkdisplay ... is loading. があるか確認。"
    }
   ],
-  "footerNote": "ファイルは転載しません。ダウンロードは作者のリポジトリへ直接つながります。Gitee はダウンロード数を公開していません。"
+  "footerNote": "ファイルは転載しません。ダウンロードは作者のリポジトリへ直接つながります。Gitee はダウンロード数を公開していません。",
+  "jumpVersions": "バージョン一覧",
+  "jumpMedia": "メディア依存",
+  "jumpMediaBadge": "任意",
+  "jumpParams": "仕様",
+  "jumpInstall": "導入方法"
  },
  "footer": {
   "note": "baldih が管理する個人サイト。ファイルは GitHub Release と Gitee リリースに置かれ、サイト自体は静的 HTML です。",

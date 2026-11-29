@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:15:57.201Z",
+  "updated_at": "2026-11-28T12:14:28.529Z",
   "sources": [
     {
       "platform": "gitee",
@@ -24,42 +24,6 @@
   ],
   "repos": {
     "gitee:baldih/jiezhi-and-baldih-rbmk-monitor": [
-      {
-        "tag": "media-deps-1.5.8",
-        "name": "多媒体依赖包 v1.5.8（全平台）",
-        "notes": "多媒体功能（媒体屏 / 视频播放）需要 JavaCV + FFmpeg 的本地库。mod 本体不带这些库，\n按系统下载对应分包，解压后把 jar 全部丢进 .minecraft/mods/。\n\nWindows (x86_64) ............ RBMK-Media-Deps-Windows.zip\nmacOS Apple Silicon (M1/M2/M3) RBMK-Media-Deps-Mac-ARM.zip\nmacOS Intel (x86_64) ........ RBMK-Media-Deps-Mac-Intel.zip\nLinux (x86_64) .............. RBMK-Media-Deps-Linux.zip\n\n每个包里 5 个 jar：\n  javacv-1.5.8.jar                      JavaCV 核心 API\n  javacpp-1.5.8.jar                     JavaCPP 核心\n  javacpp-1.5.8-<platform>.jar          JavaCPP 平台本地库\n  ffmpeg-5.1.2-1.5.8.jar                FFmpeg 绑定 API\n  ffmpeg-5.1.2-1.5.8-<platform>.jar     FFmpeg 本地库（解码器本体）\n\n说明：\n- 只下你系统那一个，不用全下。\n- 可选依赖：不装也能进游戏，只是媒体屏播不了视频。\n- 服务端不用装，媒体播放是纯客户端的。\n- 装完重启游戏即可。\n\n版本：JavaCV 1.5.8 / FFmpeg 5.1.2（对应 mod 18.4）\n",
-        "prerelease": false,
-        "date": "2026-11-29T09:00:36+08:00",
-        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
-        "channel": "stable",
-        "flags": [],
-        "assets": [
-          {
-            "name": "RBMK-Media-Deps-Windows.zip",
-            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/media-deps-1.5.8/RBMK-Media-Deps-Windows.zip"
-          },
-          {
-            "name": "RBMK-Media-Deps-Mac-ARM.zip",
-            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/media-deps-1.5.8/RBMK-Media-Deps-Mac-ARM.zip"
-          },
-          {
-            "name": "RBMK-Media-Deps-Mac-Intel.zip",
-            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/media-deps-1.5.8/RBMK-Media-Deps-Mac-Intel.zip"
-          },
-          {
-            "name": "RBMK-Media-Deps-Linux.zip",
-            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/media-deps-1.5.8/RBMK-Media-Deps-Linux.zip"
-          },
-          {
-            "name": "media-deps-1.5.8.zip",
-            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/media-deps-1.5.8.zip"
-          },
-          {
-            "name": "media-deps-1.5.8.tar.gz",
-            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/media-deps-1.5.8.tar.gz"
-          }
-        ]
-      },
       {
         "tag": "18.4",
         "name": "v18.4",
@@ -1353,42 +1317,6 @@
     ],
     "github:baldih-bili/jiezhi-and-baldih-rbmk-monitor": [
       {
-        "tag": "media-deps-1.5.8",
-        "name": "多媒体依赖包 v1.5.8（全平台）",
-        "notes": "多媒体功能（媒体屏 / 视频播放）需要 JavaCV + FFmpeg 的本地库。mod 本体不带这些库，\n按你的系统下载对应的分包，解压后把里面的 jar 全部丢进 `.minecraft/mods/`（或 `mods/rbmk_media/libs/`）。\n\n| 系统 | 下载 |\n|---|---|\n| **Windows**（x86_64） | `RBMK-Media-Deps-Windows.zip` |\n| **macOS Apple Silicon**（M1/M2/M3） | `RBMK-Media-Deps-Mac-ARM.zip` |\n| **macOS Intel**（x86_64） | `RBMK-Media-Deps-Mac-Intel.zip` |\n| **Linux**（x86_64） | `RBMK-Media-Deps-Linux.zip` |\n\n每个包里是同一套 5 个 jar：\n\n```\njavacv-1.5.8.jar                       JavaCV 核心 API\njavacpp-1.5.8.jar                      JavaCPP 核心\njavacpp-1.5.8-<platform>.jar           JavaCPP 平台本地库\nffmpeg-5.1.2-1.5.8.jar                 FFmpeg 绑定 API\nffmpeg-5.1.2-1.5.8-<platform>.jar      FFmpeg 本地库（解码器本体）\n```\n\n几点说明：\n\n- **不用全下**，只下你系统那一个。\n- 这些是**可选依赖**：不装也能进游戏、也能用其它功能，只是媒体屏播不了视频，\n  屏幕会显示\"解码器未就绪\"。\n- 服务端不用装；媒体播放是纯客户端的。\n- 装完重启游戏，媒体屏右键就能选文件了。\n\n版本：JavaCV 1.5.8 / FFmpeg 5.1.2（对应 mod 18.4）。\n",
-        "prerelease": false,
-        "date": "2026-11-29T00:56:25Z",
-        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/media-deps-1.5.8",
-        "channel": "stable",
-        "flags": [],
-        "assets": [
-          {
-            "name": "RBMK-Media-Deps-Linux.zip",
-            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/media-deps-1.5.8/RBMK-Media-Deps-Linux.zip",
-            "size": 17156119,
-            "downloads": 2
-          },
-          {
-            "name": "RBMK-Media-Deps-Mac-ARM.zip",
-            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/media-deps-1.5.8/RBMK-Media-Deps-Mac-ARM.zip",
-            "size": 14916399,
-            "downloads": 2
-          },
-          {
-            "name": "RBMK-Media-Deps-Mac-Intel.zip",
-            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/media-deps-1.5.8/RBMK-Media-Deps-Mac-Intel.zip",
-            "size": 16786636,
-            "downloads": 2
-          },
-          {
-            "name": "RBMK-Media-Deps-Windows.zip",
-            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/media-deps-1.5.8/RBMK-Media-Deps-Windows.zip",
-            "size": 18866032,
-            "downloads": 2
-          }
-        ]
-      },
-      {
         "tag": "18.4",
         "name": "v18.4",
         "notes": "RBMK 显示屏 v18.4 —— 终端新增 `void` 指令\n\n## 正空泡系数\n\nRBMK 的冷却剂兼作慢化剂的一部分：水在堆芯里沸腾成蒸汽后，空泡里的密度骤降，\n慢化变少，但中子被吸收减少得更多 —— 净效果是**反应性上升**。这就是著名的\n正空泡系数，也是 1986 年那次事故的直接推手。\n\n终端里新增：\n\n```\nvoid\n```\n\n输出三行：\n\n```\nVoid fraction    : 41.3%\nVoid coefficient : +34.6%   (base 42.0% x rod factor 82.4%)\nVoid reactivity  : +14.3%\n```\n\n- **空泡率** = 蒸汽 / (蒸汽 + 锅炉水)\n- **系数** = 42% × (0.45 + 0.55 × 抽棒率)：全插 0.45 倍，全抽 1.00 倍\n- **反应性贡献** = 空泡率 × 系数；超过 18% 会标 `[POSITIVE - self-accelerating]`\n\n数据来自 `RbmkSnapshot`，与 `status` 同源，只需要最近一次扫描，不发包。\n这是估算值，不是 HBM 内部物理量的直读。\n\n## 其它\n\n- 版本号 18.3 → 18.4（`Tags.VERSION` 与 `project.version` 同步，`verifyModMetadata` 通过）\n- 编译：JDK 8u302 + Gradle 7.5.1，`build` 通过；产物 `RBMK-Monitor-18.4.jar`\n",
@@ -1402,7 +1330,7 @@
             "name": "RBMK-Monitor-18.4.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.4/RBMK-Monitor-18.4.jar",
             "size": 1712507,
-            "downloads": 2
+            "downloads": 0
           }
         ]
       },
@@ -1420,7 +1348,7 @@
             "name": "RBMK-Monitor-18.3.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.3/RBMK-Monitor-18.3.jar",
             "size": 1711582,
-            "downloads": 4
+            "downloads": 3
           }
         ]
       },
@@ -1438,7 +1366,7 @@
             "name": "RBMK-Monitor-18.2.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.2/RBMK-Monitor-18.2.jar",
             "size": 1690976,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1456,13 +1384,13 @@
             "name": "15.3ForgeGradle-example-master.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.3/15.3ForgeGradle-example-master.zip",
             "size": 4091604,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-15.3.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.3/RBMK-Monitor-15.3.jar",
             "size": 617779,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1480,19 +1408,19 @@
             "name": "15.2-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.2-beta/15.2-ForgeGradle-example-master.rar",
             "size": 3765161,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Media-Deps-Windows.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.2-beta/RBMK-Media-Deps-Windows.zip",
             "size": 18160265,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-15.2-beta.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.2-beta/RBMK-Monitor-15.2-beta.jar",
             "size": 616055,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1510,13 +1438,13 @@
             "name": "15.1ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.1/15.1ForgeGradle-example-master.rar",
             "size": 3750073,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-15.1.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.1/RBMK-Monitor-15.1.jar",
             "size": 590234,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1534,13 +1462,13 @@
             "name": "15.0-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.0-beta/15.0-ForgeGradle-example-master.rar",
             "size": 3910714,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-15.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/15.0-beta/RBMK-Monitor-15.0.jar",
             "size": 586075,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1560,13 +1488,13 @@
             "name": "14.1ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/14.1-hotfix-beta/14.1ForgeGradle-example-master.rar",
             "size": 1106802,
-            "downloads": 3
+            "downloads": 2
           },
           {
             "name": "RBMK-Monitor-14.1.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/14.1-hotfix-beta/RBMK-Monitor-14.1.jar",
             "size": 575247,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1584,7 +1512,7 @@
             "name": "RBMK-Monitor-14.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/14.0-beta/RBMK-Monitor-14.0.jar",
             "size": 573282,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1602,13 +1530,13 @@
             "name": "13.1-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/13.1-beta/13.1-ForgeGradle-example-master.rar",
             "size": 3395726,
-            "downloads": 3
+            "downloads": 2
           },
           {
             "name": "RBMK-Monitor-13.1-beta.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/13.1-beta/RBMK-Monitor-13.1-beta.jar",
             "size": 572414,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1626,13 +1554,13 @@
             "name": "13.0-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/13.0/13.0-ForgeGradle-example-master.rar",
             "size": 3353925,
-            "downloads": 3
+            "downloads": 2
           },
           {
             "name": "RBMK-Monitor-13.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/13.0/RBMK-Monitor-13.0.jar",
             "size": 570956,
-            "downloads": 3
+            "downloads": 2
           }
         ]
       },
@@ -1650,13 +1578,13 @@
             "name": "12.0-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/12.0-beta/12.0-ForgeGradle-example-master.rar",
             "size": 3349116,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-12.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/12.0-beta/RBMK-Monitor-12.0.jar",
             "size": 557149,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1674,13 +1602,13 @@
             "name": "11.9-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.9-beta/11.9-ForgeGradle-example-master.rar",
             "size": 3333474,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.9.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.9-beta/RBMK-Monitor-11.9.jar",
             "size": 553313,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1698,13 +1626,13 @@
             "name": "11.8-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.8-beta/11.8-ForgeGradle-example-master.rar",
             "size": 3332945,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.8.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.8-beta/RBMK-Monitor-11.8.jar",
             "size": 552380,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1722,13 +1650,13 @@
             "name": "11.7-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.7-beta/11.7-ForgeGradle-example-master.rar",
             "size": 3337491,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.7.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.7-beta/RBMK-Monitor-11.7.jar",
             "size": 547790,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1746,13 +1674,13 @@
             "name": "11.6-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.6-beta/11.6-ForgeGradle-example-master.rar",
             "size": 3324934,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.6.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.6-beta/RBMK-Monitor-11.6.jar",
             "size": 544212,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1770,13 +1698,13 @@
             "name": "11.5-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.5-beta/11.5-ForgeGradle-example-master.rar",
             "size": 3320185,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.5.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.5-beta/RBMK-Monitor-11.5.jar",
             "size": 543009,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1794,13 +1722,13 @@
             "name": "11.4-ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.4-beta/11.4-ForgeGradle-example-master.rar",
             "size": 3304073,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.4.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.4-beta/RBMK-Monitor-11.4.jar",
             "size": 538729,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1820,13 +1748,13 @@
             "name": "ForgeGradle-example-master-11.3.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/v11.3-hotfix-beta/ForgeGradle-example-master-11.3.rar",
             "size": 3282457,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.3.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/v11.3-hotfix-beta/RBMK-Monitor-11.3.jar",
             "size": 531827,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1844,13 +1772,13 @@
             "name": "ForgeGradle-example-v11.2.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.2/ForgeGradle-example-v11.2.zip",
             "size": 661110,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.2.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.2/RBMK-Monitor-11.2.jar",
             "size": 527478,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1868,13 +1796,13 @@
             "name": "ForgeGradle-example-master.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.0/ForgeGradle-example-master.zip",
             "size": 3126924,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-11.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/11.0/RBMK-Monitor-11.0.jar",
             "size": 515743,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1892,13 +1820,13 @@
             "name": "RBMK-Monitor-7.2-src_3b726a77.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/9.0/RBMK-Monitor-7.2-src_3b726a77.zip",
             "size": 646823,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-9.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/9.0/RBMK-Monitor-9.0.jar",
             "size": 486378,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1916,13 +1844,13 @@
             "name": "RBMK-Monitor-7.1-src_9b4df2b9.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/8.0/RBMK-Monitor-7.1-src_9b4df2b9.zip",
             "size": 605665,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-8.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/8.0/RBMK-Monitor-8.0.jar",
             "size": 405182,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1940,13 +1868,13 @@
             "name": "RBMK-Monitor-7.0-src.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/7.0/RBMK-Monitor-7.0-src.zip",
             "size": 2740058,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-7.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/7.0/RBMK-Monitor-7.0.jar",
             "size": 354218,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1964,13 +1892,13 @@
             "name": "ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/6.1/ForgeGradle-example-master.rar",
             "size": 3015011,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-6.1.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/6.1/RBMK-Monitor-6.1.jar",
             "size": 347636,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -1988,13 +1916,13 @@
             "name": "ForgeGradle-example-master.rar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/5.2/ForgeGradle-example-master.rar",
             "size": 2299218,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-5.2.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/5.2/RBMK-Monitor-5.2.jar",
             "size": 208127,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -2012,13 +1940,13 @@
             "name": "RBMK-Monitor-5.1-.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/5.1/RBMK-Monitor-5.1-.zip",
             "size": 143099,
-            "downloads": 2
+            "downloads": 1
           },
           {
             "name": "RBMK-Monitor-5.1.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/5.1/RBMK-Monitor-5.1.jar",
             "size": 208111,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -2036,7 +1964,7 @@
             "name": "jiezhi-rbmk-monitor-1.12.2-5.0.0-rbmk.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/5.0.0/jiezhi-rbmk-monitor-1.12.2-5.0.0-rbmk.jar",
             "size": 207001,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },
@@ -2056,7 +1984,7 @@
             "name": "jiezhi-rbmk-monitor-1.12.2-1.0.0-rbmk.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/4.1/jiezhi-rbmk-monitor-1.12.2-1.0.0-rbmk.jar",
             "size": 117827,
-            "downloads": 1
+            "downloads": 0
           }
         ]
       },
@@ -2074,7 +2002,7 @@
             "name": "jiezhimod-merged-4.0.rbmk.1.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/4.0/jiezhimod-merged-4.0.rbmk.1.jar",
             "size": 736507,
-            "downloads": 2
+            "downloads": 1
           }
         ]
       },

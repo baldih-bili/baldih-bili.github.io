@@ -36,13 +36,19 @@
       <h1 data-cfg="downloads.title">下载中心</h1>
       <p class="lede" data-cfg="downloads.lede" data-page-lede></p>
       <div class="tabs" id="modTabs" role="tablist" aria-label="模组切换"></div>
-      <p class="muted" style="font-size:13px;margin:-6px 0 4px">
-        <span data-cfg="mediaDeps.hint"></span> <a href="#media-deps">↓</a>
-      </p>
+      <nav class="jump-nav" aria-label="页面板块">
+        <a href="#versions" data-cfg="downloads.jumpVersions">版本列表</a>
+        <a href="#media-deps" class="hot">
+          <span data-cfg="downloads.jumpMedia">多媒体依赖</span>
+          <span class="jump-badge" data-cfg="downloads.jumpMediaBadge">可选</span>
+        </a>
+        <a href="#params" data-cfg="downloads.jumpParams">参数表</a>
+        <a href="#install" data-cfg="downloads.jumpInstall">安装说明</a>
+      </nav>
     </div>
   </section>
 
-  <section style="padding-top:0">
+  <section style="padding-top:0" id="versions">
     <div class="wrap">
       <div class="dl-layout">
         <div>

@@ -131,7 +131,12 @@
     "text": "로그에서 jiezhirbmkmod ... is loading. 또는 rbmkdisplay ... is loading. 를 확인하세요."
    }
   ],
-  "footerNote": "파일을 재호스팅하지 않습니다. 다운로드는 작성자 저장소로 직접 연결됩니다. Gitee는 다운로드 수를 제공하지 않습니다."
+  "footerNote": "파일을 재호스팅하지 않습니다. 다운로드는 작성자 저장소로 직접 연결됩니다. Gitee는 다운로드 수를 제공하지 않습니다.",
+  "jumpVersions": "버전 목록",
+  "jumpMedia": "미디어 의존성",
+  "jumpMediaBadge": "선택",
+  "jumpParams": "사양",
+  "jumpInstall": "설치"
  },
  "footer": {
   "note": "baldih가 운영하는 개인 사이트. 파일은 GitHub Release와 Gitee 릴리스에 있으며 사이트는 순수 정적 HTML입니다.",

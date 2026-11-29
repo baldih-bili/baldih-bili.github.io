@@ -131,7 +131,12 @@
         "text": "先看启动日志里有没有 jiezhirbmkmod ... is loading. 或 rbmkdisplay ... is loading.。没有就是没加载，多半是 Forge 版本或 jar 放错目录。"
       }
     ],
-    "footerNote": "文件不转存。下载按钮直连作者自己的仓库（GitHub / Gitee），本站只做索引；作者删了某个版本，按钮会跳回发布页。下载次数是仓库自己的统计，Gitee 不提供该数据，所以那边显示「不提供」。"
+    "footerNote": "文件不转存。下载按钮直连作者自己的仓库（GitHub / Gitee），本站只做索引；作者删了某个版本，按钮会跳回发布页。下载次数是仓库自己的统计，Gitee 不提供该数据，所以那边显示「不提供」。",
+    "jumpVersions": "版本列表",
+    "jumpMedia": "多媒体依赖",
+    "jumpMediaBadge": "可选",
+    "jumpParams": "参数表",
+    "jumpInstall": "安装说明"
   },
   "footer": {
     "note": "由「baldih」维护的个人分享站。文件同步托管于 GitHub Release 与 Gitee 发行版，站点本身是纯静态页面。",

@@ -793,3 +793,42 @@ html[data-theme="light"] .term-input-row { background: rgba(0, 0, 0, .03); }
   #meltFlash.on { transition: none; }
   #meltFlash.fading { transition: opacity .3s linear; }
 }
+
+/* ---------- 页面板块跳转（下载中心顶部） ---------- */
+.jump-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 6px 0 18px;
+}
+.jump-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: var(--panel-2);
+  color: var(--text-2);
+  font-size: 13px;
+  line-height: 1;
+  transition: border-color .12s, color .12s, background .12s;
+}
+.jump-nav a:hover { color: var(--text); border-color: var(--amber-dim); }
+.jump-nav a.hot {
+  color: #17130a;
+  background: linear-gradient(180deg, #ffc247, var(--amber) 65%, #e69a00);
+  border-color: #ffcf70;
+  font-weight: 700;
+}
+.jump-nav a.hot:hover { color: #17130a; }
+.jump-badge {
+  font: 600 10.5px/1 var(--mono);
+  letter-spacing: .04em;
+  padding: 3px 5px;
+  border-radius: 4px;
+  background: rgba(20, 16, 6, .28);
+  color: #17130a;
+}
+html[data-theme="light"] .jump-nav a.hot { color: #1a1206; }
+html[data-theme="light"] .jump-badge { background: rgba(255, 255, 255, .45); color: #1a1206; }

@@ -131,7 +131,12 @@
     "text": "Cherchez jiezhirbmkmod ... is loading. ou rbmkdisplay ... is loading. dans le journal."
    }
   ],
-  "footerNote": "Les fichiers ne sont pas réhébergés : les boutons pointent vers les dépôts de l'auteur. Gitee ne fournit pas de compteur."
+  "footerNote": "Les fichiers ne sont pas réhébergés : les boutons pointent vers les dépôts de l'auteur. Gitee ne fournit pas de compteur.",
+  "jumpVersions": "Versions",
+  "jumpMedia": "Dépendances média",
+  "jumpMediaBadge": "option",
+  "jumpParams": "Spécifications",
+  "jumpInstall": "Installation"
  },
  "footer": {
   "note": "Site personnel tenu par baldih. Les fichiers restent sur GitHub Releases et les releases Gitee ; le site est du HTML statique.",

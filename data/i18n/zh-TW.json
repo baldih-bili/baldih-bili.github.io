@@ -131,7 +131,12 @@
     "text": "先看啟動日誌有沒有 jiezhirbmkmod ... is loading. 或 rbmkdisplay ... is loading.。"
    }
   ],
-  "footerNote": "檔案不轉存。下載按鈕直連作者自己的倉庫，本站只做索引；Gitee 不提供下載次數。"
+  "footerNote": "檔案不轉存。下載按鈕直連作者自己的倉庫，本站只做索引；Gitee 不提供下載次數。",
+  "jumpVersions": "版本列表",
+  "jumpMedia": "多媒體依賴",
+  "jumpMediaBadge": "可選",
+  "jumpParams": "參數表",
+  "jumpInstall": "安裝說明"
  },
  "footer": {
   "note": "由「baldih」維護的個人分享站。檔案同步託管於 GitHub Release 與 Gitee 發行版，站點本身是純靜態頁面。",

@@ -131,7 +131,12 @@
     "text": "Look for jiezhirbmkmod ... is loading. or rbmkdisplay ... is loading. in the log."
    }
   ],
-  "footerNote": "Files are not re-hosted. Download buttons point straight at the author's repositories; Gitee exposes no download counter."
+  "footerNote": "Files are not re-hosted. Download buttons point straight at the author's repositories; Gitee exposes no download counter.",
+  "jumpVersions": "Versions",
+  "jumpMedia": "Media deps",
+  "jumpMediaBadge": "optional",
+  "jumpParams": "Specs",
+  "jumpInstall": "Install"
  },
  "footer": {
   "note": "A personal fan site maintained by baldih. Files stay on GitHub Releases and Gitee releases; this site is plain static HTML.",
