@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T06:09:23.986Z",
+  "updated_at": "2026-11-29T16:57:01.487Z",
   "sources": [
     {
       "platform": "gitee",
@@ -24,6 +24,30 @@
   ],
   "repos": {
     "gitee:baldih/jiezhi-and-baldih-rbmk-monitor": [
+      {
+        "tag": "18.4.1",
+        "name": "v18.4.1",
+        "notes": "崩溃修复版（18.4.0 → 18.4.1）\n\n修了什么\n世界加载崩溃，原因是物品注册名冲突：ItemRefreshTunerBasic 注册成了\nrbmk_refresh_tuner_basic，与已存在的同名 id 撞车。\n\n现在改为：rbmk_refresh_tuner_basic_v1\n\n- 两个配方 json 同步更新（有序 + 无序）\n- translationKey 保持 rbmk_refresh_tuner_basic，名称与 tooltip 不变\n- RbmkClientProxy 的模型绑定不变，贴图正常\n- 普通版 rbmk_refresh_tuner 一行未动\n\n版本\nTags.VERSION 与 project.version 同步 18.4.1，verifyModMetadata 通过；\nJDK 8u302 + Gradle 7.5.1 编译成功，产物 RBMK-Monitor-18.4.1.jar。\n\n注意：注册名变了，旧存档里已有的普通版刷新器会变成未知物品，\n建议开新档或在升级前回收。\n",
+        "prerelease": false,
+        "date": "2026-11-29T22:52:41+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.4.1.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.4.1/RBMK-Monitor-18.4.1.jar"
+          },
+          {
+            "name": "18.4.1.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.4.1.zip"
+          },
+          {
+            "name": "18.4.1.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.4.1.tar.gz"
+          }
+        ]
+      },
       {
         "tag": "18.4",
         "name": "v18.4",
@@ -1316,6 +1340,24 @@
       }
     ],
     "github:baldih-bili/jiezhi-and-baldih-rbmk-monitor": [
+      {
+        "tag": "18.4.1",
+        "name": "v18.4.1",
+        "notes": "崩溃修复版（18.4.0 → 18.4.1）\n\n## 修了什么\n\n世界加载时崩溃，原因是物品注册名冲突：`ItemRefreshTunerBasic` 注册成了\n`rbmk_refresh_tuner_basic`，与已存在的同名 id 撞车。\n\n现在改为：\n\n```\nrbmk_refresh_tuner_basic_v1\n```\n\n- 两个配方 json 同步更新（有序合成 + 无序合成）\n- `translationKey` 保持 `rbmk_refresh_tuner_basic`，中英文名称与 tooltip 不变\n- `RbmkClientProxy` 里的模型绑定不变，贴图正常\n- 普通版 `rbmk_refresh_tuner` 一行未动\n\n## 版本\n\n`Tags.VERSION` 与 `project.version` 同步到 18.4.1，`verifyModMetadata` 通过；\nJDK 8u302 + Gradle 7.5.1 编译成功，产物 `RBMK-Monitor-18.4.1.jar`。\n\n> 注意：注册名变了，旧存档里已有的普通版刷新器会变成「未知物品」，\n> 建议开新档或在升级前把手中的普通版刷新器回收。\n",
+        "prerelease": false,
+        "date": "2026-11-29T14:52:24Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.4.1",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.4.1.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.4.1/RBMK-Monitor-18.4.1.jar",
+            "size": 1712535,
+            "downloads": 2
+          }
+        ]
+      },
       {
         "tag": "18.4",
         "name": "v18.4",
