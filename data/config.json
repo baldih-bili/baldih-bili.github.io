@@ -384,6 +384,7 @@
         "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/media-deps-1.5.8/RBMK-Media-Deps-Linux.zip",
         "alt": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/media-deps-1.5.8/RBMK-Media-Deps-Linux.zip"
       }
-    ]
+    ],
+    "hint": "媒体屏要播放视频，需要额外的解码器依赖包（可选，按系统下载）→"
   }
 }

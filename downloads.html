@@ -36,6 +36,9 @@
       <h1 data-cfg="downloads.title">下载中心</h1>
       <p class="lede" data-cfg="downloads.lede" data-page-lede></p>
       <div class="tabs" id="modTabs" role="tablist" aria-label="模组切换"></div>
+      <p class="muted" style="font-size:13px;margin:-6px 0 4px">
+        <span data-cfg="mediaDeps.hint"></span> <a href="#media-deps">↓</a>
+      </p>
     </div>
   </section>
 
@@ -100,6 +103,19 @@
     </div>
   </section>
 
+  <!-- 多媒体依赖 -->
+  <section class="soft" id="media-deps">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div class="eyebrow">Media deps</div>
+        <h2 data-cfg="mediaDeps.title">多媒体依赖（可选）</h2>
+        <p class="lede" data-cfg="mediaDeps.lede"></p>
+      </div>
+      <div class="grid grid-4" id="mediaDepsGrid" data-reveal></div>
+      <p class="muted" style="font-size:12.5px;margin-top:14px" data-cfg="mediaDeps.note"></p>
+    </div>
+  </section>
+
   <!-- 参数表 -->
   <section class="soft" id="params">
     <div class="wrap">
@@ -129,19 +145,6 @@
           </tbody>
         </table>
       </div>
-    </div>
-  </section>
-
-  <!-- 多媒体依赖 -->
-  <section class="soft" id="media-deps">
-    <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <div class="eyebrow">Media deps</div>
-        <h2 data-cfg="mediaDeps.title">多媒体依赖（可选）</h2>
-        <p class="lede" data-cfg="mediaDeps.lede"></p>
-      </div>
-      <div class="grid grid-4" id="mediaDepsGrid" data-reveal></div>
-      <p class="muted" style="font-size:12.5px;margin-top:14px" data-cfg="mediaDeps.note"></p>
     </div>
   </section>
 

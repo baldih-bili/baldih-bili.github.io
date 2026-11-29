@@ -303,6 +303,7 @@
  "mediaDeps": {
   "title": "Media dependencies (optional)",
   "lede": "Playing video on a media screen needs the JavaCV + FFmpeg native libraries. Download the one for your OS and drop every jar inside into mods/.",
-  "note": "Optional: the game runs fine without it — media screens just cannot decode video. Servers don't need it; playback is client-side. JavaCV 1.5.8 / FFmpeg 5.1.2."
+  "note": "Optional: the game runs fine without it — media screens just cannot decode video. Servers don't need it; playback is client-side. JavaCV 1.5.8 / FFmpeg 5.1.2.",
+  "hint": "Playing video on a media screen needs an extra decoder bundle (optional, pick your OS) →"
  }
 }

@@ -303,6 +303,7 @@
  "mediaDeps": {
   "title": "Medien-Abhängigkeiten (optional)",
   "lede": "Für Videowiedergabe auf einem Medienschild werden die nativen JavaCV- + FFmpeg-Bibliotheken benötigt. Lade die Datei für dein System und lege alle enthaltenen jar in mods/.",
-  "note": "Optional: ohne sie läuft das Spiel, das Medienschild kann nur kein Video dekodieren. Server brauchen sie nicht, Wiedergabe ist clientseitig. JavaCV 1.5.8 / FFmpeg 5.1.2."
+  "note": "Optional: ohne sie läuft das Spiel, das Medienschild kann nur kein Video dekodieren. Server brauchen sie nicht, Wiedergabe ist clientseitig. JavaCV 1.5.8 / FFmpeg 5.1.2.",
+  "hint": "Für Videowiedergabe auf dem Medienschild wird ein zusätzliches Decoder-Paket benötigt (optional, je OS) →"
  }
 }
