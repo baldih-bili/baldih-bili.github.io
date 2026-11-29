@@ -115,6 +115,26 @@
     }).join('');
   }
 
+  function renderMediaDeps(cfg) {
+    var host = document.getElementById('mediaDepsGrid');
+    if (!host) return;
+    var d = cfg.mediaDeps || {};
+    var items = d.items || [];
+    if (!items.length) { host.innerHTML = ''; return; }
+    host.innerHTML = items.map(function (it) {
+      var size = it.size ? (it.size / 1048576).toFixed(1) + ' MB' : '';
+      return '<div class="card">' +
+        '<h3 style="font-size:15px;margin-bottom:8px">' + esc(it.label) + '</h3>' +
+        '<div class="muted" style="font:12px/1.7 var(--mono);word-break:break-all">' + esc(it.file) + '</div>' +
+        '<div class="muted" style="font:12px/1.7 var(--mono)">' + esc(size) + '</div>' +
+        '<div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">' +
+          '<a class="btn btn-sm btn-primary" href="' + esc(it.url) + '" target="_blank" rel="noopener">下载</a>' +
+          (it.alt ? '<a class="btn btn-sm btn-ghost" href="' + esc(it.alt) + '" target="_blank" rel="noopener">Gitee</a>' : '') +
+        '</div>' +
+      '</div>';
+    }).join('');
+  }
+
   window.RBMKSite = {
     boot: function (cfg) {
       navToggle();
@@ -122,7 +142,7 @@
       videoFacade();
       year();
       latestVersion();
-      if (cfg) { renderEditions(cfg); renderInstall(cfg); }
+      if (cfg) { renderEditions(cfg); renderInstall(cfg); renderMediaDeps(cfg); }
     }
   };
 })();

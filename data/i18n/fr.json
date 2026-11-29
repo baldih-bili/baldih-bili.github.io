@@ -299,5 +299,10 @@
   "downloads": "Aller aux téléchargements",
   "wiki": "Ouvrir le wiki",
   "hint": "ERR_PAGE_NOT_FOUND · l'ancien mods.html redirige automatiquement vers les téléchargements."
+ },
+ "mediaDeps": {
+  "title": "Dépendances multimédia (optionnel)",
+  "lede": "Lire une vidéo sur un écran média nécessite les bibliothèques natives JavaCV + FFmpeg. Téléchargez celle de votre système et placez tous les jar dans mods/.",
+  "note": "Optionnel : sans elles le jeu démarre, l'écran média ne peut simplement pas décoder la vidéo. Inutile côté serveur, la lecture est côté client. JavaCV 1.5.8 / FFmpeg 5.1.2."
  }
 }
