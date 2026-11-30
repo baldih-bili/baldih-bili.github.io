@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T04:14:54.225Z",
+  "updated_at": "2026-11-30T15:34:38.155Z",
   "sources": [
     {
       "platform": "gitee",
@@ -24,6 +24,54 @@
   ],
   "repos": {
     "gitee:baldih/jiezhi-and-baldih-rbmk-monitor": [
+      {
+        "tag": "18.6.0",
+        "name": "v18.6.0",
+        "notes": "多屏拼接正式版 + 终端渲染距离按钮（18.6.0）\n\n多屏无缝拼接（基础单屏 4x3）\n终端屏 GUI 右上角：合并屏幕 / 断开屏幕。\n- 合并要求：同 facing、同 tilt；只收最普通的监视屏；结构必须完整 12 块；\n  行列按模块数算，最多 4x4（物理 16x12 方块）；不允许缺屏\n- 主控 = 包围盒左上角模块（确定性，重启不变）\n- 从属屏不渲染、不读数据；主控单 quad 画整面墙，UV 0..1，零接缝\n- 画布按矩阵动态重建：2x2 = 1536x1152，4x4 = 3072x2304，重建先释放旧纹理\n- 断开：终端按钮，或敲碎任意一块组件，整面墙立即恢复独立 4x3\n\n终端渲染距离（右下角）\n循环档位：16 -> 32 -> 48 -> 64 -> 始终关闭\n- 始终关闭 = -1：跳过距离剔除，等价 18.5 的全量渲染\n- 三个按钮统一 80% 半透明自绘（黑底 + 描边 + 实心文字）\n- 网络包 MessageSetRenderDistance（C->S 上报 / S->C 回执），只影响发起者本人\n\n渲染健壮性修复\n- 按钮绘制后复位 GlStateManager 颜色与混合，避免整屏被染色\n- 渲染前增加 isInvalid() / hasWorld() 检查\n- 合并墙 getRenderBoundingBox 随矩阵尺寸放大，避免整面墙被原版剔除\n\n版本\nTags.VERSION / project.version = 18.6.0，verifyModMetadata 通过；\nJDK 8u302 + Gradle 7.5.1 编译成功，产物 RBMK-Monitor-18.6.0.jar。\n",
+        "prerelease": false,
+        "date": "2026-11-30T21:55:39+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.6.0.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.0/RBMK-Monitor-18.6.0.jar"
+          },
+          {
+            "name": "18.6.0.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.6.0.zip"
+          },
+          {
+            "name": "18.6.0.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.6.0.tar.gz"
+          }
+        ]
+      },
+      {
+        "tag": "18.5.0",
+        "name": "v18.5.0",
+        "notes": "多屏无缝拼接（基础单屏 4x3，终端控制开启）\n\n新增功能\n终端屏 GUI 右上角新增两个按钮：合并屏幕 / 断开屏幕。\n\n合并规则\n- 基础单元 = 4x3 屏幕（12 块）；只有普通监视屏能参与，媒体屏 / PPT 屏 /\n  终端屏 / 真实屏一律拒绝\n- 必须同 facing、同 tilt，结构必须完整（12 个零件齐全）\n- 行列按模块数计算：最多 4x4 个模块 = 物理 16x12 方块\n- 不允许中间缺屏\n- 主控 = 包围盒左上角模块，确定性，重启不变\n\n渲染\n- 从属屏直接 return，不渲染、不读数据\n- 主控用一个 quad 画完整面墙，UV 取 0..1，天然无接缝\n- 画布随矩阵动态重建：2x2 = 1536x1152，4x4 = 3072x2304；\n  重建时先删旧纹理再分配，避免显存泄漏\n\n数据\n- 只有主控每 tick 通过反射读一次 HBM 数据，从属完全不碰\n- HBM 未安装 / 字段变动时反射失败被吞掉，屏幕照常显示数据源未绑定\n\n断开\n- 终端点断开屏幕，或敲碎任意一块组件 → 整面墙立即恢复为独立 4x3\n\n版本\nTags.VERSION / project.version 同步至 18.5.0，verifyModMetadata 通过；\nJDK 8u302 + Gradle 7.5.1 编译成功，产物 RBMK-Monitor-18.5.0.jar。\n",
+        "prerelease": false,
+        "date": "2026-11-30T13:40:24+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.5.0.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.5.0/RBMK-Monitor-18.5.0.jar"
+          },
+          {
+            "name": "18.5.0.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.5.0.zip"
+          },
+          {
+            "name": "18.5.0.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.5.0.tar.gz"
+          }
+        ]
+      },
       {
         "tag": "18.4.1",
         "name": "v18.4.1",
@@ -1340,6 +1388,42 @@
       }
     ],
     "github:baldih-bili/jiezhi-and-baldih-rbmk-monitor": [
+      {
+        "tag": "18.6.0",
+        "name": "v18.6.0",
+        "notes": "多屏拼接正式版 + 终端渲染距离按钮（18.6.0）\n\n## 多屏无缝拼接（基础单屏 4×3）\n\n终端屏 GUI **右上角**：`合并屏幕` / `断开屏幕`。\n\n- 合并要求：同 facing、同 tilt；只收最普通的监视屏（媒体/PPT/终端/真实屏拒绝）；\n  结构必须完整 12 块；行列按**模块数**算，最多 4×4（物理 16×12 方块）；不允许缺屏\n- 主控 = 包围盒左上角模块（确定性，重启不变）\n- 从属屏不渲染、不读数据；主控单 quad 画整面墙，UV 0..1 —— 零接缝\n- 画布按矩阵动态重建：2×2 = 1536×1152，4×4 = 3072×2304，重建先释放旧纹理\n- 断开：终端按钮，或敲碎任意一块组件，整面墙立即恢复独立 4×3\n\n## 终端渲染距离（右下角）\n\n循环档位：`16 → 32 → 48 → 64 → 始终关闭`\n\n- `始终关闭` = -1：跳过距离剔除，等价 18.5 的全量渲染\n- 三个按钮统一改为 80% 半透明自绘（80% 黑底 + 80% 描边 + 实心文字）\n- 网络包 `MessageSetRenderDistance`（C→S 上报 / S→C 回执），只影响发起者本人\n\n## 渲染健壮性修复\n\n- 按钮绘制后复位 `GlStateManager` 颜色与混合，避免整屏被染色\n- 渲染前增加 `isInvalid()` / `hasWorld()` 检查\n- 合并墙 `getRenderBoundingBox` 随矩阵尺寸放大，避免整面墙被原版剔除\n\n## 版本\n\n`Tags.VERSION` / `project.version` = **18.6.0**，`verifyModMetadata` 通过；\nJDK 8u302 + Gradle 7.5.1 编译成功，产物 `RBMK-Monitor-18.6.0.jar`。\n",
+        "prerelease": false,
+        "date": "2026-11-30T13:55:12Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.6.0",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.6.0.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.0/RBMK-Monitor-18.6.0.jar",
+            "size": 1739985,
+            "downloads": 2
+          }
+        ]
+      },
+      {
+        "tag": "18.5.0",
+        "name": "v18.5.0",
+        "notes": "多屏无缝拼接（基础单屏 4×3，终端控制开启）\n\n## 新增功能\n\n**终端屏 GUI** 右上角新增两个按钮：**合并屏幕** / **断开屏幕**。\n\n### 合并规则\n- 基础单元 = 4×3 屏幕（12 块）；只有**普通监视屏**能参与，媒体屏 / PPT 屏 /\n  终端屏 / 真实屏一律拒绝\n- 必须**同 facing、同 tilt**，结构必须完整（12 个零件齐全）\n- 行列按**模块数**计算：最多 4×4 个模块 = 物理 16×12 方块\n- 不允许中间缺屏（有孔洞直接拒绝）\n- 主控 = 包围盒**左上角**模块，确定性，重启不变\n\n### 渲染\n- 从属屏直接 `return`，不渲染、不读数据\n- 主控用一个 quad 画完整面墙，UV 取 0..1 —— 天然无接缝，DrawCall 也是 1\n- 画布随矩阵动态重建：2×2 = 1536×1152，4×4 = 3072×2304；\n  重建时先删旧纹理再分配，避免显存泄漏\n\n### 数据\n- 只有主控每 tick 通过反射读一次 HBM 数据（`RbmkBridge`），从属完全不碰\n- HBM 未安装 / 字段变动时反射失败被吞掉，屏幕照常显示\"数据源未绑定\"\n\n### 断开\n- 终端点「断开屏幕」，或敲碎任意一块组件 → 整面墙立即恢复为独立 4×3\n\n## 版本\n\n`Tags.VERSION` / `project.version` 同步至 **18.5.0**，`verifyModMetadata` 通过；\nJDK 8u302 + Gradle 7.5.1 编译成功，产物 `RBMK-Monitor-18.5.0.jar`。\n",
+        "prerelease": false,
+        "date": "2026-11-30T05:40:00Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.5.0",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.5.0.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.5.0/RBMK-Monitor-18.5.0.jar",
+            "size": 1732817,
+            "downloads": 2
+          }
+        ]
+      },
       {
         "tag": "18.4.1",
         "name": "v18.4.1",
