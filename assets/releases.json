@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T15:34:38.155Z",
+  "updated_at": "2026-12-01T06:54:11.087Z",
   "sources": [
     {
       "platform": "gitee",
@@ -24,6 +24,30 @@
   ],
   "repos": {
     "gitee:baldih/jiezhi-and-baldih-rbmk-monitor": [
+      {
+        "tag": "18.6.1",
+        "name": "v18.6.1",
+        "notes": "手册更新 + 渲染默认关闭（18.6.1）\n\n三卷手册更新到 18.6.1\n白皮书（卷一）新增三页：\n- 第七章 多屏拼接：4x3 基础屏、终端合并/断开、上限 4x4 模块 = 16x12 方块、主控在左上角\n- 渲染距离：16 / 32 / 48 / 64 / 始终关闭；默认始终关闭，手机端建议 32 格\n- 安全须知 · 反射：纯反射读 HBM，换版本/改字段/卸载都不会崩\n\n分页与健壮性（三卷统一）\n- MAX_PAGE_CHARS = 256，appendPages() 按行拆页，单行超长才硬切\n- 空页 / 纯换行页兜底，不再被静默吞掉\n- NBT 写入 PageCount，isIntact() 按实际页数校验，避免每次右键重印\n- tooltip 动态页数（%d 页）+ 版本行（%s），格式化异常有 try/catch 兜底\n- 封面版本统一 18.6.1（中/英）\n\n渲染距离默认值\n- ClientScreenSettings.maxRenderDistance 默认 -1（始终关闭）\n- 不点按钮就完全不做距离剔除，等于 18.5 的原版显示\n\n版本\nTags.VERSION / project.version = 18.6.1，verifyModMetadata 通过；\nJDK 8u302 + Gradle 7.5.1 编译成功，产物 RBMK-Monitor-18.6.1.jar。\n",
+        "prerelease": false,
+        "date": "2026-12-01T12:33:33+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.6.1.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.1/RBMK-Monitor-18.6.1.jar"
+          },
+          {
+            "name": "18.6.1.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.6.1.zip"
+          },
+          {
+            "name": "18.6.1.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.6.1.tar.gz"
+          }
+        ]
+      },
       {
         "tag": "18.6.0",
         "name": "v18.6.0",
@@ -1388,6 +1412,24 @@
       }
     ],
     "github:baldih-bili/jiezhi-and-baldih-rbmk-monitor": [
+      {
+        "tag": "18.6.1",
+        "name": "v18.6.1",
+        "notes": "手册更新 + 渲染默认关闭（18.6.1）\n\n## 三卷手册更新到 18.6.1\n\n白皮书（卷一）新增三页：\n- **第七章 多屏拼接**：4×3 基础屏、终端「合并/断开」、上限 4×4 模块 = 16×12 方块、主控在左上角\n- **渲染距离**：16 / 32 / 48 / 64 / 始终关闭；默认「始终关闭」，手机端建议 32 格\n- **安全须知 · 反射**：纯反射读 HBM，换版本/改字段/卸载都不会崩\n\n## 分页与健壮性（三卷统一）\n\n- `MAX_PAGE_CHARS = 256`，`appendPages()` 按行拆页，单行超长才硬切\n- 空页 / 纯换行页兜底，不再被静默吞掉\n- NBT 写入 `PageCount`，`isIntact()` 按实际页数校验，避免每次右键重印\n- tooltip 动态页数（`%d 页`）+ 版本行（`%s`），格式化异常有 try/catch 兜底\n- 封面版本统一 18.6.1（中/英）\n\n## 渲染距离默认值\n\n- `ClientScreenSettings.maxRenderDistance` 默认 **-1（始终关闭）**\n- 不点按钮就完全不做距离剔除，等于 18.5 的原版显示\n\n## 版本\n\n`Tags.VERSION` / `project.version` = 18.6.1，`verifyModMetadata` 通过；\nJDK 8u302 + Gradle 7.5.1 编译成功，产物 `RBMK-Monitor-18.6.1.jar`。\n",
+        "prerelease": false,
+        "date": "2026-12-01T04:33:16Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.6.1",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.6.1.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.1/RBMK-Monitor-18.6.1.jar",
+            "size": 1744107,
+            "downloads": 2
+          }
+        ]
+      },
       {
         "tag": "18.6.0",
         "name": "v18.6.0",
