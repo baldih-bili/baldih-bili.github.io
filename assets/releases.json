@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:30:30.319Z",
+  "updated_at": "2026-12-05T04:23:05.928Z",
   "sources": [
     {
       "platform": "gitee",
@@ -24,6 +24,90 @@
   ],
   "repos": {
     "gitee:baldih/jiezhi-and-baldih-rbmk-monitor": [
+      {
+        "tag": "18.6.4",
+        "name": "v18.6.4",
+        "notes": "修复屏幕渲染、贴图与创意栏归类问题\n\n- PPT 真实屏等 TileEntity 子类未单独绑定特殊渲染器，放置后只剩碰撞箱；已为 PPT/自定义/循环屏补绑 TESR。\n- 聚合中控、巡屏中控、签发台、警报灯的 blockstate 模型路径少了 block/，已修正，放置后正常显示模型。\n- 重画多媒体真实屏、路由器、聚合中控的重复贴图：播放键+进度条 / 天线+网口 / 多端口集线器。\n- 补齐聚合中控、巡屏中控、显示屏部件的中英文名称键；PDA 补上物品模型绑定，消除紫黑块。\n- 新增「RBMK设备」创意 tab，把设备类物品从显示器 tab 分流，列表不再杂乱。\n- 版本元数据统一到 18.6.4。\n\n安装：用本页 RBMK-Monitor-18.6.4.jar 替换 mods 里的 18.6.3，两个版本不要并存。\n源码：本页 RBMK-Monitor-18.6.4-src.zip，或仓库 master 分支。\n",
+        "prerelease": false,
+        "date": "2026-12-05T11:29:51+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.6.4.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.4/RBMK-Monitor-18.6.4.jar"
+          },
+          {
+            "name": "RBMK-Monitor-18.6.4-src.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.4/RBMK-Monitor-18.6.4-src.zip"
+          },
+          {
+            "name": "18.6.4.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.6.4.zip"
+          },
+          {
+            "name": "18.6.4.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.6.4.tar.gz"
+          }
+        ]
+      },
+      {
+        "tag": "18.6.3",
+        "name": "v18.6.3",
+        "notes": "修复启动崩溃（命令注册误用 Forge 事件总线）\n\n- FMLServerStartingEvent 继承自 FMLEvent，并不继承 eventhandler.Event；四个命令类用 @SubscribeEvent 注册到 Forge 事件总线时抛 IllegalArgumentException。\n- 改为主类通过 @Mod.EventHandler onServerStarting(FMLServerStartingEvent) 统一注册 /rbmkaudit、/rbmkrevoke、/rbmktrace、/rbmkcompat 四条命令。\n- 版本元数据统一到 18.6.3。\n\n安装：用本页 RBMK-Monitor-18.6.3.jar 替换 mods 里的 18.6.2，两个版本不要并存。\n源码：本页 RBMK-Monitor-18.6.3-src.zip，或仓库 master 分支。\n",
+        "prerelease": false,
+        "date": "2026-12-05T10:43:34+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.6.3.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.3/RBMK-Monitor-18.6.3.jar"
+          },
+          {
+            "name": "RBMK-Monitor-18.6.3-src.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.3/RBMK-Monitor-18.6.3-src.zip"
+          },
+          {
+            "name": "18.6.3.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.6.3.zip"
+          },
+          {
+            "name": "18.6.3.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.6.3.tar.gz"
+          }
+        ]
+      },
+      {
+        "tag": "18.6.2",
+        "name": "v18.6.2",
+        "notes": "修复启动崩溃（普通版刷新率调节器注册名冲突）\n\n- ItemRefreshTunerBasic 继承 ItemRefreshTuner，父类已设置 rbmk_refresh_tuner，子类再设置 rbmk_refresh_tuner_basic_v1 时 Forge 抛 IllegalStateException，导致 ModItems 初始化失败、模组在 preInit 崩溃。\n- 改为通过 super(registryName) 一次性设置注册名；保留 _v1 这个 ID（合成表与模型资源已在用）。\n- 顺带修正 mcmod.info 中普通版调节器的 /give 示例，并把版本元数据统一到 18.6.2。\n\n安装：用本页 RBMK-Monitor-18.6.2.jar 替换 mods 里的 18.6.1，两个版本不要并存。\n源码：本页 RBMK-Monitor-18.6.2-src.zip，或仓库 master 分支。\n",
+        "prerelease": false,
+        "date": "2026-12-05T10:14:47+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.6.2.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.2/RBMK-Monitor-18.6.2.jar"
+          },
+          {
+            "name": "RBMK-Monitor-18.6.2-src.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.2/RBMK-Monitor-18.6.2-src.zip"
+          },
+          {
+            "name": "18.6.2.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.6.2.zip"
+          },
+          {
+            "name": "18.6.2.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.6.2.tar.gz"
+          }
+        ]
+      },
       {
         "tag": "18.6.1",
         "name": "v18.6.1",
@@ -1412,6 +1496,78 @@
       }
     ],
     "github:baldih-bili/jiezhi-and-baldih-rbmk-monitor": [
+      {
+        "tag": "18.6.4",
+        "name": "v18.6.4",
+        "notes": "修复屏幕渲染、贴图与创意栏归类问题\n\n- PPT 真实屏等 TileEntity 子类未单独绑定特殊渲染器，放置后只剩碰撞箱；已为 PPT/自定义/循环屏补绑 TESR。\n- 聚合中控、巡屏中控、签发台、警报灯的 blockstate 模型路径少了 block/，已修正，放置后正常显示模型。\n- 重画多媒体真实屏、路由器、聚合中控的重复贴图：播放键+进度条 / 天线+网口 / 多端口集线器。\n- 补齐聚合中控、巡屏中控、显示屏部件的中英文名称键；PDA 补上物品模型绑定，消除紫黑块。\n- 新增「RBMK设备」创意 tab，把设备类物品从显示器 tab 分流，列表不再杂乱。\n- 版本元数据统一到 18.6.4。\n\n安装：用本页 RBMK-Monitor-18.6.4.jar 替换 mods 里的 18.6.3，两个版本不要并存。\n源码：本页 RBMK-Monitor-18.6.4-src.zip，或仓库 master 分支。\n",
+        "prerelease": false,
+        "date": "2026-12-05T03:30:02Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.6.4",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.6.4-src.zip",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.4/RBMK-Monitor-18.6.4-src.zip",
+            "size": 1651232,
+            "downloads": 1
+          },
+          {
+            "name": "RBMK-Monitor-18.6.4.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.4/RBMK-Monitor-18.6.4.jar",
+            "size": 1743707,
+            "downloads": 2
+          }
+        ]
+      },
+      {
+        "tag": "18.6.3",
+        "name": "v18.6.3",
+        "notes": "修复启动崩溃（命令注册误用 Forge 事件总线）\n\n- FMLServerStartingEvent 继承自 FMLEvent，并不继承 eventhandler.Event；四个命令类用 @SubscribeEvent 注册到 Forge 事件总线时抛 IllegalArgumentException。\n- 改为主类通过 @Mod.EventHandler onServerStarting(FMLServerStartingEvent) 统一注册 /rbmkaudit、/rbmkrevoke、/rbmktrace、/rbmkcompat 四条命令。\n- 版本元数据统一到 18.6.3。\n\n安装：用本页 RBMK-Monitor-18.6.3.jar 替换 mods 里的 18.6.2，两个版本不要并存。\n源码：本页 RBMK-Monitor-18.6.3-src.zip，或仓库 master 分支。\n",
+        "prerelease": false,
+        "date": "2026-12-05T02:43:47Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.6.3",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.6.3-src.zip",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.3/RBMK-Monitor-18.6.3-src.zip",
+            "size": 1651108,
+            "downloads": 1
+          },
+          {
+            "name": "RBMK-Monitor-18.6.3.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.3/RBMK-Monitor-18.6.3.jar",
+            "size": 1743577,
+            "downloads": 2
+          }
+        ]
+      },
+      {
+        "tag": "18.6.2",
+        "name": "v18.6.2",
+        "notes": "修复启动崩溃（普通版刷新率调节器注册名冲突）\n\n- ItemRefreshTunerBasic 继承 ItemRefreshTuner，父类已设置 rbmk_refresh_tuner，子类再设置 rbmk_refresh_tuner_basic_v1 时 Forge 抛 IllegalStateException，导致 ModItems 初始化失败、模组在 preInit 崩溃。\n- 改为通过 super(registryName) 一次性设置注册名；保留 _v1 这个 ID（合成表与模型资源已在用）。\n- 顺带修正 mcmod.info 中普通版调节器的 /give 示例，并把版本元数据统一到 18.6.2。\n\n安装：用本页 RBMK-Monitor-18.6.2.jar 替换 mods 里的 18.6.1，两个版本不要并存。\n源码：本页 RBMK-Monitor-18.6.2-src.zip，或仓库 master 分支。\n",
+        "prerelease": false,
+        "date": "2026-12-05T02:20:56Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.6.2",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.6.2-src.zip",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.2/RBMK-Monitor-18.6.2-src.zip",
+            "size": 1650942,
+            "downloads": 2
+          },
+          {
+            "name": "RBMK-Monitor-18.6.2.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.6.2/RBMK-Monitor-18.6.2.jar",
+            "size": 1744116,
+            "downloads": 2
+          }
+        ]
+      },
       {
         "tag": "18.6.1",
         "name": "v18.6.1",
