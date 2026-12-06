@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T03:57:46.645Z",
+  "updated_at": "2026-12-06T13:30:10.861Z",
   "sources": [
     {
       "platform": "gitee",
@@ -25,11 +25,151 @@
   "repos": {
     "gitee:baldih/jiezhi-and-baldih-rbmk-monitor": [
       {
+        "tag": "18.8.3",
+        "name": "v18.8.3",
+        "notes": "## v18.8.3\n\n本次修复警报器与报警灯两处 GUI bug（基于 18.8.2）。\n\n### 修复\n- **警报器渲染按钮**：原来只有一个切换按钮，节枝 API 不可用时显示成灰色的「Baldih（未装节枝）」，看起来像两个按钮都没了。现在「节枝」「Baldih」两个按钮始终并排显示，当前生效的带绿框；没有节枝 5.8+ API 时只把「节枝」置灰，Baldih 永远可选。\n- **报警灯 R/G/B/转速滑条**：自写滑条没有 isMouseDown 闸，进入设置界面后拖动时四根会一起跟着鼠标跑、数值全变成同一个。改用原版 Minecraft GuiSlider 后只有被按住的那根响应，四根完全独立；拖动时值变化立即发包，不必再点「保存」。联动中的灯仍按告警等级锁定。\n\n### 说明\n- 版本由 18.8.2 升至 18.8.3。\n- 附件：RBMK-Monitor-18.8.3.jar（本体）+ RBMK-Monitor-18.8.3-src.zip（源码）。\n- 安装：Forge 1.12.2 + HBM 核技术，把 jar 放进 mods/；升级时先删掉旧版 jar，避免 DuplicateModsFoundException。\n",
+        "prerelease": false,
+        "date": "2026-12-06T21:21:27+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.3.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.3/RBMK-Monitor-18.8.3.jar"
+          },
+          {
+            "name": "RBMK-Monitor-18.8.3-src.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.3/RBMK-Monitor-18.8.3-src.zip"
+          },
+          {
+            "name": "18.8.3.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.3.zip"
+          },
+          {
+            "name": "18.8.3.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.3.tar.gz"
+          }
+        ]
+      },
+      {
+        "tag": "18.8.2",
+        "name": "v18.8.2",
+        "notes": "v18.8.2 — AI 咨询安全加固\n\n- 裸 `diagnose` 与 `diagnose local|ai|auto`、PDA 统一到同一调度器；废弃旧线程，不再忽略 local 模式、不再重复计费。\n- 取不到反应堆快照时，不再把 0 当真实温度/通量发给 AI，避免错误地给出「状态正常」。\n- API Key 不再明文存进 `.ai_config`：改为混淆存储并收紧文件权限（旧明文配置仍可读取）。混淆不是加密，请勿分享配置文件。\n- API 地址只接受 https（本机 Ollama 等可用 http://localhost / 127.0.0.1），拒绝向明文 http 外发 Bearer Key。\n- 响应缺 content 字段时给出真实错误；中文长句按标点折行；超长明确提示已省略；并发诊断不再输出交错。\n- 关掉终端后到达的 AI 结果会缓存，下次打开终端自动回显。\n\n安装：Forge 1.12.2 + HBM 核技术，把 jar 放进 mods/。多人需两端同版本、同构建。\n",
+        "prerelease": false,
+        "date": "2026-12-06T20:03:44+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.2.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.2/RBMK-Monitor-18.8.2.jar"
+          },
+          {
+            "name": "RBMK-Monitor-18.8.2-src.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.2/RBMK-Monitor-18.8.2-src.zip"
+          },
+          {
+            "name": "18.8.2.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.2.zip"
+          },
+          {
+            "name": "18.8.2.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.2.tar.gz"
+          }
+        ]
+      },
+      {
+        "tag": "18.8.1",
+        "name": "v18.8.1",
+        "notes": "RBMK Monitor 18.8.1 —— 修复版\n\n本次在 18.8.0 双渲染后端基础上修复了 5 个问题：\n\n- 【重复发包】警报器每次调音，服务端在 applyConfig() 已广播后又显式发了一遍相同的同步包，现去掉多余一发。\n- 【GUI 重叠】警报器面板恢复 18.7.1 的 322px 高度与 14px 标签间距，中文长标签不再可能压到按钮。\n- 【节枝 5.7.x 崩溃】渲染后端改为版本闸门：仅当节枝 5.8+ 且公开 ISpotLightSource 接口存在时，「节枝」按钮才可选；否则自动回退 Baldih 且按钮置灰。接口实现下沉到按需加载的桥接类，5.7.x 不再因类加载找不到接口而崩溃。\n- 【客户端 handler 判空】调音包客户端处理在使用 Minecraft 实例前判空，避免世界卸载时打错误日志。\n- 【报警灯设置无法保存】光锥模式与触发方式此前从不写入 NBT、同步包里也缺失，切换后重启或客户端都会丢失；现完整持久化并同步，底部按钮文案统一为「保存 / 取消」。\n\n多人游戏两端请使用本次同一构建（协议 13）。25 项自动化测试全部通过；未在 Minecraft 客户端实机验证。\n",
+        "prerelease": false,
+        "date": "2026-12-06T19:43:06+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.1.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.1/RBMK-Monitor-18.8.1.jar"
+          },
+          {
+            "name": "RBMK-Monitor-18.8.1-src.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.1/RBMK-Monitor-18.8.1-src.zip"
+          },
+          {
+            "name": "18.8.1.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.1.zip"
+          },
+          {
+            "name": "18.8.1.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.1.tar.gz"
+          }
+        ]
+      },
+      {
+        "tag": "18.8.0",
+        "name": "v18.8.0",
+        "notes": "RBMK Monitor 18.8.0 — 警报器双渲染后端\n\n本次 18.8.0 重新构建并替换同名发行版，包含完整的双后端改动：\n\n- 警报器面板新增光照后端选择：Baldih SSS（本模组自有实现）或可选的 JiezhiMod 5.8.0 公开光源接口。仅所选后端接收触发时的全向点光；未安装节枝时自动回退 Baldih。原版亮度与声音逻辑不变。\n- 节枝端通过 Forge @Optional 接口接入公开 API，编译只使用签名，上游实现与签名类不打进发行 JAR。\n- 每台警报器独立保存后端与闪灯偏好，服务端 NBT 持久化，MessageSirenTune 同步；网络协议标为 13。\n- 包含 18.8.0 lineage 的值班时间线（CSV/HTML 导出）、告警联动矩阵、rbmk_data_cartridge 数据卡带、rbmk_structure_scanner 结构扫描仪，以及 18.7.1 的模型绑定与 GUI 修复。\n- 22 项自动化测试全部通过；构建产物 mcmod.info 版本 18.8.0。\n\n注意：客户端与服务端请使用本次构建的同一个 JAR。未在 Minecraft 客户端实机验证。\n",
+        "prerelease": false,
+        "date": "2026-12-06T18:33:15+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.0.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.0/RBMK-Monitor-18.8.0.jar"
+          },
+          {
+            "name": "RBMK-Monitor-18.8.0-src.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.0/RBMK-Monitor-18.8.0-src.zip"
+          },
+          {
+            "name": "18.8.0.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.0.zip"
+          },
+          {
+            "name": "18.8.0.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.0.tar.gz"
+          }
+        ]
+      },
+      {
+        "tag": "18.7.1",
+        "name": "v18.7.1",
+        "notes": "18.7.1 修复版：\n1) 修复 rbmk_router / rbmk_patrol / rbmk_issuer 掉落物与手持图标紫黑 missing model —— 物品模型改用 item/generated + 独立 items/ 贴图，客户端绑定直接用已注册的 ItemBlock 常量，不再靠可能静默跳过的 Item.getItemFromBlock() 判空分支。\n2) 修复 RBMK 警报器 GUI 文字重叠 —— 标签与按钮间距从 8px 拉到 14px、面板加高，缩短过长的模式/声道说明。\n3) 新增 ItemModelBindingTest 哨兵防止图标绑定退化。\n21/21 测试通过。",
+        "prerelease": false,
+        "date": "2026-12-06T15:59:11+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.7.1.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.7.1/RBMK-Monitor-18.7.1.jar"
+          },
+          {
+            "name": "RBMK-Monitor-18.7.1-src.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.7.1/RBMK-Monitor-18.7.1-src.zip"
+          },
+          {
+            "name": "18.7.1.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.7.1.zip"
+          },
+          {
+            "name": "18.7.1.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.7.1.tar.gz"
+          }
+        ]
+      },
+      {
         "tag": "18.7.0",
         "name": "v18.7.0",
-        "notes": "18.7.0：SSS 光源槽位 8→32（最多 16 挂壁灯 / 32 立杆灯），按玩家距离升序取最近 32 路；开放 API com.jiezhirbmkmod.api.ISpotLightSource；新增 LightType.SIGN 全向点光源；旋转警示灯模型 5.7.x 定稿；修复监控屏同步包异步空指针崩溃。详见 docs/SSS光源接入指南.md。",
+        "notes": "18.7.0：屏幕空间聚光灯（SSS）独立实现，32 路光源。候选登记采用分片轮转扫描（56 格半径分 6 片）与对象池，按相机距离做 Top-K 插入保留最近 32 路；按 Rec.709 感知亮度归一化，避免换色忽明忽暗；遮挡用短射线生成的软半空间平面。开放 API com.jiezhirbmkmod.api.ISpotLightSource，任何模组的方块实体实现它即可被自动收集成一路光源；光源形态 POST / BRACKET / PENDANT / POINT，旧名 FLOOR / WALL / CEILING / SIGN 保留为别名。旋转警示灯模型：锥形底座 + 内嵌灯芯 + 轴心对称旋转灯片 + 轻薄半透明灯罩。另修复监视屏同步包异步 handler 在世界卸载时的客户端空指针崩溃。接入见 docs/SSS光源接入指南.md。",
         "prerelease": false,
-        "date": "2026-12-06T10:23:58+08:00",
+        "date": "2026-12-06T15:35:28+08:00",
         "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
         "channel": "stable",
         "flags": [],
@@ -1525,11 +1665,131 @@
     ],
     "github:baldih-bili/jiezhi-and-baldih-rbmk-monitor": [
       {
+        "tag": "18.8.3",
+        "name": "v18.8.3",
+        "notes": "## v18.8.3\n\n本次修复警报器与报警灯两处 GUI bug（基于 18.8.2）。\n\n### 修复\n- **警报器渲染按钮**：原来只有一个切换按钮，节枝 API 不可用时显示成灰色的「Baldih（未装节枝）」，看起来像两个按钮都没了。现在「节枝」「Baldih」两个按钮始终并排显示，当前生效的带绿框；没有节枝 5.8+ API 时只把「节枝」置灰，Baldih 永远可选。\n- **报警灯 R/G/B/转速滑条**：自写滑条没有 isMouseDown 闸，进入设置界面后拖动时四根会一起跟着鼠标跑、数值全变成同一个。改用原版 Minecraft GuiSlider 后只有被按住的那根响应，四根完全独立；拖动时值变化立即发包，不必再点「保存」。联动中的灯仍按告警等级锁定。\n\n### 说明\n- 版本由 18.8.2 升至 18.8.3。\n- 附件：RBMK-Monitor-18.8.3.jar（本体）+ RBMK-Monitor-18.8.3-src.zip（源码）。\n- 安装：Forge 1.12.2 + HBM 核技术，把 jar 放进 mods/；升级时先删掉旧版 jar，避免 DuplicateModsFoundException。\n",
+        "prerelease": false,
+        "date": "2026-12-06T13:21:50Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.8.3",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.3-src.zip",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.3/RBMK-Monitor-18.8.3-src.zip",
+            "size": 1689625,
+            "downloads": 0
+          },
+          {
+            "name": "RBMK-Monitor-18.8.3.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.3/RBMK-Monitor-18.8.3.jar",
+            "size": 1789961,
+            "downloads": 0
+          }
+        ]
+      },
+      {
+        "tag": "18.8.2",
+        "name": "v18.8.2",
+        "notes": "v18.8.2 — AI 咨询安全加固\n\n- 裸 `diagnose` 与 `diagnose local|ai|auto`、PDA 统一到同一调度器；废弃旧线程，不再忽略 local 模式、不再重复计费。\n- 取不到反应堆快照时，不再把 0 当真实温度/通量发给 AI，避免错误地给出「状态正常」。\n- API Key 不再明文存进 `.ai_config`：改为混淆存储并收紧文件权限（旧明文配置仍可读取）。混淆不是加密，请勿分享配置文件。\n- API 地址只接受 https（本机 Ollama 等可用 http://localhost / 127.0.0.1），拒绝向明文 http 外发 Bearer Key。\n- 响应缺 content 字段时给出真实错误；中文长句按标点折行；超长明确提示已省略；并发诊断不再输出交错。\n- 关掉终端后到达的 AI 结果会缓存，下次打开终端自动回显。\n\n安装：Forge 1.12.2 + HBM 核技术，把 jar 放进 mods/。多人需两端同版本、同构建。\n\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.1...18.8.2\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.1...18.8.2",
+        "prerelease": false,
+        "date": "2026-12-06T12:04:19Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.8.2",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.2-src.zip",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.2/RBMK-Monitor-18.8.2-src.zip",
+            "size": 1722912,
+            "downloads": 0
+          },
+          {
+            "name": "RBMK-Monitor-18.8.2.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.2/RBMK-Monitor-18.8.2.jar",
+            "size": 1789403,
+            "downloads": 0
+          }
+        ]
+      },
+      {
+        "tag": "18.8.1",
+        "name": "v18.8.1",
+        "notes": "RBMK Monitor 18.8.1 —— 修复版\n\n本次在 18.8.0 双渲染后端基础上修复了 5 个问题：\n\n- 【重复发包】警报器每次调音，服务端在 applyConfig() 已广播后又显式发了一遍相同的同步包，现去掉多余一发。\n- 【GUI 重叠】警报器面板恢复 18.7.1 的 322px 高度与 14px 标签间距，中文长标签不再可能压到按钮。\n- 【节枝 5.7.x 崩溃】渲染后端改为版本闸门：仅当节枝 5.8+ 且公开 ISpotLightSource 接口存在时，「节枝」按钮才可选；否则自动回退 Baldih 且按钮置灰。接口实现下沉到按需加载的桥接类，5.7.x 不再因类加载找不到接口而崩溃。\n- 【客户端 handler 判空】调音包客户端处理在使用 Minecraft 实例前判空，避免世界卸载时打错误日志。\n- 【报警灯设置无法保存】光锥模式与触发方式此前从不写入 NBT、同步包里也缺失，切换后重启或客户端都会丢失；现完整持久化并同步，底部按钮文案统一为「保存 / 取消」。\n\n多人游戏两端请使用本次同一构建（协议 13）。25 项自动化测试全部通过；未在 Minecraft 客户端实机验证。\n\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.0...18.8.1\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.0...18.8.1",
+        "prerelease": false,
+        "date": "2026-12-06T11:43:41Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.8.1",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.1-src.zip",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.1/RBMK-Monitor-18.8.1-src.zip",
+            "size": 1720504,
+            "downloads": 0
+          },
+          {
+            "name": "RBMK-Monitor-18.8.1.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.1/RBMK-Monitor-18.8.1.jar",
+            "size": 1792944,
+            "downloads": 1
+          }
+        ]
+      },
+      {
+        "tag": "18.8.0",
+        "name": "v18.8.0",
+        "notes": "RBMK Monitor 18.8.0 — 警报器双渲染后端\n\n本次 18.8.0 重新构建并替换同名发行版，包含完整的双后端改动：\n\n- 警报器面板新增光照后端选择：Baldih SSS（本模组自有实现）或可选的 JiezhiMod 5.8.0 公开光源接口。仅所选后端接收触发时的全向点光；未安装节枝时自动回退 Baldih。原版亮度与声音逻辑不变。\n- 节枝端通过 Forge @Optional 接口接入公开 API，编译只使用签名，上游实现与签名类不打进发行 JAR。\n- 每台警报器独立保存后端与闪灯偏好，服务端 NBT 持久化，MessageSirenTune 同步；网络协议标为 13。\n- 包含 18.8.0 lineage 的值班时间线（CSV/HTML 导出）、告警联动矩阵、rbmk_data_cartridge 数据卡带、rbmk_structure_scanner 结构扫描仪，以及 18.7.1 的模型绑定与 GUI 修复。\n- 22 项自动化测试全部通过；构建产物 mcmod.info 版本 18.8.0。\n\n注意：客户端与服务端请使用本次构建的同一个 JAR。未在 Minecraft 客户端实机验证。\n\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.7.1...18.8.0\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.7.1...18.8.0",
+        "prerelease": false,
+        "date": "2026-12-06T10:34:02Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.8.0",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.0-src.zip",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.0/RBMK-Monitor-18.8.0-src.zip",
+            "size": 1711703,
+            "downloads": 1
+          },
+          {
+            "name": "RBMK-Monitor-18.8.0.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.0/RBMK-Monitor-18.8.0.jar",
+            "size": 1790721,
+            "downloads": 2
+          }
+        ]
+      },
+      {
+        "tag": "18.7.1",
+        "name": "v18.7.1",
+        "notes": "18.7.1 fix release:/n1) Fixed purple/black missing-model icons for rbmk_router, rbmk_patrol and rbmk_issuer. Item models now use item/generated with their own items/ textures; the client proxy binds the registered ItemBlock constants directly instead of relying on null-guarded Item.getItemFromBlock() lookups that could silently skip the binding.\n2) Fixed the RBMK siren GUI text overlap: label/button gaps widened from 8px to 14px, taller panel, shortened long mode/channel hints.\n3) Added ItemModelBindingTest sentinel to prevent regressions. 21/21 tests pass.\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.0...18.7.1\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.0...18.7.1",
+        "prerelease": false,
+        "date": "2026-12-06T07:59:41Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.7.1",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.7.1-src.zip",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.7.1/RBMK-Monitor-18.7.1-src.zip",
+            "size": 1710020,
+            "downloads": 0
+          },
+          {
+            "name": "RBMK-Monitor-18.7.1.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.7.1/RBMK-Monitor-18.7.1.jar",
+            "size": 1789368,
+            "downloads": 1
+          }
+        ]
+      },
+      {
         "tag": "18.7.0",
         "name": "v18.7.0",
-        "notes": "18.7.0 SSS 32路光源 + 开放API + SIGN点光源 + 警示灯模型定稿。详见 docs/SSS光源接入指南.md。",
+        "notes": "18.7.0: independent screen-space spotlight (SSS) implementation with 32 light slots.\nCandidates are registered by a 6-slice rotating chunk scan (56-block radius) with an object pool;\nthe nearest 32 are kept via Top-K insertion by camera distance. Perceptual (Rec.709) luma\nnormalisation keeps colour changes from altering apparent brightness; occlusion uses a soft\nhalf-space plane from a short ray.\nOpen API com.jiezhirbmkmod.api.ISpotLightSource: any mod's TileEntity implementing it is collected\nautomatically. Light modes POST / BRACKET / PENDANT / POINT, with FLOOR / WALL / CEILING / SIGN\nkept as aliases. Alarm light model: tapered base, embedded core, axis-symmetric rotating blade,\nthin translucent cover. Also fixes a client NPE in the monitor-screen sync packet's async handler.\nSee docs/SSS光源接入指南.md.",
         "prerelease": false,
-        "date": "2026-12-06T02:59:48Z",
+        "date": "2026-12-06T07:36:28Z",
         "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.7.0",
         "channel": "stable",
         "flags": [],
@@ -1537,13 +1797,13 @@
           {
             "name": "RBMK-Monitor-18.7.0-src.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.7.0/RBMK-Monitor-18.7.0-src.zip",
-            "size": 1680310,
+            "size": 1670209,
             "downloads": 1
           },
           {
             "name": "RBMK-Monitor-18.7.0.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.7.0/RBMK-Monitor-18.7.0.jar",
-            "size": 1747340,
+            "size": 1788009,
             "downloads": 1
           }
         ]
