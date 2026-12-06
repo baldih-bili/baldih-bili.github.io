@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:30:10.861Z",
+  "updated_at": "2026-12-06T21:53:55.487Z",
   "sources": [
     {
       "platform": "gitee",
@@ -1667,7 +1667,7 @@
       {
         "tag": "18.8.3",
         "name": "v18.8.3",
-        "notes": "## v18.8.3\n\n本次修复警报器与报警灯两处 GUI bug（基于 18.8.2）。\n\n### 修复\n- **警报器渲染按钮**：原来只有一个切换按钮，节枝 API 不可用时显示成灰色的「Baldih（未装节枝）」，看起来像两个按钮都没了。现在「节枝」「Baldih」两个按钮始终并排显示，当前生效的带绿框；没有节枝 5.8+ API 时只把「节枝」置灰，Baldih 永远可选。\n- **报警灯 R/G/B/转速滑条**：自写滑条没有 isMouseDown 闸，进入设置界面后拖动时四根会一起跟着鼠标跑、数值全变成同一个。改用原版 Minecraft GuiSlider 后只有被按住的那根响应，四根完全独立；拖动时值变化立即发包，不必再点「保存」。联动中的灯仍按告警等级锁定。\n\n### 说明\n- 版本由 18.8.2 升至 18.8.3。\n- 附件：RBMK-Monitor-18.8.3.jar（本体）+ RBMK-Monitor-18.8.3-src.zip（源码）。\n- 安装：Forge 1.12.2 + HBM 核技术，把 jar 放进 mods/；升级时先删掉旧版 jar，避免 DuplicateModsFoundException。\n",
+        "notes": "## v18.8.3\n\n本次修复警报器与报警灯两处 GUI bug（基于 18.8.2）。\n\n### 修复\n- **警报器渲染按钮**：原来只有一个切换按钮，节枝 API 不可用时显示成灰色的「Baldih（未装节枝）」，看起来像两个按钮都没了。现在「节枝」「Baldih」两个按钮始终并排显示，当前生效的带绿框；没有节枝 5.8+ API 时只把「节枝」置灰，Baldih 永远可选。\n- **报警灯 R/G/B/转速滑条**：自写滑条没有 isMouseDown 闸，进入设置界面后拖动时四根会一起跟着鼠标跑、数值全变成同一个。改用原版 Minecraft GuiSlider 后只有被按住的那根响应，四根完全独立；拖动时值变化立即发包，不必再点「保存」。联动中的灯仍按告警等级锁定。\n\n### 说明\n- 版本由 18.8.2 升至 18.8.3。\n- 附件：RBMK-Monitor-18.8.3.jar（本体）+ RBMK-Monitor-18.8.3-src.zip（源码）。\n- 安装：Forge 1.12.2 + HBM 核技术，把 jar 放进 mods/；升级时先删掉旧版 jar，避免 DuplicateModsFoundException。\n\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.2...18.8.3",
         "prerelease": false,
         "date": "2026-12-06T13:21:50Z",
         "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.8.3",
@@ -1677,7 +1677,7 @@
           {
             "name": "RBMK-Monitor-18.8.3-src.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.3/RBMK-Monitor-18.8.3-src.zip",
-            "size": 1689625,
+            "size": 1726474,
             "downloads": 0
           },
           {
