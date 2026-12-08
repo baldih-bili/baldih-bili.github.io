@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T15:22:05.792Z",
+  "updated_at": "2026-12-08T05:01:53.584Z",
   "sources": [
     {
       "platform": "gitee",
@@ -24,6 +24,62 @@
   ],
   "repos": {
     "gitee:baldih/jiezhi-and-baldih-rbmk-monitor": [
+      {
+        "tag": "18.8.6",
+        "name": "v18.8.6",
+        "notes": "## v18.8.6\n\n找到并修复屏幕黑屏的真正根因。\n\n### 本次\n- 屏幕 / PPT / 媒体屏渲染时用裸 GL13.glActiveTexture 切纹理单元，只改真实 GL 状态、没更新 GlStateManager 内部缓存。SSS 把缓存切到 lightmap unit 后，bindTexture 查错槽位而跳过真正的 glBindTexture，面板采到旧纹理 → 纯黑。全部改用 GlStateManager.setActiveTexture(defaultTexUnit)。\n- 新增两个哨兵测试：client 禁止裸 glActiveTexture；dfc 渲染器 bindTexture 前必须切回默认纹理单元。\n- 版本由 18.8.5 升至 18.8.6。\n\n### 累积\n- 18.8.5：深度排查 + 断电屏幕待机画面修复\n- 18.8.4：全部合成配方修复 + 方块紫黑模型路径 + 名称翻译\n- 18.8.3：警报器双渲染按钮 + 报警灯原版滑条\n\n### 说明\n- 附件：RBMK-Monitor-18.8.6.jar + RBMK-Monitor-18.8.6-src.zip\n- 安装：Forge 1.12.2 + HBM 核技术；升级时先删掉 mods/ 里所有旧版 jar。\n",
+        "prerelease": false,
+        "date": "2026-12-08T07:19:06+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.6.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.6/RBMK-Monitor-18.8.6.jar"
+          },
+          {
+            "name": "RBMK-Monitor-18.8.6-src.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.6/RBMK-Monitor-18.8.6-src.zip"
+          },
+          {
+            "name": "18.8.6.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.6.zip"
+          },
+          {
+            "name": "18.8.6.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.6.tar.gz"
+          }
+        ]
+      },
+      {
+        "tag": "18.8.5",
+        "name": "v18.8.5",
+        "notes": "## v18.8.5\n\n深度排查 + 断电屏幕修复。\n\n### 本次\n- 对网络包读写对称性、NBT 向后兼容、除零/越界、配置范围、客户端类泄漏、命令参数、资源引用做了系统性排查，未发现其它确定性缺陷。\n- 修复断电屏幕显示纯黑、看不到待机提示的问题：纹理初始化不再用空缓冲覆盖刚分配的存储；待机画面改为深蓝灰底 + 亮青字，一眼可分辨「没通电」与「屏幕坏了」。\n- 版本由 18.8.4 升至 18.8.5。\n\n### 累积（18.8.3/18.8.4 已发内容）\n- 警报器双渲染按钮、报警灯原版滑条、签发器名称、方块紫黑模型路径、全部合成配方。\n\n### 说明\n- 附件：RBMK-Monitor-18.8.5.jar + RBMK-Monitor-18.8.5-src.zip。\n- 安装：Forge 1.12.2 + HBM 核技术；升级时先删掉 mods/ 里所有旧版 jar。\n",
+        "prerelease": false,
+        "date": "2026-12-08T06:52:43+08:00",
+        "htmlUrl": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.5.jar",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.5/RBMK-Monitor-18.8.5.jar"
+          },
+          {
+            "name": "RBMK-Monitor-18.8.5-src.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.5/RBMK-Monitor-18.8.5-src.zip"
+          },
+          {
+            "name": "18.8.5.zip",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.5.zip"
+          },
+          {
+            "name": "18.8.5.tar.gz",
+            "url": "https://gitee.com/baldih/jiezhi-and-baldih-rbmk-monitor/archive/refs/tags/18.8.5.tar.gz"
+          }
+        ]
+      },
       {
         "tag": "18.8.4",
         "name": "v18.8.4",
@@ -1693,9 +1749,57 @@
     ],
     "github:baldih-bili/jiezhi-and-baldih-rbmk-monitor": [
       {
+        "tag": "18.8.6",
+        "name": "v18.8.6",
+        "notes": "## v18.8.6\n\n找到并修复屏幕黑屏的真正根因。\n\n### 本次\n- 屏幕 / PPT / 媒体屏渲染时用裸 GL13.glActiveTexture 切纹理单元，只改真实 GL 状态、没更新 GlStateManager 内部缓存。SSS 把缓存切到 lightmap unit 后，bindTexture 查错槽位而跳过真正的 glBindTexture，面板采到旧纹理 → 纯黑。全部改用 GlStateManager.setActiveTexture(defaultTexUnit)。\n- 新增两个哨兵测试：client 禁止裸 glActiveTexture；dfc 渲染器 bindTexture 前必须切回默认纹理单元。\n- 版本由 18.8.5 升至 18.8.6。\n\n### 累积\n- 18.8.5：深度排查 + 断电屏幕待机画面修复\n- 18.8.4：全部合成配方修复 + 方块紫黑模型路径 + 名称翻译\n- 18.8.3：警报器双渲染按钮 + 报警灯原版滑条\n\n### 说明\n- 附件：RBMK-Monitor-18.8.6.jar + RBMK-Monitor-18.8.6-src.zip\n- 安装：Forge 1.12.2 + HBM 核技术；升级时先删掉 mods/ 里所有旧版 jar。\n\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.5...18.8.6",
+        "prerelease": false,
+        "date": "2026-12-07T23:19:31Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.8.6",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.6-src.zip",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.6/RBMK-Monitor-18.8.6-src.zip",
+            "size": 1744045,
+            "downloads": 2
+          },
+          {
+            "name": "RBMK-Monitor-18.8.6.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.6/RBMK-Monitor-18.8.6.jar",
+            "size": 1799320,
+            "downloads": 1
+          }
+        ]
+      },
+      {
+        "tag": "18.8.5",
+        "name": "v18.8.5",
+        "notes": "## v18.8.5\n\n深度排查 + 断电屏幕修复。\n\n### 本次\n- 对网络包读写对称性、NBT 向后兼容、除零/越界、配置范围、客户端类泄漏、命令参数、资源引用做了系统性排查，未发现其它确定性缺陷。\n- 修复断电屏幕显示纯黑、看不到待机提示的问题：纹理初始化不再用空缓冲覆盖刚分配的存储；待机画面改为深蓝灰底 + 亮青字，一眼可分辨「没通电」与「屏幕坏了」。\n- 版本由 18.8.4 升至 18.8.5。\n\n### 累积（18.8.3/18.8.4 已发内容）\n- 警报器双渲染按钮、报警灯原版滑条、签发器名称、方块紫黑模型路径、全部合成配方。\n\n### 说明\n- 附件：RBMK-Monitor-18.8.5.jar + RBMK-Monitor-18.8.5-src.zip。\n- 安装：Forge 1.12.2 + HBM 核技术；升级时先删掉 mods/ 里所有旧版 jar。\n\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.4...18.8.5\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.4...18.8.5",
+        "prerelease": false,
+        "date": "2026-12-07T22:53:03Z",
+        "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.8.5",
+        "channel": "stable",
+        "flags": [],
+        "assets": [
+          {
+            "name": "RBMK-Monitor-18.8.5-src.zip",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.5/RBMK-Monitor-18.8.5-src.zip",
+            "size": 1742156,
+            "downloads": 2
+          },
+          {
+            "name": "RBMK-Monitor-18.8.5.jar",
+            "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.5/RBMK-Monitor-18.8.5.jar",
+            "size": 1799200,
+            "downloads": 1
+          }
+        ]
+      },
+      {
         "tag": "18.8.4",
         "name": "v18.8.4",
-        "notes": "## v18.8.4\n\n修复合成表整体失效，并带入 18.8.3 发布后本地补齐的几项修复。\n\n### 本次修复\n- **全部合成配方**：36 个配方 JSON 把 ingredients 写成裸字符串（如 \"minecraft:sugar\"），Forge 1.12 要求对象格式，导致这些配方全部解析失败、合成表基本不可用。已统一改为 {\"item\": \"...\"}（163 处），并加哨兵测试防回退。\n- **方块紫黑格子且无法交互**：25 个 blockstate 的 176 处模型引用写成 jiezhirbmkmod:block/xxx，Forge 补成双重 models/block/block/xxx.json，模型加载失败。已改为 Forge 标准写法，并附兜底副本。\n- **警报器渲染按钮**：拆成「节枝 / Baldih」两个独立按钮，当前生效的带绿框；节枝 API 不可用时只置灰节枝按钮。\n- **报警灯 R/G/B/转速滑条**：改用原版 Minecraft GuiSlider，四根完全独立；拖动即时生效。\n- **签发器名称**：补齐缺失的 tile.rbmk_issuer.name 翻译键，物品栏不再显示原始键。\n\n### 说明\n- 版本由 18.8.3 升至 18.8.4。\n- 附件：RBMK-Monitor-18.8.4.jar（本体）+ RBMK-Monitor-18.8.4-src.zip（源码）。\n- 安装：Forge 1.12.2 + HBM 核技术；升级时先删掉 mods/ 里的旧版 jar，避免 DuplicateModsFoundException。\n\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.3...18.8.4",
+        "notes": "## v18.8.4\n\n修复合成表整体失效，并带入 18.8.3 发布后本地补齐的几项修复。\n\n### 本次修复\n- **全部合成配方**：36 个配方 JSON 把 ingredients 写成裸字符串（如 \"minecraft:sugar\"），Forge 1.12 要求对象格式，导致这些配方全部解析失败、合成表基本不可用。已统一改为 {\"item\": \"...\"}（163 处），并加哨兵测试防回退。\n- **方块紫黑格子且无法交互**：25 个 blockstate 的 176 处模型引用写成 jiezhirbmkmod:block/xxx，Forge 补成双重 models/block/block/xxx.json，模型加载失败。已改为 Forge 标准写法，并附兜底副本。\n- **警报器渲染按钮**：拆成「节枝 / Baldih」两个独立按钮，当前生效的带绿框；节枝 API 不可用时只置灰节枝按钮。\n- **报警灯 R/G/B/转速滑条**：改用原版 Minecraft GuiSlider，四根完全独立；拖动即时生效。\n- **签发器名称**：补齐缺失的 tile.rbmk_issuer.name 翻译键，物品栏不再显示原始键。\n\n### 说明\n- 版本由 18.8.3 升至 18.8.4。\n- 附件：RBMK-Monitor-18.8.4.jar（本体）+ RBMK-Monitor-18.8.4-src.zip（源码）。\n- 安装：Forge 1.12.2 + HBM 核技术；升级时先删掉 mods/ 里的旧版 jar，避免 DuplicateModsFoundException。\n\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.3...18.8.4\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.3...18.8.4",
         "prerelease": false,
         "date": "2026-12-07T04:26:04Z",
         "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.8.4",
@@ -1706,7 +1810,7 @@
             "name": "RBMK-Monitor-18.8.4-src.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.4/RBMK-Monitor-18.8.4-src.zip",
             "size": 1740455,
-            "downloads": 1
+            "downloads": 0
           },
           {
             "name": "RBMK-Monitor-18.8.4.jar",
