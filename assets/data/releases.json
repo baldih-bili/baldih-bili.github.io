@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:07:17.467Z",
+  "updated_at": "2026-12-12T03:04:32.903Z",
   "sources": [
     {
       "platform": "gitee",
@@ -1807,7 +1807,7 @@
       {
         "tag": "18.8.8",
         "name": "v18.8.8",
-        "notes": "## v18.8.8\n\n稳定性维护版本。\n\n### 本次\n- 事件订阅改为实例注册，与项目其余处理器保持一致，降低不同运行环境下的注册差异风险。\n- 补充 5 项源码级哨兵测试。\n- 版本由 18.8.7 升至 18.8.8。\n\n### 累积\n- 18.8.7：屏幕永久黑屏根因修复（开机时间未同步导致渲染永久早退）\n- 18.8.6：纹理单元缓存同步\n- 18.8.5：断电待机画面修复\n- 18.8.4：合成配方 + 方块模型路径 + 名称翻译\n\n### 说明\n- 附件：RBMK-Monitor-18.8.8.jar + RBMK-Monitor-18.8.8-src.zip\n- 安装：Forge 1.12.2 + HBM 核技术；升级时先删掉 mods/ 里所有旧版 jar。\n\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.7...18.8.8",
+        "notes": "## v18.8.8\n\n稳定性维护版本。\n\n### 本次\n- 事件订阅改为实例注册，与项目其余处理器保持一致，降低不同运行环境下的注册差异风险。\n- 补充 5 项源码级哨兵测试。\n- 版本由 18.8.7 升至 18.8.8。\n\n### 累积\n- 18.8.7：屏幕永久黑屏根因修复（开机时间未同步导致渲染永久早退）\n- 18.8.6：纹理单元缓存同步\n- 18.8.5：断电待机画面修复\n- 18.8.4：合成配方 + 方块模型路径 + 名称翻译\n\n### 说明\n- 附件：RBMK-Monitor-18.8.8.jar + RBMK-Monitor-18.8.8-src.zip\n- 安装：Forge 1.12.2 + HBM 核技术；升级时先删掉 mods/ 里所有旧版 jar。\n\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.7...18.8.8\n\n**Full Changelog**: https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/compare/18.8.7...18.8.8",
         "prerelease": false,
         "date": "2026-12-11T11:18:23Z",
         "htmlUrl": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/tag/18.8.8",
@@ -1818,13 +1818,13 @@
             "name": "RBMK-Monitor-18.8.8-src.zip",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.8/RBMK-Monitor-18.8.8-src.zip",
             "size": 1757916,
-            "downloads": 1
+            "downloads": 0
           },
           {
             "name": "RBMK-Monitor-18.8.8.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.8/RBMK-Monitor-18.8.8.jar",
             "size": 1806990,
-            "downloads": 1
+            "downloads": 0
           }
         ]
       },
