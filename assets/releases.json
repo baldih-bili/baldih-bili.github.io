@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:09:02.211Z",
+  "updated_at": "2026-12-13T13:28:58.389Z",
   "sources": [
     {
       "platform": "gitee",
@@ -3002,7 +3002,7 @@
             "name": "RBMK-Display-Reset-18.1-reset.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor-reset/releases/download/v18.1-reset/RBMK-Display-Reset-18.1-reset.jar",
             "size": 1613191,
-            "downloads": 4
+            "downloads": 6
           }
         ]
       }
