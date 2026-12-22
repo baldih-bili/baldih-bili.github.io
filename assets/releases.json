@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:26:19.494Z",
+  "updated_at": "2026-12-22T16:46:54.535Z",
   "sources": [
     {
       "platform": "gitee",
@@ -1888,7 +1888,7 @@
             "name": "RBMK-Monitor-18.8.8.jar",
             "url": "https://github.com/baldih-bili/jiezhi-and-baldih-rbmk-monitor/releases/download/18.8.8/RBMK-Monitor-18.8.8.jar",
             "size": 1806990,
-            "downloads": 1
+            "downloads": 2
           }
         ]
       },
